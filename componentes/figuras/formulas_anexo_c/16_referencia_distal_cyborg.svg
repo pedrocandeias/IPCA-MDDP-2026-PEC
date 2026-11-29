@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1600" height="980" viewBox="0 0 1600 980" version="1.1" role="img" aria-labelledby="title desc">
+  <title id="title">Separar a referência proximal da referência distal</title>
+  <desc id="desc">À alavanca zero, o alcance total local de referência é 60,85 mm. A parte proximal ocupa 23 mm entre eixos. A referência distal é obtida por diferença, ficando com 37,85 mm. As referências pertencem à geometria calibrada; não devem ser interpretadas como medidas anatómicas universais.</desc>
+  <metadata>{"section": "C.4.3", "formula": ["alcance_distal_de_referência = 60,85 − 23 = 37,85 mm"], "source": "cyborg-beast/cyborg_beast.scad", "diagram": "split", "vector_only": true}</metadata>
+  <defs>
+    <marker id="arrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L11,5.5 L0,11 Z" fill="#59636d" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="980" rx="0" fill="white" stroke="none" stroke-width="2" />
+  <text x="800" y="55" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="middle" fill="#1f2933">Separar a referência proximal da referência distal</text>
+  <text x="800" y="93" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#1f2933">Cyborg Beast · C.4.3</text>
+  <rect x="40" y="119" width="1520" height="100" rx="14" fill="#dce9f6" stroke="none" stroke-width="2" />
+  <text x="800" y="181" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#1f2933">alcance_distal_de_referência = 60,85 − 23 = 37,85 mm</text>
+  <rect x="40" y="245" width="850" height="595" rx="16" fill="white" stroke="#59636d" stroke-width="2" />
+  <rect x="930" y="245" width="630" height="595" rx="16" fill="white" stroke="#59636d" stroke-width="2" />
+  <text x="65" y="284" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#1f2933">Leitura visual da relação</text>
+  <g id="diagrama" transform="translate(65,310)" inkscape:groupmode="layer" inkscape:label="Diagrama">
+    <rect x="40" y="180" width="264.58504519309776" height="70" rx="0" fill="#ddefea" stroke="#59636d" stroke-width="2" />
+    <text x="172.29252259654888" y="223" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#1f2933">23 mm</text>
+    <text x="172.29252259654888" y="160" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#1f2933">Proximal</text>
+    <rect x="304.58504519309776" y="180" width="435.4149548069022" height="70" rx="0" fill="#f8e7dd" stroke="#59636d" stroke-width="2" />
+    <text x="522.2925225965489" y="223" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#1f2933">37,85 mm</text>
+    <text x="522.2925225965489" y="160" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#1f2933">Distal</text>
+    <line x1="40" y1="292" x2="740.0" y2="292" stroke="#59636d" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)" />
+    <line x1="40" y1="284" x2="40" y2="300" stroke="#59636d" stroke-width="2" />
+    <line x1="740.0" y1="284" x2="740.0" y2="300" stroke="#59636d" stroke-width="2" />
+    <text x="390.0" y="319" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1f2933">Total = 60,85 mm</text>
+    <text x="400" y="455" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#1f2933">Representação dos comprimentos nominais da equação</text>
+  </g>
+  <text x="956" y="284" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#1f2933">Como interpretar</text>
+  <text x="956" y="327" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">À alavanca zero, o alcance total local de referência é 60,85</text>
+  <text x="956" y="358" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">mm. A parte proximal ocupa 23 mm entre eixos. A</text>
+  <text x="956" y="389" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">referência distal é obtida por diferença, ficando com 37,85</text>
+  <text x="956" y="420" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">mm.</text>
+  <rect x="951" y="507" width="588" height="228" rx="12" fill="#e8e1f2" stroke="none" stroke-width="2" />
+  <text x="974" y="545" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#1f2933">Exemplo de cálculo</text>
+  <text x="974" y="583" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1f2933">Referência total = 60,85 mm</text>
+  <text x="974" y="619" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1f2933">Referência proximal = 23 mm</text>
+  <text x="974" y="655" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#1f2933">Referência distal = 37,85 mm</text>
+  <text x="956" y="776" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#1f2933">Decomposição nominal usada nas curvas de dimensionamento.</text>
+  <rect x="40" y="864" width="1520" height="65" rx="12" fill="#f7f4fa" stroke="none" stroke-width="2" />
+  <text x="62" y="891" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#1f2933">As referências pertencem à geometria calibrada; não devem ser interpretadas como medidas anatómicas universais.</text>
+  <text x="800" y="959" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#1f2933">Esquema vetorial · Relações conferidas no manuscrito e no código local</text>
+</svg>

@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1600" height="980" viewBox="0 0 1600 980" version="1.1" role="img" aria-labelledby="title desc">
+  <title id="title">Distribuir a folga pelos dois lados do pino</title>
+  <desc id="desc">A folga é uma distância radial entre o pino e o furo. Por isso, entra duas vezes no cálculo do diâmetro do furo: uma em cada lado. A expressão também surge como furo_resultante no manuscrito. Trata-se de uma folga geométrica configurada; a folga física impressa depende das transformações e do fabrico.</desc>
+  <metadata>{"section": "C.3.2 · C.3.3 · C.4.4", "formula": ["g_pin_bore = wrist_pin_dia + 2 × wrist_pin_clearance"], "source": "flexy_beast/flexy_beast.scad; cyborg-beast/cyborg_beast.scad", "diagram": "pin", "vector_only": true}</metadata>
+  <defs>
+    <marker id="arrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L11,5.5 L0,11 Z" fill="#59636d" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="980" rx="0" fill="white" stroke="none" stroke-width="2" />
+  <text x="800" y="55" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="middle" fill="#1f2933">Distribuir a folga pelos dois lados do pino</text>
+  <text x="800" y="93" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#1f2933">Flexy Beast / Cyborg Beast · C.3.2 · C.3.3 · C.4.4</text>
+  <rect x="40" y="119" width="1520" height="100" rx="14" fill="#dce9f6" stroke="none" stroke-width="2" />
+  <text x="800" y="181" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#1f2933">g_pin_bore = wrist_pin_dia + 2 × wrist_pin_clearance</text>
+  <rect x="40" y="245" width="850" height="595" rx="16" fill="white" stroke="#59636d" stroke-width="2" />
+  <rect x="930" y="245" width="630" height="595" rx="16" fill="white" stroke="#59636d" stroke-width="2" />
+  <text x="65" y="284" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#1f2933">Leitura visual da relação</text>
+  <g id="diagrama" transform="translate(65,310)" inkscape:groupmode="layer" inkscape:label="Diagrama">
+    <circle cx="405" cy="225" r="160" fill="#f8e7dd" stroke="#59636d" stroke-width="2.5" />
+    <circle cx="405" cy="225" r="145.45454545454544" fill="#ddefea" stroke="#59636d" stroke-width="2" />
+    <line x1="245" y1="20" x2="565" y2="20" stroke="#59636d" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)" />
+    <line x1="245" y1="12" x2="245" y2="28" stroke="#59636d" stroke-width="2" />
+    <line x1="565" y1="12" x2="565" y2="28" stroke="#59636d" stroke-width="2" />
+    <text x="405.0" y="47" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1f2933">Diâmetro do furo: 7,7 mm</text>
+    <line x1="259.54545454545456" y1="265" x2="550.4545454545455" y2="265" stroke="#59636d" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)" />
+    <line x1="259.54545454545456" y1="257" x2="259.54545454545456" y2="273" stroke="#59636d" stroke-width="2" />
+    <line x1="550.4545454545455" y1="257" x2="550.4545454545455" y2="273" stroke="#59636d" stroke-width="2" />
+    <text x="405.0" y="292" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1f2933">Pino: 7 mm</text>
+    <text x="405" y="448" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#1f2933">Folga radial de 0,35 mm em cada lado</text>
+    <text x="405" y="482" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#1f2933">Geometria local, antes da escala global da montagem</text>
+  </g>
+  <text x="956" y="284" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#1f2933">Como interpretar</text>
+  <text x="956" y="327" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">A folga é uma distância radial entre o pino e o furo. Por</text>
+  <text x="956" y="358" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">isso, entra duas vezes no cálculo do diâmetro do furo: uma</text>
+  <text x="956" y="389" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">em cada lado. A expressão também surge como</text>
+  <text x="956" y="420" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">furo_resultante no manuscrito.</text>
+  <rect x="951" y="507" width="588" height="228" rx="12" fill="#e8e1f2" stroke="none" stroke-width="2" />
+  <text x="974" y="545" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#1f2933">Exemplo de cálculo</text>
+  <text x="974" y="583" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1f2933">Diâmetro do pino = 7 mm</text>
+  <text x="974" y="619" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1f2933">Folga radial = 0,35 mm</text>
+  <text x="974" y="655" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1f2933">Diâmetro local do furo = 7 + 2 × 0,35</text>
+  <text x="974" y="691" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#1f2933">g_pin_bore = 7,7 mm</text>
+  <text x="956" y="776" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#1f2933">Representação da dimensão atribuída ao módulo da braçadeira.</text>
+  <rect x="40" y="864" width="1520" height="65" rx="12" fill="#f7f4fa" stroke="none" stroke-width="2" />
+  <text x="62" y="891" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#1f2933">Trata-se de uma folga geométrica configurada; a folga física impressa depende das transformações e do fabrico.</text>
+  <text x="800" y="959" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#1f2933">Esquema vetorial · Relações conferidas no manuscrito e no código local</text>
+</svg>

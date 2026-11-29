@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="980" viewBox="0 0 1600 980" version="1.1" role="img" aria-labelledby="title desc">
+  <title id="title">Converter o alcance proximal local para a escala final</title>
+  <desc id="desc">Depois de obter a distância local entre os eixos, aplica-se a escala global da mão. No exemplo do manuscrito, lp = −12 produz 15 mm locais; o fator 1,6 converte essa distância em 24 mm calculados. Os 24 mm são um resultado geométrico calculado; esta figura não documenta uma medição de uma peça física.</desc>
+  <metadata>{"section": "C.4.5", "formula": ["alcance_proximal_impresso = s × [23 + (2/3) × lp]"], "source": "cyborg-beast/cyborg_beast.scad", "diagram": "printed_proximal", "vector_only": true}</metadata>
+  <defs>
+    <marker id="arrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L11,5.5 L0,11 Z" fill="#59636d" />
+    </marker>
+    <g id="geom_cyborg_base_m12">
+      <path d=" M 8.45594,-0.194152 L 9.37515,-0.47299 L 10.2223,-0.925799 L 10.9648,-1.53518 L 11.5742,-2.27771 L 12.027,-3.12485  L 12.3058,-4.04406 L 12.4,-5 L 12.3058,-5.95594 L 12.027,-6.87515 L 11.5742,-7.72229 L 10.9648,-8.46482  L 10.2223,-9.0742 L 9.37515,-9.52701 L 8.45594,-9.80585 L 7.5,-9.9 L 7.5,-12.5 L 6.52455,-12.4039  L 5.58658,-12.1194 L 4.72215,-11.6573 L 3.89022,-11 L -7.5,-11 L -7.5,-9.9 L -8.45594,-9.80585  L -9.37515,-9.52701 L -10.2223,-9.0742 L -10.9648,-8.46482 L -11.5742,-7.72229 L -12.027,-6.87515 L -12.3058,-5.95594  L -12.4,-5 L -12.3058,-4.04406 L -12.027,-3.12485 L -11.5742,-2.27771 L -10.9648,-1.53518 L -10.2223,-0.925799  L -9.37515,-0.47299 L -8.45594,-0.194152 L -7.5,-0 L 7.5,-0 z M -8.26537,-3.15224 L -8.91421,-3.58579 L -9.34776,-4.23463 L -9.5,-5 L -9.34776,-5.76537 L -8.91421,-6.41421  L -8.26537,-6.84776 L -7.5,-7 L -6.73463,-6.84776 L -6.08579,-6.41421 L -5.65224,-5.76537 L -5.5,-5  L -5.65224,-4.23463 L -6.08579,-3.58579 L -6.73463,-3.15224 L -7.5,-3 z M 6.73463,-3.15224 L 6.08579,-3.58579 L 5.65224,-4.23463 L 5.5,-5 L 5.65224,-5.76537 L 6.08579,-6.41421  L 6.73463,-6.84776 L 7.5,-7 L 8.26537,-6.84776 L 8.91421,-6.41421 L 9.34776,-5.76537 L 9.5,-5  L 9.34776,-4.23463 L 8.91421,-3.58579 L 8.26537,-3.15224 L 7.5,-3 z " fill-rule="evenodd" />
+    </g>
+  </defs>
+  <rect x="0" y="0" width="1600" height="980" rx="0" fill="white" stroke="none" stroke-width="2" />
+  <text x="800" y="55" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="middle" fill="#1f2933">Converter o alcance proximal local para a escala final</text>
+  <text x="800" y="93" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#1f2933">Cyborg Beast · C.4.5</text>
+  <rect x="40" y="119" width="1520" height="100" rx="14" fill="#dce9f6" stroke="none" stroke-width="2" />
+  <text x="800" y="181" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#1f2933">alcance_proximal_impresso = s × [23 + (2/3) × lp]</text>
+  <rect x="40" y="245" width="850" height="595" rx="16" fill="white" stroke="#59636d" stroke-width="2" />
+  <rect x="930" y="245" width="630" height="595" rx="16" fill="white" stroke="#59636d" stroke-width="2" />
+  <text x="65" y="284" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#1f2933">Leitura visual da relação</text>
+  <g id="diagrama" transform="translate(65,310)" inkscape:groupmode="layer" inkscape:label="Diagrama">
+    <g transform="translate(185.0,261.25) scale(9,9)">
+      <use fill="#ddefea" stroke="#59636d" stroke-width="0.45" stroke-linejoin="round" fill-rule="evenodd" xlink:href="#geom_cyborg_base_m12" />
+    </g>
+    <text x="185" y="45" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#1f2933">Local</text>
+    <line x1="117.5" y1="290" x2="252.5" y2="290" stroke="#59636d" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)" />
+    <line x1="117.5" y1="282" x2="117.5" y2="298" stroke="#59636d" stroke-width="2" />
+    <line x1="252.5" y1="282" x2="252.5" y2="298" stroke="#59636d" stroke-width="2" />
+    <text x="185.0" y="317" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1f2933">15 mm</text>
+    <g transform="translate(600.0,295.0) scale(14.4,14.4)">
+      <use fill="#f8e7dd" stroke="#59636d" stroke-width="0.45" stroke-linejoin="round" fill-rule="evenodd" xlink:href="#geom_cyborg_base_m12" />
+    </g>
+    <text x="600" y="45" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#1f2933">Após escala global</text>
+    <line x1="492.0" y1="341.0" x2="708.0" y2="341.0" stroke="#59636d" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)" />
+    <line x1="492.0" y1="333.0" x2="492.0" y2="349.0" stroke="#59636d" stroke-width="2" />
+    <line x1="708.0" y1="333.0" x2="708.0" y2="349.0" stroke="#59636d" stroke-width="2" />
+    <text x="600.0" y="368.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1f2933">24 mm</text>
+    <line x1="335" y1="202" x2="410" y2="202" stroke="#59636d" stroke-width="2" marker-end="url(#arrow)" />
+    <text x="373" y="172" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#1f2933">× 1,6</text>
+    <text x="400" y="470" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#1f2933">A distância entre os eixos passa de 15 para 24 mm.</text>
+  </g>
+  <text x="956" y="284" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#1f2933">Como interpretar</text>
+  <text x="956" y="327" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">Depois de obter a distância local entre os eixos, aplica-se a</text>
+  <text x="956" y="358" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">escala global da mão. No exemplo do manuscrito, lp = −12</text>
+  <text x="956" y="389" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">produz 15 mm locais; o fator 1,6 converte essa distância</text>
+  <text x="956" y="420" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">em 24 mm calculados.</text>
+  <rect x="951" y="507" width="588" height="228" rx="12" fill="#e8e1f2" stroke="none" stroke-width="2" />
+  <text x="974" y="545" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#1f2933">Exemplo de cálculo</text>
+  <text x="974" y="583" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1f2933">lp = −12; s = 1,6</text>
+  <text x="974" y="619" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1f2933">Alcance local = 23 + (2/3) × (−12) = 15</text>
+  <text x="974" y="655" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1f2933">Alcance após escala = 1,6 × 15</text>
+  <text x="974" y="691" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#1f2933">Resultado calculado = 24 mm</text>
+  <text x="956" y="776" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#1f2933">“Impresso” é a designação da fórmula no manuscrito.</text>
+  <rect x="40" y="864" width="1520" height="65" rx="12" fill="#f7f4fa" stroke="none" stroke-width="2" />
+  <text x="62" y="891" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#1f2933">Os 24 mm são um resultado geométrico calculado; esta figura não documenta uma medição de uma peça física.</text>
+  <text x="800" y="959" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#1f2933">Esquema vetorial · Mesmo segmento Cyborg Beast representado antes e depois de escala uniforme</text>
+</svg>

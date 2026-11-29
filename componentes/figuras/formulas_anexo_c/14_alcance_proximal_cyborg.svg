@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="980" viewBox="0 0 1600 980" version="1.1" role="img" aria-labelledby="title desc">
+  <title id="title">Relacionar lp com a distância entre as dobradiças</title>
+  <desc id="desc">Os centros dos dois furos situam-se em posições simétricas ±(11,5 + lp/3). A diferença entre essas posições produz uma distância de 23 + 2lp/3. Um lp negativo encurta a distância; um positivo aumenta-a. A distância entre os eixos das dobradiças é distinta da dimensão exterior total do segmento.</desc>
+  <metadata>{"section": "C.4.3", "formula": ["alcance_proximal_local(lp) = 23 + (2/3) × lp"], "source": "cyborg-beast/cyborg_beast.scad", "diagram": "proximal", "vector_only": true}</metadata>
+  <defs>
+    <marker id="arrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L11,5.5 L0,11 Z" fill="#59636d" />
+    </marker>
+    <g id="geom_cyborg_base_m12">
+      <path d=" M 8.45594,-0.194152 L 9.37515,-0.47299 L 10.2223,-0.925799 L 10.9648,-1.53518 L 11.5742,-2.27771 L 12.027,-3.12485  L 12.3058,-4.04406 L 12.4,-5 L 12.3058,-5.95594 L 12.027,-6.87515 L 11.5742,-7.72229 L 10.9648,-8.46482  L 10.2223,-9.0742 L 9.37515,-9.52701 L 8.45594,-9.80585 L 7.5,-9.9 L 7.5,-12.5 L 6.52455,-12.4039  L 5.58658,-12.1194 L 4.72215,-11.6573 L 3.89022,-11 L -7.5,-11 L -7.5,-9.9 L -8.45594,-9.80585  L -9.37515,-9.52701 L -10.2223,-9.0742 L -10.9648,-8.46482 L -11.5742,-7.72229 L -12.027,-6.87515 L -12.3058,-5.95594  L -12.4,-5 L -12.3058,-4.04406 L -12.027,-3.12485 L -11.5742,-2.27771 L -10.9648,-1.53518 L -10.2223,-0.925799  L -9.37515,-0.47299 L -8.45594,-0.194152 L -7.5,-0 L 7.5,-0 z M -8.26537,-3.15224 L -8.91421,-3.58579 L -9.34776,-4.23463 L -9.5,-5 L -9.34776,-5.76537 L -8.91421,-6.41421  L -8.26537,-6.84776 L -7.5,-7 L -6.73463,-6.84776 L -6.08579,-6.41421 L -5.65224,-5.76537 L -5.5,-5  L -5.65224,-4.23463 L -6.08579,-3.58579 L -6.73463,-3.15224 L -7.5,-3 z M 6.73463,-3.15224 L 6.08579,-3.58579 L 5.65224,-4.23463 L 5.5,-5 L 5.65224,-5.76537 L 6.08579,-6.41421  L 6.73463,-6.84776 L 7.5,-7 L 8.26537,-6.84776 L 8.91421,-6.41421 L 9.34776,-5.76537 L 9.5,-5  L 9.34776,-4.23463 L 8.91421,-3.58579 L 8.26537,-3.15224 L 7.5,-3 z " fill-rule="evenodd" />
+    </g>
+    <g id="geom_cyborg_base_0">
+      <path d=" M 12.4559,-0.194152 L 13.3751,-0.47299 L 14.2223,-0.925799 L 14.9648,-1.53518 L 15.5742,-2.27771 L 16.027,-3.12485  L 16.3058,-4.04406 L 16.4,-5 L 16.3058,-5.95594 L 16.027,-6.87515 L 15.5742,-7.72229 L 14.9648,-8.46482  L 14.2223,-9.0742 L 13.3751,-9.52701 L 12.4559,-9.80585 L 11.5,-9.9 L 11.5,-12.5 L 10.5245,-12.4039  L 9.58658,-12.1194 L 7.25401,-11 L -11.5,-11 L -11.5,-9.9 L -12.4559,-9.80585 L -13.3751,-9.52701  L -14.2223,-9.0742 L -14.9648,-8.46482 L -15.5742,-7.72229 L -16.027,-6.87515 L -16.3058,-5.95594 L -16.4,-5  L -16.3058,-4.04406 L -16.027,-3.12485 L -15.5742,-2.27771 L -14.9648,-1.53518 L -14.2223,-0.925799 L -13.3751,-0.47299  L -12.4559,-0.194152 L -11.5,-0 L 11.5,-0 z M -12.2654,-3.15224 L -12.9142,-3.58579 L -13.3478,-4.23463 L -13.5,-5 L -13.3478,-5.76537 L -12.9142,-6.41421  L -12.2654,-6.84776 L -11.5,-7 L -10.7346,-6.84776 L -10.0858,-6.41421 L -9.65224,-5.76537 L -9.5,-5  L -9.65224,-4.23463 L -10.0858,-3.58579 L -10.7346,-3.15224 L -11.5,-3 z M 10.7346,-3.15224 L 10.0858,-3.58579 L 9.65224,-4.23463 L 9.5,-5 L 9.65224,-5.76537 L 10.0858,-6.41421  L 10.7346,-6.84776 L 11.5,-7 L 12.2654,-6.84776 L 12.9142,-6.41421 L 13.3478,-5.76537 L 13.5,-5  L 13.3478,-4.23463 L 12.9142,-3.58579 L 12.2654,-3.15224 L 11.5,-3 z " fill-rule="evenodd" />
+    </g>
+    <g id="geom_cyborg_base_15">
+      <path d=" M 17.4559,-0.194152 L 18.3751,-0.47299 L 19.2223,-0.925799 L 19.9648,-1.53518 L 20.5742,-2.27771 L 21.027,-3.12485  L 21.3058,-4.04406 L 21.4,-5 L 21.3058,-5.95594 L 21.027,-6.87515 L 20.5742,-7.72229 L 19.9648,-8.46482  L 19.2223,-9.0742 L 18.3751,-9.52701 L 17.4559,-9.80585 L 16.5,-9.9 L 16.5,-12.5 L 15.5245,-12.4039  L 14.5866,-12.1194 L 11.1478,-11 L -16.5,-11 L -16.5,-9.9 L -17.4559,-9.80585 L -18.3751,-9.52701  L -19.2223,-9.0742 L -19.9648,-8.46482 L -20.5742,-7.72229 L -21.027,-6.87515 L -21.3058,-5.95594 L -21.4,-5  L -21.3058,-4.04406 L -21.027,-3.12485 L -20.5742,-2.27771 L -19.9648,-1.53518 L -19.2223,-0.925799 L -18.3751,-0.47299  L -17.4559,-0.194152 L -16.5,-0 L 16.5,-0 z M -13.4919,-10.5739 L -13.6517,-10.8513 L -13.3352,-10.3016 z M -17.2654,-3.15224 L -17.9142,-3.58579 L -18.3478,-4.23463 L -18.5,-5 L -18.3478,-5.76537 L -17.9142,-6.41421  L -17.2654,-6.84776 L -16.5,-7 L -15.7346,-6.84776 L -15.0858,-6.41421 L -14.6522,-5.76537 L -14.5,-5  L -14.6522,-4.23463 L -15.0858,-3.58579 L -15.7346,-3.15224 L -16.5,-3 z M 15.7346,-3.15224 L 15.0858,-3.58579 L 14.6522,-4.23463 L 14.5,-5 L 14.6522,-5.76537 L 15.0858,-6.41421  L 15.7346,-6.84776 L 16.5,-7 L 17.2654,-6.84776 L 17.9142,-6.41421 L 18.3478,-5.76537 L 18.5,-5  L 18.3478,-4.23463 L 17.9142,-3.58579 L 17.2654,-3.15224 L 16.5,-3 z " fill-rule="evenodd" />
+    </g>
+  </defs>
+  <rect x="0" y="0" width="1600" height="980" rx="0" fill="white" stroke="none" stroke-width="2" />
+  <text x="800" y="55" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="middle" fill="#1f2933">Relacionar lp com a distância entre as dobradiças</text>
+  <text x="800" y="93" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#1f2933">Cyborg Beast · C.4.3</text>
+  <rect x="40" y="119" width="1520" height="100" rx="14" fill="#dce9f6" stroke="none" stroke-width="2" />
+  <text x="800" y="181" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#1f2933">alcance_proximal_local(lp) = 23 + (2/3) × lp</text>
+  <rect x="40" y="245" width="850" height="595" rx="16" fill="white" stroke="#59636d" stroke-width="2" />
+  <rect x="930" y="245" width="630" height="595" rx="16" fill="white" stroke="#59636d" stroke-width="2" />
+  <text x="65" y="284" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#1f2933">Leitura visual da relação</text>
+  <g id="diagrama" transform="translate(65,310)" inkscape:groupmode="layer" inkscape:label="Diagrama">
+    <g transform="translate(440.0,108.875) scale(7.5,7.5)">
+      <use fill="#ddefea" stroke="#59636d" stroke-width="0.45" stroke-linejoin="round" fill-rule="evenodd" xlink:href="#geom_cyborg_base_m12" />
+    </g>
+    <text x="30" y="67" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#1f2933">lp = −12</text>
+    <line x1="383.75" y1="125" x2="496.25" y2="125" stroke="#59636d" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)" />
+    <line x1="383.75" y1="117" x2="383.75" y2="133" stroke="#59636d" stroke-width="2" />
+    <line x1="496.25" y1="117" x2="496.25" y2="133" stroke="#59636d" stroke-width="2" />
+    <text x="440.0" y="152" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1f2933">15 mm entre eixos</text>
+    <g transform="translate(440.0,259.875) scale(7.5,7.5)">
+      <use fill="#f8e7dd" stroke="#59636d" stroke-width="0.45" stroke-linejoin="round" fill-rule="evenodd" xlink:href="#geom_cyborg_base_0" />
+    </g>
+    <text x="30" y="218" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#1f2933">lp = 0</text>
+    <line x1="353.75" y1="276" x2="526.25" y2="276" stroke="#59636d" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)" />
+    <line x1="353.75" y1="268" x2="353.75" y2="284" stroke="#59636d" stroke-width="2" />
+    <line x1="526.25" y1="268" x2="526.25" y2="284" stroke="#59636d" stroke-width="2" />
+    <text x="440.0" y="303" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1f2933">23 mm entre eixos</text>
+    <g transform="translate(440.0,410.875) scale(7.5,7.5)">
+      <use fill="#dce9f6" stroke="#59636d" stroke-width="0.45" stroke-linejoin="round" fill-rule="evenodd" xlink:href="#geom_cyborg_base_15" />
+    </g>
+    <text x="30" y="369" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#1f2933">lp = 15</text>
+    <line x1="316.25" y1="427" x2="563.75" y2="427" stroke="#59636d" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)" />
+    <line x1="316.25" y1="419" x2="316.25" y2="435" stroke="#59636d" stroke-width="2" />
+    <line x1="563.75" y1="419" x2="563.75" y2="435" stroke="#59636d" stroke-width="2" />
+    <text x="440.0" y="454" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1f2933">33 mm entre eixos</text>
+    <text x="400" y="495" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#1f2933">Projeções do segmento proximal original do Cyborg Beast.</text>
+  </g>
+  <text x="956" y="284" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#1f2933">Como interpretar</text>
+  <text x="956" y="327" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">Os centros dos dois furos situam-se em posições</text>
+  <text x="956" y="358" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">simétricas ±(11,5 + lp/3). A diferença entre essas posições</text>
+  <text x="956" y="389" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">produz uma distância de 23 + 2lp/3. Um lp negativo encurta</text>
+  <text x="956" y="420" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">a distância; um positivo aumenta-a.</text>
+  <rect x="951" y="507" width="588" height="228" rx="12" fill="#e8e1f2" stroke="none" stroke-width="2" />
+  <text x="974" y="545" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#1f2933">Exemplo de cálculo</text>
+  <text x="974" y="583" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1f2933">lp = −12 → 23 − 8 = 15 mm</text>
+  <text x="974" y="619" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1f2933">lp = 0 → 23 mm</text>
+  <text x="974" y="655" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#1f2933">lp = 15 → 23 + 10 = 33 mm</text>
+  <text x="956" y="776" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#1f2933">As cotas são distâncias entre eixos, na geometria local.</text>
+  <rect x="40" y="864" width="1520" height="65" rx="12" fill="#f7f4fa" stroke="none" stroke-width="2" />
+  <text x="62" y="891" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#1f2933">A distância entre os eixos das dobradiças é distinta da dimensão exterior total do segmento.</text>
+  <text x="800" y="959" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#1f2933">Esquema vetorial · Projeções dos módulos originais fingermid, com três valores de lp</text>
+</svg>

@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1600" height="980" viewBox="0 0 1600 980" version="1.1" role="img" aria-labelledby="title desc">
+  <title id="title">Preencher o comprimento restante com o segmento distal</title>
+  <desc id="desc">O segmento distal preenche a diferença entre o total pretendido e o proximal já atribuído. O valor restante é convertido para a escala local e inserido na inversa da curva distal, cuja inclinação depende do ramo. O ajuste distal também está limitado a [−22; 50]; as cotas finais precisam de verificação na malha.</desc>
+  <metadata>{"section": "C.4.3 · C.4.5", "formula": ["ld = limitar((D_local − 37,85) / (k − 2/3), −22, 50)", "k = 1,328 se D_local &lt; 37,85; k = 1,584 nos restantes casos"], "source": "cyborg-beast/cyborg_beast.scad", "diagram": "curve_distal", "vector_only": true}</metadata>
+  <defs>
+    <marker id="arrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L11,5.5 L0,11 Z" fill="#59636d" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="980" rx="0" fill="white" stroke="none" stroke-width="2" />
+  <text x="800" y="55" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="middle" fill="#1f2933">Preencher o comprimento restante com o segmento distal</text>
+  <text x="800" y="93" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#1f2933">Cyborg Beast · C.4.3 · C.4.5</text>
+  <rect x="40" y="119" width="1520" height="100" rx="14" fill="#dce9f6" stroke="none" stroke-width="2" />
+  <text x="800" y="160" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#1f2933">ld = limitar((D_local − 37,85) / (k − 2/3), −22, 50)</text>
+  <text x="800" y="195" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#1f2933">k = 1,328 se D_local &lt; 37,85; k = 1,584 nos restantes casos</text>
+  <rect x="40" y="245" width="850" height="595" rx="16" fill="white" stroke="#59636d" stroke-width="2" />
+  <rect x="930" y="245" width="630" height="595" rx="16" fill="white" stroke="#59636d" stroke-width="2" />
+  <text x="65" y="284" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#1f2933">Leitura visual da relação</text>
+  <g id="diagrama" transform="translate(65,310)" inkscape:groupmode="layer" inkscape:label="Diagrama">
+    <line x1="85" y1="353.0" x2="735" y2="353.0" stroke="#d8dde0" stroke-width="1" />
+    <text x="73" y="359.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#1f2933">20</text>
+    <line x1="85" y1="274.46" x2="735" y2="274.46" stroke="#d8dde0" stroke-width="1" />
+    <text x="73" y="280.46" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#1f2933">37,85</text>
+    <line x1="85" y1="177.0" x2="735" y2="177.0" stroke="#d8dde0" stroke-width="1" />
+    <text x="73" y="183.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#1f2933">60</text>
+    <line x1="85" y1="89.0" x2="735" y2="89.0" stroke="#d8dde0" stroke-width="1" />
+    <text x="73" y="95.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#1f2933">80</text>
+    <line x1="85.0" y1="375" x2="85.0" y2="382" stroke="#59636d" stroke-width="2" />
+    <text x="85.0" y="406" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#1f2933">−22</text>
+    <line x1="283.6111111111111" y1="375" x2="283.6111111111111" y2="382" stroke="#59636d" stroke-width="2" />
+    <text x="283.6111111111111" y="406" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#1f2933">0</text>
+    <line x1="509.30555555555554" y1="375" x2="509.30555555555554" y2="382" stroke="#59636d" stroke-width="2" />
+    <text x="509.30555555555554" y="406" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#1f2933">25</text>
+    <line x1="735.0" y1="375" x2="735.0" y2="382" stroke="#59636d" stroke-width="2" />
+    <text x="735.0" y="406" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#1f2933">50</text>
+    <line x1="85" y1="375" x2="755" y2="375" stroke="#59636d" stroke-width="2" marker-end="url(#arrow)" />
+    <line x1="85" y1="375" x2="85" y2="30" stroke="#59636d" stroke-width="2" marker-end="url(#arrow)" />
+    <line x1="283.6111111111111" y1="45" x2="283.6111111111111" y2="375" stroke="#59636d" stroke-width="1.3" stroke-dasharray="6 5" />
+    <polyline points="85.000,338.477 87.708,337.604 90.417,336.731 93.125,335.858 95.833,334.985 98.542,334.112 101.250,333.239 103.958,332.366 106.667,331.493 109.375,330.620 112.083,329.747 114.792,328.875 117.500,328.002 120.208,327.129 122.917,326.256 125.625,325.383 128.333,324.510 131.042,323.637 133.750,322.764 136.458,321.891 139.167,321.018 141.875,320.145 144.583,319.272 147.292,318.399 150.000,317.526 152.708,316.653 155.417,315.780 158.125,314.907 160.833,314.034 163.542,313.161 166.250,312.288 168.958,311.415 171.667,310.542 174.375,309.669 177.083,308.796 179.792,307.923 182.500,307.051 185.208,306.178 187.917,305.305 190.625,304.432 193.333,303.559 196.042,302.686 198.750,301.813 201.458,300.940 204.167,300.067 206.875,299.194 209.583,298.321 212.292,297.448 215.000,296.575 217.708,295.702 220.417,294.829 223.125,293.956 225.833,293.083 228.542,292.210 231.250,291.337 233.958,290.464 236.667,289.591 239.375,288.718 242.083,287.845 244.792,286.972 247.500,286.099 250.208,285.227 252.917,284.354 255.625,283.481 258.333,282.608 261.042,281.735 263.750,280.862 266.458,279.989 269.167,279.116 271.875,278.243 274.583,277.370 277.292,276.497 280.000,275.624 282.708,274.751 285.417,273.653 288.125,272.442 290.833,271.231 293.542,270.020 296.250,268.809 298.958,267.598 301.667,266.387 304.375,265.177 307.083,263.966 309.792,262.755 312.500,261.544 315.208,260.333 317.917,259.122 320.625,257.911 323.333,256.700 326.042,255.490 328.750,254.279 331.458,253.068 334.167,251.857 336.875,250.646 339.583,249.435 342.292,248.224 345.000,247.013 347.708,245.803 350.417,244.592 353.125,243.381 355.833,242.170 358.542,240.959 361.250,239.748 363.958,238.537 366.667,237.326 369.375,236.115 372.083,234.905 374.792,233.694 377.500,232.483 380.208,231.272 382.917,230.061 385.625,228.850 388.333,227.639 391.042,226.428 393.750,225.218 396.458,224.007 399.167,222.796 401.875,221.585 404.583,220.374 407.292,219.163 410.000,217.952 412.708,216.741 415.417,215.531 418.125,214.320 420.833,213.109 423.542,211.898 426.250,210.687 428.958,209.476 431.667,208.265 434.375,207.054 437.083,205.843 439.792,204.633 442.500,203.422 445.208,202.211 447.917,201.000 450.625,199.789 453.333,198.578 456.042,197.367 458.750,196.156 461.458,194.946 464.167,193.735 466.875,192.524 469.583,191.313 472.292,190.102 475.000,188.891 477.708,187.680 480.417,186.469 483.125,185.259 485.833,184.048 488.542,182.837 491.250,181.626 493.958,180.415 496.667,179.204 499.375,177.993 502.083,176.782 504.792,175.571 507.500,174.361 510.208,173.150 512.917,171.939 515.625,170.728 518.333,169.517 521.042,168.306 523.750,167.095 526.458,165.884 529.167,164.674 531.875,163.463 534.583,162.252 537.292,161.041 540.000,159.830 542.708,158.619 545.417,157.408 548.125,156.197 550.833,154.987 553.542,153.776 556.250,152.565 558.958,151.354 561.667,150.143 564.375,148.932 567.083,147.721 569.792,146.510 572.500,145.299 575.208,144.089 577.917,142.878 580.625,141.667 583.333,140.456 586.042,139.245 588.750,138.034 591.458,136.823 594.167,135.612 596.875,134.402 599.583,133.191 602.292,131.980 605.000,130.769 607.708,129.558 610.417,128.347 613.125,127.136 615.833,125.925 618.542,124.715 621.250,123.504 623.958,122.293 626.667,121.082 629.375,119.871 632.083,118.660 634.792,117.449 637.500,116.238 640.208,115.027 642.917,113.817 645.625,112.606 648.333,111.395 651.042,110.184 653.750,108.973 656.458,107.762 659.167,106.551 661.875,105.340 664.583,104.130 667.292,102.919 670.000,101.708 672.708,100.497 675.417,99.286 678.125,98.075 680.833,96.864 683.542,95.653 686.250,94.443 688.958,93.232 691.667,92.021 694.375,90.810 697.083,89.599 699.792,88.388 702.500,87.177 705.208,85.966 707.917,84.755 710.625,83.545 713.333,82.334 716.042,81.123 718.750,79.912 721.458,78.701 724.167,77.490 726.875,76.279 729.583,75.068 732.292,73.858 735.000,72.647" fill="none" stroke="#59636d" stroke-width="3.5" />
+    <circle cx="176.45175291597224" cy="309.0" r="6" fill="#b5453c" />
+    <text x="190.45175291597224" y="294.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#1f2933">30 mm → ld ≈ −11,87</text>
+    <text x="400" y="438" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#1f2933">Alavanca ld · alcance distal local em mm</text>
+    <text x="400" y="482" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#1f2933">Curva calculada pela fórmula; não representa novas medições.</text>
+  </g>
+  <text x="956" y="284" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#1f2933">Como interpretar</text>
+  <text x="956" y="327" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">O segmento distal preenche a diferença entre o total</text>
+  <text x="956" y="358" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">pretendido e o proximal já atribuído. O valor restante é</text>
+  <text x="956" y="389" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">convertido para a escala local e inserido na inversa da</text>
+  <text x="956" y="420" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">curva distal, cuja inclinação depende do ramo.</text>
+  <rect x="951" y="507" width="588" height="228" rx="12" fill="#e8e1f2" stroke="none" stroke-width="2" />
+  <text x="974" y="545" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#1f2933">Exemplo de cálculo</text>
+  <text x="974" y="583" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1f2933">Total = 72 mm; proximal = 24 mm</text>
+  <text x="974" y="619" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1f2933">Distal = 48 mm; D_local = 48 / 1,6 = 30</text>
+  <text x="974" y="655" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1f2933">ld = (30 − 37,85) / (1,328 − 2/3)</text>
+  <text x="974" y="691" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#1f2933">ld ≈ −11,86996</text>
+  <text x="956" y="776" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#1f2933">A expressão explicita a inversão descrita no texto e no código.</text>
+  <rect x="40" y="864" width="1520" height="65" rx="12" fill="#f7f4fa" stroke="none" stroke-width="2" />
+  <text x="62" y="891" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#1f2933">O ajuste distal também está limitado a [−22; 50]; as cotas finais precisam de verificação na malha.</text>
+  <text x="800" y="959" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#1f2933">Esquema vetorial · Relações conferidas no manuscrito e no código local</text>
+</svg>

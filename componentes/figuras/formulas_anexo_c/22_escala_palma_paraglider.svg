@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="980" viewBox="0 0 1600 980" version="1.1" role="img" aria-labelledby="title desc">
+  <title id="title">Calcular a escala pretendida para a palma</title>
+  <desc id="desc">A largura introduzida é dividida pela referência de 66,4 mm. O resultado define uma escala uniforme da palma. O comprimento e a espessura da palma não são deformados independentemente por esta regra. A figura mostra a escala pretendida; a palma Reborn exige ainda a compensação do fator interno 1,25.</desc>
+  <metadata>{"section": "C.5.2 · C.5.4", "formula": ["overall_scale = palm_breadth_mm / 66,4"], "source": "paraglider_hand/paraglider_hand.scad", "diagram": "scale", "vector_only": true}</metadata>
+  <defs>
+    <marker id="arrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L11,5.5 L0,11 Z" fill="#59636d" />
+    </marker>
+    <g id="geom_paraglider_palma">
+      <path d=" M 23.236,45.329 L 23.245,45.138 L 23.264,44.567 L 23.301,43.668 L 23.336,42.625 L 23.355,41.93  L 23.366,41.257 L 23.407,38.352 L 23.637,24.987 L 23.832,17.699 L 24.033,14.163 L 24.303,12.05  L 24.6833,11.3212 L 25.0558,10.7765 L 25.7678,10.4168 L 27.272,9.935 L 29.204,9.533 L 29.6675,9.45335  L 29.7385,9.5129 L 30.015,9.745 L 30.037,9.763 L 30.358,9.38 L 31.8078,7.65255 L 31.819,7.641  L 31.8929,7.55118 L 33.019,6.20945 L 33.3169,5.86036 L 32.1358,4.86928 L 35.9925,0.273017 L 37.1702,1.2612  L 38.3953,-0.211688 L 40.321,-2.494 L 40.3,-2.512 L 39.991,-2.77131 L 39.983,-2.778 L 39.9769,-2.78311  L 39.9661,-2.90676 L 32.3057,-9.33463 L 32.1823,-9.32384 L 31.715,-9.716 L 31.406,-10.002 L 30.519,-10.679  L 29.668,-11.045 L 28.673,-11.217 L 26.124,-11.3108 L 25.64,-11.333 L 25.2071,-11.4464 L 25.01,-11.53  L 24.9492,-11.8213 L 24.812,-12.551 L 24.698,-15.332 L 24.531,-18.683 L 24.5157,-18.7837 L 24.199,-21.354  L 23.595,-24.621 L 23.422,-25.577 L 22.966,-28.047 L 22.543,-30.001 L 21.938,-32.313 L 21.7081,-32.9692  L 20.98,-35.075 L 20.5688,-35.9273 L 20.414,-36.255 L 20.34,-36.4167 L 20.34,-43 L 20.166,-43.174  L 20.166,-45.21 L 19.866,-45.482 L 16.966,-45.454 L 16.7,-45.2377 L 16.7,-39.5 L 10.7,-39.5  L 10.7,-43.5 L 10.666,-43.5 L 10.666,-45.21 L 10.366,-45.482 L 2.966,-45.454 L 2.7,-45.2377  L 2.7,-40 L -3.3,-40 L -3.3,-43.5 L -3.334,-43.5 L -3.334,-45.21 L -3.634,-45.454  L -7.334,-45.482 L -7.334,-39.359 L -7.559,-39.3 L -10.51,-39.3 L -10.51,-40.5 L -11,-40.99  L -11,-41 L -11.3,-41 L -11.3,-35.5 L -17.3,-35.5 L -17.3,-41 L -17.334,-41  L -17.334,-41.21 L -17.634,-41.482 L -21.334,-41.454 L -21.334,-40.656 L -21.49,-40.5 L -21.49,-33.3  L -23.76,-33.3 L -23.76,-34.5 L -24.25,-34.99 L -24.25,-35 L -25.3,-35 L -25.3,-29.5  L -31.3,-29.5 L -31.3,-35 L -31.334,-35 L -31.334,-35.21 L -31.634,-35.454 L -34.834,-35.482  L -35.134,-35.21 L -35.134,-34.606 L -35.24,-34.5 L -35.24,-26.9078 L -35.298,-26.673 L -35.616,-25.547  L -36.4631,-22.5 L -37,-22.5 L -37,-20.7631 L -37.577,-19.061 L -37.855,-18.039 L -38.742,-13.715  L -39.606,-9.407 L -39.954,-7.268 L -40.204,-4.494 L -40.321,-0.591 L -40.313,3.323 L -40.21,6.119  L -40.018,8.355 L -39.399,12.847 L -38.741,17.434 L -38.47,19.699 L -38.285,25.487 L -38.066,38.352  L -38.024,41.257 L -37.994,42.625 L -37.966,43.445 L -37.942,44.135 L -37.913,44.874 L -37.903,45.138  L -37.886,45.444 L -33.36,45.4619 L -33.36,37.5446 L -32.9906,37.5446 L -32.8236,37.5446 L -32.823,37.421  L -32.688,35.267 L -32.32,33.452 L -32.0413,32.5 L 17.4176,32.5 L 17.696,33.452 L 18.045,35.267  L 18.173,37 L 18.1751,37.5455 L 18.64,37.5454 L 18.64,45.482 L 23.22,45.482 z M 19.296,-28.612 L 19.08,-28.727 L 19.296,-28.612 z M 17.9816,-28.643 L 17.907,-28.612 L 17.907,-28.612 z M -11.9183,-27.7865 L -12.2942,-27.5949 L -12.3365,-27.5734 z M 17.717,-26.689 L 18.357,-26.347 L 18.357,-26.347 z M -21.455,-25.535 L -21.4551,-25.535 L -21.811,-25.451 z M -20.083,-24.2972 L -20.139,-24.5117 L -20.083,-24.2972 z M -37.228,-10.312 L -37.5698,-10.1831 L -37.57,-10.183 z M 24.4754,-1.55859 L 24.1675,-1.91278 L 23.9841,-2.34478 L 23.9432,-2.81229 L 24.0488,-3.26957 L 24.2905,-3.67184  L 26.2188,-5.96997 L 26.573,-6.27786 L 27.005,-6.46124 L 27.4725,-6.50214 L 27.8768,-6.40881 L 27.9298,-6.39657  L 28.3321,-6.15486 L 32.9284,-2.29813 L 29.0716,2.29813 z M 22.7168,23.5697 L 22.6071,23.7339 L 22.5574,23.8083 z M -35.719,26.319 L -35.362,26.402 L -35.362,26.402 z " fill-rule="evenodd" />
+    </g>
+  </defs>
+  <rect x="0" y="0" width="1600" height="980" rx="0" fill="white" stroke="none" stroke-width="2" />
+  <text x="800" y="55" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="middle" fill="#1f2933">Calcular a escala pretendida para a palma</text>
+  <text x="800" y="93" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#1f2933">Paraglider Hand · C.5.2 · C.5.4</text>
+  <rect x="40" y="119" width="1520" height="100" rx="14" fill="#dce9f6" stroke="none" stroke-width="2" />
+  <text x="800" y="181" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#1f2933">overall_scale = palm_breadth_mm / 66,4</text>
+  <rect x="40" y="245" width="850" height="595" rx="16" fill="white" stroke="#59636d" stroke-width="2" />
+  <rect x="930" y="245" width="630" height="595" rx="16" fill="white" stroke="#59636d" stroke-width="2" />
+  <text x="65" y="284" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#1f2933">Leitura visual da relação</text>
+  <g id="diagrama" transform="translate(65,310)" inkscape:groupmode="layer" inkscape:label="Diagrama">
+    <g transform="translate(195.0,220.0) scale(2.968207202849479,2.968207202849479)">
+      <use fill="#ddefea" stroke="#59636d" stroke-width="0.45" stroke-linejoin="round" fill-rule="evenodd" xlink:href="#geom_paraglider_palma" />
+    </g>
+    <text x="195" y="35" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#1f2933">Referência de escala</text>
+    <text x="195" y="406" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#1f2933">1,000000</text>
+    <g transform="translate(605.0,220.0) scale(2.860922605156124,2.860922605156124)">
+      <use fill="#f8e7dd" stroke="#59636d" stroke-width="0.45" stroke-linejoin="round" fill-rule="evenodd" xlink:href="#geom_paraglider_palma" />
+    </g>
+    <text x="605" y="35" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#1f2933">Escala pretendida</text>
+    <text x="605" y="406" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#1f2933">0,963855</text>
+    <line x1="365" y1="215" x2="430" y2="215" stroke="#59636d" stroke-width="2" marker-end="url(#arrow)" />
+    <text x="400" y="468" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#1f2933">Contornos do modelo; a comparação conserva a mesma escala gráfica.</text>
+  </g>
+  <text x="956" y="284" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#1f2933">Como interpretar</text>
+  <text x="956" y="327" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">A largura introduzida é dividida pela referência de 66,4 mm.</text>
+  <text x="956" y="358" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">O resultado define uma escala uniforme da palma. O</text>
+  <text x="956" y="389" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">comprimento e a espessura da palma não são deformados</text>
+  <text x="956" y="420" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">independentemente por esta regra.</text>
+  <rect x="951" y="507" width="588" height="228" rx="12" fill="#e8e1f2" stroke="none" stroke-width="2" />
+  <text x="974" y="545" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#1f2933">Exemplo de cálculo</text>
+  <text x="974" y="583" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1f2933">palm_breadth_mm = 64 mm</text>
+  <text x="974" y="619" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1f2933">overall_scale = 64 / 66,4</text>
+  <text x="974" y="655" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#1f2933">overall_scale ≈ 0,963855</text>
+  <text x="956" y="776" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#1f2933">66,4 mm é a referência usada na transformação.</text>
+  <rect x="40" y="864" width="1520" height="65" rx="12" fill="#f7f4fa" stroke="none" stroke-width="2" />
+  <text x="62" y="891" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#1f2933">A figura mostra a escala pretendida; a palma Reborn exige ainda a compensação do fator interno 1,25.</text>
+  <text x="800" y="959" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#1f2933">Esquema vetorial · Projeção da palma Reborn, com o fator interno removido para a referência</text>
+</svg>

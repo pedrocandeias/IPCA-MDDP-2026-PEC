@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1600" height="980" viewBox="0 0 1600 980" version="1.1" role="img" aria-labelledby="title desc">
+  <title id="title">Ler a curva de alcance total do dedo</title>
+  <desc id="desc">A referência de alcance total local é 60,85 mm quando a alavanca len vale zero. A inclinação muda consoante o sinal da alavanca: o encurtamento e o alongamento seguem segmentos de reta distintos. O intervalo interno de len é [−22; 50]. A curva foi calibrada sobre geometria, não sobre uma amostra anatómica.</desc>
+  <metadata>{"section": "C.4.2", "formula": ["R(len) = 60,85 + k × len", "k = 1,328 para len &lt; 0; k = 1,584 para len ≥ 0"], "source": "cyborg-beast/cyborg_beast.scad", "diagram": "curve_total", "vector_only": true}</metadata>
+  <defs>
+    <marker id="arrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L11,5.5 L0,11 Z" fill="#59636d" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="980" rx="0" fill="white" stroke="none" stroke-width="2" />
+  <text x="800" y="55" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="middle" fill="#1f2933">Ler a curva de alcance total do dedo</text>
+  <text x="800" y="93" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#1f2933">Cyborg Beast · C.4.2</text>
+  <rect x="40" y="119" width="1520" height="100" rx="14" fill="#dce9f6" stroke="none" stroke-width="2" />
+  <text x="800" y="160" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#1f2933">R(len) = 60,85 + k × len</text>
+  <text x="800" y="195" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#1f2933">k = 1,328 para len &lt; 0; k = 1,584 para len ≥ 0</text>
+  <rect x="40" y="245" width="850" height="595" rx="16" fill="white" stroke="#59636d" stroke-width="2" />
+  <rect x="930" y="245" width="630" height="595" rx="16" fill="white" stroke="#59636d" stroke-width="2" />
+  <text x="65" y="284" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#1f2933">Leitura visual da relação</text>
+  <g id="diagrama" transform="translate(65,310)" inkscape:groupmode="layer" inkscape:label="Diagrama">
+    <line x1="85" y1="349.61538461538464" x2="735" y2="349.61538461538464" stroke="#d8dde0" stroke-width="1" />
+    <text x="73" y="355.61538461538464" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#1f2933">30</text>
+    <line x1="85" y1="271.30384615384617" x2="735" y2="271.30384615384617" stroke="#d8dde0" stroke-width="1" />
+    <text x="73" y="277.30384615384617" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#1f2933">60,85</text>
+    <line x1="85" y1="171.9230769230769" x2="735" y2="171.9230769230769" stroke="#d8dde0" stroke-width="1" />
+    <text x="73" y="177.9230769230769" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#1f2933">100</text>
+    <line x1="85" y1="70.38461538461536" x2="735" y2="70.38461538461536" stroke="#d8dde0" stroke-width="1" />
+    <text x="73" y="76.38461538461536" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#1f2933">140</text>
+    <line x1="85.0" y1="375" x2="85.0" y2="382" stroke="#59636d" stroke-width="2" />
+    <text x="85.0" y="406" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#1f2933">−22</text>
+    <line x1="283.6111111111111" y1="375" x2="283.6111111111111" y2="382" stroke="#59636d" stroke-width="2" />
+    <text x="283.6111111111111" y="406" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#1f2933">0</text>
+    <line x1="373.88888888888886" y1="375" x2="373.88888888888886" y2="382" stroke="#59636d" stroke-width="2" />
+    <text x="373.88888888888886" y="406" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#1f2933">10</text>
+    <line x1="509.30555555555554" y1="375" x2="509.30555555555554" y2="382" stroke="#59636d" stroke-width="2" />
+    <text x="509.30555555555554" y="406" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#1f2933">25</text>
+    <line x1="735.0" y1="375" x2="735.0" y2="382" stroke="#59636d" stroke-width="2" />
+    <text x="735.0" y="406" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#1f2933">50</text>
+    <line x1="85" y1="375" x2="755" y2="375" stroke="#59636d" stroke-width="2" marker-end="url(#arrow)" />
+    <line x1="85" y1="375" x2="85" y2="30" stroke="#59636d" stroke-width="2" marker-end="url(#arrow)" />
+    <line x1="283.6111111111111" y1="45" x2="283.6111111111111" y2="375" stroke="#59636d" stroke-width="1.3" stroke-dasharray="6 5" />
+    <polyline points="85.000,345.468 87.708,344.456 90.417,343.445 93.125,342.434 95.833,341.422 98.542,340.411 101.250,339.400 103.958,338.388 106.667,337.377 109.375,336.366 112.083,335.354 114.792,334.343 117.500,333.332 120.208,332.320 122.917,331.309 125.625,330.298 128.333,329.286 131.042,328.275 133.750,327.264 136.458,326.252 139.167,325.241 141.875,324.230 144.583,323.218 147.292,322.207 150.000,321.196 152.708,320.184 155.417,319.173 158.125,318.162 160.833,317.150 163.542,316.139 166.250,315.128 168.958,314.117 171.667,313.105 174.375,312.094 177.083,311.083 179.792,310.071 182.500,309.060 185.208,308.049 187.917,307.037 190.625,306.026 193.333,305.015 196.042,304.003 198.750,302.992 201.458,301.981 204.167,300.969 206.875,299.958 209.583,298.947 212.292,297.935 215.000,296.924 217.708,295.913 220.417,294.901 223.125,293.890 225.833,292.879 228.542,291.867 231.250,290.856 233.958,289.845 236.667,288.833 239.375,287.822 242.083,286.811 244.792,285.799 247.500,284.788 250.208,283.777 252.917,282.766 255.625,281.754 258.333,280.743 261.042,279.732 263.750,278.720 266.458,277.709 269.167,276.698 271.875,275.686 274.583,274.675 277.292,273.664 280.000,272.652 282.708,271.641 285.417,270.500 288.125,269.293 290.833,268.087 293.542,266.881 296.250,265.675 298.958,264.468 301.667,263.262 304.375,262.056 307.083,260.849 309.792,259.643 312.500,258.437 315.208,257.231 317.917,256.024 320.625,254.818 323.333,253.612 326.042,252.406 328.750,251.199 331.458,249.993 334.167,248.787 336.875,247.580 339.583,246.374 342.292,245.168 345.000,243.962 347.708,242.755 350.417,241.549 353.125,240.343 355.833,239.136 358.542,237.930 361.250,236.724 363.958,235.518 366.667,234.311 369.375,233.105 372.083,231.899 374.792,230.693 377.500,229.486 380.208,228.280 382.917,227.074 385.625,225.867 388.333,224.661 391.042,223.455 393.750,222.249 396.458,221.042 399.167,219.836 401.875,218.630 404.583,217.423 407.292,216.217 410.000,215.011 412.708,213.805 415.417,212.598 418.125,211.392 420.833,210.186 423.542,208.980 426.250,207.773 428.958,206.567 431.667,205.361 434.375,204.154 437.083,202.948 439.792,201.742 442.500,200.536 445.208,199.329 447.917,198.123 450.625,196.917 453.333,195.710 456.042,194.504 458.750,193.298 461.458,192.092 464.167,190.885 466.875,189.679 469.583,188.473 472.292,187.267 475.000,186.060 477.708,184.854 480.417,183.648 483.125,182.441 485.833,181.235 488.542,180.029 491.250,178.823 493.958,177.616 496.667,176.410 499.375,175.204 502.083,173.998 504.792,172.791 507.500,171.585 510.208,170.379 512.917,169.172 515.625,167.966 518.333,166.760 521.042,165.554 523.750,164.347 526.458,163.141 529.167,161.935 531.875,160.728 534.583,159.522 537.292,158.316 540.000,157.110 542.708,155.903 545.417,154.697 548.125,153.491 550.833,152.285 553.542,151.078 556.250,149.872 558.958,148.666 561.667,147.459 564.375,146.253 567.083,145.047 569.792,143.841 572.500,142.634 575.208,141.428 577.917,140.222 580.625,139.015 583.333,137.809 586.042,136.603 588.750,135.397 591.458,134.190 594.167,132.984 596.875,131.778 599.583,130.572 602.292,129.365 605.000,128.159 607.708,126.953 610.417,125.746 613.125,124.540 615.833,123.334 618.542,122.128 621.250,120.921 623.958,119.715 626.667,118.509 629.375,117.302 632.083,116.096 634.792,114.890 637.500,113.684 640.208,112.477 642.917,111.271 645.625,110.065 648.333,108.859 651.042,107.652 653.750,106.446 656.458,105.240 659.167,104.033 661.875,102.827 664.583,101.621 667.292,100.415 670.000,99.208 672.708,98.002 675.417,96.796 678.125,95.590 680.833,94.383 683.542,93.177 686.250,91.971 688.958,90.764 691.667,89.558 694.375,88.352 697.083,87.146 699.792,85.939 702.500,84.733 705.208,83.527 707.917,82.320 710.625,81.114 713.333,79.908 716.042,78.702 718.750,77.495 721.458,76.289 724.167,75.083 726.875,73.877 729.583,72.670 732.292,71.464 735.000,70.258" fill="none" stroke="#59636d" stroke-width="3.5" />
+    <circle cx="373.88888888888886" cy="231.0946153846154" r="6" fill="#b5453c" />
+    <text x="387.88888888888886" y="216.0946153846154" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#1f2933">10 → 76,69 mm</text>
+    <text x="400" y="438" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#1f2933">Alavanca len · alcance local em mm</text>
+    <text x="400" y="482" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#1f2933">Curva calculada pela fórmula; não representa novas medições.</text>
+  </g>
+  <text x="956" y="284" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#1f2933">Como interpretar</text>
+  <text x="956" y="327" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">A referência de alcance total local é 60,85 mm quando a</text>
+  <text x="956" y="358" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">alavanca len vale zero. A inclinação muda consoante o</text>
+  <text x="956" y="389" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">sinal da alavanca: o encurtamento e o alongamento</text>
+  <text x="956" y="420" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">seguem segmentos de reta distintos.</text>
+  <rect x="951" y="507" width="588" height="228" rx="12" fill="#e8e1f2" stroke="none" stroke-width="2" />
+  <text x="974" y="545" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#1f2933">Exemplo de cálculo</text>
+  <text x="974" y="583" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1f2933">len = −12 → R = 44,914 mm</text>
+  <text x="974" y="619" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1f2933">len = 0 → R = 60,85 mm</text>
+  <text x="974" y="655" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#1f2933">len = 10 → R = 76,69 mm</text>
+  <text x="956" y="776" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#1f2933">len é um parâmetro geométrico interno; R é o alcance local.</text>
+  <rect x="40" y="864" width="1520" height="65" rx="12" fill="#f7f4fa" stroke="none" stroke-width="2" />
+  <text x="62" y="891" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#1f2933">O intervalo interno de len é [−22; 50]. A curva foi calibrada sobre geometria, não sobre uma amostra anatómica.</text>
+  <text x="800" y="959" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#1f2933">Esquema vetorial · Relações conferidas no manuscrito e no código local</text>
+</svg>

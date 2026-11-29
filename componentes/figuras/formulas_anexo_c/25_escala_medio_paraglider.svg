@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="980" viewBox="0 0 1600 980" version="1.1" role="img" aria-labelledby="title desc">
+  <title id="title">Definir a escala-base dos módulos digitais</title>
+  <desc id="desc">O comprimento do dedo médio é dividido pela referência de 57,6 mm. O fator obtido define a escala-base usada pelos módulos digitais. A figura ilustra o efeito dessa escala sobre o contorno de um segmento distal. A projeção mostra um componente; a referência de 57,6 mm pertence ao cálculo do dedo completo.</desc>
+  <metadata>{"section": "C.5.2 · C.5.4", "formula": ["global_scale = L_médio / 57,6"], "source": "paraglider_hand/paraglider_hand.scad", "diagram": "scale", "vector_only": true}</metadata>
+  <defs>
+    <marker id="arrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L11,5.5 L0,11 Z" fill="#59636d" />
+    </marker>
+    <g id="geom_paraglider_ponta">
+      <path d=" M -3,23 L 3,23 L 3,23.9288 L 5.78225,23.9288 L 5.52309,-0.39964 L 5.52228,-0.402038  L 5.525,-1.11939 L 4.36655,-13.328 L 3.95691,-16.4581 L 3.78772,-17.5377 L 3.2967,-18.5116 L 2.53192,-19.2845  L 2.33302,-19.4054 L 1.46368,-19.8531 L 0.5,-20.0073 L -0.5,-20.0073 L -1.46368,-19.8531 L -2.33302,-19.4054  L -2.53192,-19.2845 L -3.2967,-18.5116 L -3.78772,-17.5377 L -4.52216,-13.2331 L -5.525,-1.11939 L -5.49616,-0.421275  L -5.50423,-0.399501 L -5.75891,23.9288 L -3,23.9288 z " fill-rule="evenodd" />
+    </g>
+  </defs>
+  <rect x="0" y="0" width="1600" height="980" rx="0" fill="white" stroke="none" stroke-width="2" />
+  <text x="800" y="55" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="middle" fill="#1f2933">Definir a escala-base dos módulos digitais</text>
+  <text x="800" y="93" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#1f2933">Paraglider Hand · C.5.2 · C.5.4</text>
+  <rect x="40" y="119" width="1520" height="100" rx="14" fill="#dce9f6" stroke="none" stroke-width="2" />
+  <text x="800" y="181" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#1f2933">global_scale = L_médio / 57,6</text>
+  <rect x="40" y="245" width="850" height="595" rx="16" fill="white" stroke="#59636d" stroke-width="2" />
+  <rect x="930" y="245" width="630" height="595" rx="16" fill="white" stroke="#59636d" stroke-width="2" />
+  <text x="65" y="284" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#1f2933">Leitura visual da relação</text>
+  <g id="diagrama" transform="translate(65,310)" inkscape:groupmode="layer" inkscape:label="Diagrama">
+    <g transform="translate(194.93115310644322,208.4326009818805) scale(5.8994767400838946,5.8994767400838946)">
+      <use fill="#ddefea" stroke="#59636d" stroke-width="0.45" stroke-linejoin="round" fill-rule="evenodd" xlink:href="#geom_paraglider_ponta" />
+    </g>
+    <text x="195" y="35" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#1f2933">Referência de escala</text>
+    <text x="195" y="406" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#1f2933">1,000000</text>
+    <g transform="translate(604.9282844858784,207.9506260227922) scale(6.145288270920724,6.145288270920724)">
+      <use fill="#f8e7dd" stroke="#59636d" stroke-width="0.45" stroke-linejoin="round" fill-rule="evenodd" xlink:href="#geom_paraglider_ponta" />
+    </g>
+    <text x="605" y="35" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#1f2933">Escala do médio</text>
+    <text x="605" y="406" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#1f2933">1,041667</text>
+    <line x1="365" y1="215" x2="430" y2="215" stroke="#59636d" stroke-width="2" marker-end="url(#arrow)" />
+    <text x="400" y="468" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#1f2933">Contornos do modelo; a comparação conserva a mesma escala gráfica.</text>
+  </g>
+  <text x="956" y="284" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#1f2933">Como interpretar</text>
+  <text x="956" y="327" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">O comprimento do dedo médio é dividido pela referência de</text>
+  <text x="956" y="358" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">57,6 mm. O fator obtido define a escala-base usada pelos</text>
+  <text x="956" y="389" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">módulos digitais. A figura ilustra o efeito dessa escala sobre</text>
+  <text x="956" y="420" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">o contorno de um segmento distal.</text>
+  <rect x="951" y="507" width="588" height="228" rx="12" fill="#e8e1f2" stroke="none" stroke-width="2" />
+  <text x="974" y="545" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#1f2933">Exemplo de cálculo</text>
+  <text x="974" y="583" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1f2933">L_médio = 60 mm</text>
+  <text x="974" y="619" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1f2933">global_scale = 60 / 57,6</text>
+  <text x="974" y="655" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#1f2933">global_scale ≈ 1,041667</text>
+  <text x="956" y="776" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#1f2933">57,6 mm é a referência nominal do dedo, não da ponta isolada.</text>
+  <rect x="40" y="864" width="1520" height="65" rx="12" fill="#f7f4fa" stroke="none" stroke-width="2" />
+  <text x="62" y="891" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#1f2933">A projeção mostra um componente; a referência de 57,6 mm pertence ao cálculo do dedo completo.</text>
+  <text x="800" y="959" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#1f2933">Esquema vetorial · Projeção do módulo distal Paraglider; comparação de escala uniforme</text>
+</svg>

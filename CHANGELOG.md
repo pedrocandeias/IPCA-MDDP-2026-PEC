@@ -2,6 +2,8 @@
 
 ## 2026-11-29
 
+- Atualizados o espelho Markdown da dissertação e as figuras 3.1 e C.1; acrescentadas as figuras das fórmulas do Anexo C, a calibração do polegar da Cyborg Beast e o conjunto de metadados antropométricos de 05/10/2026. Ativado o Git LFS para os dois pacotes ZIP do suplemento 4 (acima de 100 MB), com os respetivos *hooks* em `tools/hooks/`.
+
 - Passada para o submódulo privado toda a pasta `docs/` (documentos da defesa, cópia Word da dissertação, guias e notas de ferramentas); no repositório público `docs` fica apenas como ligação local ignorada pelo Git. `AGENTS.md` e `STYLE_AND_TONE_CODEX.md` deixam de ser versionados. Retiradas do README as ligações para esses ficheiros. Atualizados os suplementos públicos (descrições, relatórios de dimensionamento por IA, protocolos e guia em ODT/PDF, pacotes de distribuição); os dois pacotes ZIP do suplemento 4 excedem 100 MB e não foram incluídos.
 
 - Homepage do projeto: acrescentado um cartão dedicado ao PEC HAND, texto branco nos botões do HandFab e descrição «exportação para impressão 3D». Atualizado o apontador do submódulo privado.

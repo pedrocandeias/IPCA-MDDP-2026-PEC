@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1600" height="980" viewBox="0 0 1600 980" version="1.1" role="img" aria-labelledby="title desc">
+  <title id="title">Adicionar uma parede ao furo do conector</title>
+  <desc id="desc">O diâmetro do furo é dividido por dois para obter o raio interior. Uma parede radial de 1,2 mm é acrescentada para determinar o raio exterior de cada lóbulo do conector flexível. A parede de 1,2 mm é uma decisão codificada; não resulta de um ensaio material realizado no estudo.</desc>
+  <metadata>{"section": "C.3.2", "formula": ["h_lobe_r = joint_dia / 2 + 1,2"], "source": "flexy_beast/flexy_beast.scad", "diagram": "lobe", "vector_only": true}</metadata>
+  <defs>
+    <marker id="arrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L11,5.5 L0,11 Z" fill="#59636d" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="980" rx="0" fill="white" stroke="none" stroke-width="2" />
+  <text x="800" y="55" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="middle" fill="#1f2933">Adicionar uma parede ao furo do conector</text>
+  <text x="800" y="93" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#1f2933">Flexy Beast · C.3.2</text>
+  <rect x="40" y="119" width="1520" height="100" rx="14" fill="#dce9f6" stroke="none" stroke-width="2" />
+  <text x="800" y="181" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#1f2933">h_lobe_r = joint_dia / 2 + 1,2</text>
+  <rect x="40" y="245" width="850" height="595" rx="16" fill="white" stroke="#59636d" stroke-width="2" />
+  <rect x="930" y="245" width="630" height="595" rx="16" fill="white" stroke="#59636d" stroke-width="2" />
+  <text x="65" y="284" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#1f2933">Leitura visual da relação</text>
+  <g id="diagrama" transform="translate(65,310)" inkscape:groupmode="layer" inkscape:label="Diagrama">
+    <circle cx="405" cy="225" r="155" fill="#ddefea" stroke="#59636d" stroke-width="2.5" />
+    <circle cx="405" cy="225" r="115.42553191489361" fill="white" stroke="#59636d" stroke-width="2" />
+    <line x1="405" y1="225" x2="560" y2="225" stroke="#59636d" stroke-width="2" marker-end="url(#arrow)" />
+    <text x="420" y="205" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#1f2933">r = 4,7 mm</text>
+    <line x1="405" y1="225" x2="405" y2="109.57446808510639" stroke="#59636d" stroke-width="2" marker-end="url(#arrow)" />
+    <text x="385" y="160" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#1f2933">3,5 mm</text>
+    <line x1="250" y1="225" x2="289.5744680851064" y2="225" stroke="#59636d" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)" />
+    <text x="235" y="285" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="end" fill="#1f2933">1,2 mm</text>
+    <text x="405" y="451" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#1f2933">Raio do furo + parede = raio exterior do lóbulo</text>
+  </g>
+  <text x="956" y="284" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#1f2933">Como interpretar</text>
+  <text x="956" y="327" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">O diâmetro do furo é dividido por dois para obter o raio</text>
+  <text x="956" y="358" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">interior. Uma parede radial de 1,2 mm é acrescentada para</text>
+  <text x="956" y="389" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">determinar o raio exterior de cada lóbulo do conector</text>
+  <text x="956" y="420" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">flexível.</text>
+  <rect x="951" y="507" width="588" height="228" rx="12" fill="#e8e1f2" stroke="none" stroke-width="2" />
+  <text x="974" y="545" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#1f2933">Exemplo de cálculo</text>
+  <text x="974" y="583" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1f2933">joint_dia = 7 mm</text>
+  <text x="974" y="619" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1f2933">Raio interior = 7 / 2 = 3,5 mm</text>
+  <text x="974" y="655" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#1f2933">h_lobe_r = 3,5 + 1,2 = 4,7 mm</text>
+  <text x="956" y="776" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#1f2933">joint_dia: diâmetro local do furo; h_lobe_r: raio exterior.</text>
+  <rect x="40" y="864" width="1520" height="65" rx="12" fill="#f7f4fa" stroke="none" stroke-width="2" />
+  <text x="62" y="891" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#1f2933">A parede de 1,2 mm é uma decisão codificada; não resulta de um ensaio material realizado no estudo.</text>
+  <text x="800" y="959" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#1f2933">Esquema vetorial · Secção geométrica construída a partir das primitivas do conector</text>
+</svg>

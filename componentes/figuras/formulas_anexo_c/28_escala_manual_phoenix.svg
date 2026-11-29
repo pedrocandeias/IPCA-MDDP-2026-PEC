@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1600" height="980" viewBox="0 0 1600 980" version="1.1" role="img" aria-labelledby="title desc">
+  <title id="title">Limitar a percentagem de escala introduzida manualmente</title>
+  <desc id="desc">Quando existe uma percentagem manual positiva, a função restringe-a ao intervalo de 100% a 160%. Valores inferiores são elevados a 100%; valores superiores são reduzidos a 160%. Zero ativa o percurso automático. HandPerc_override = 0 não significa escala zero: seleciona o cálculo automático a partir da largura da palma.</desc>
+  <metadata>{"section": "C.6.2", "formula": ["HandPerc = limitar(HandPerc_override, 100, 160), se override &gt; 0"], "source": "unlimbed_phoenix_hand/UnLimbitedPhoenix.scad; phoenix_assembly.scad", "diagram": "clamp_manual", "vector_only": true}</metadata>
+  <defs>
+    <marker id="arrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L11,5.5 L0,11 Z" fill="#59636d" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1600" height="980" rx="0" fill="white" stroke="none" stroke-width="2" />
+  <text x="800" y="55" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="middle" fill="#1f2933">Limitar a percentagem de escala introduzida manualmente</text>
+  <text x="800" y="93" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#1f2933">UnLimbited Phoenix · C.6.2</text>
+  <rect x="40" y="119" width="1520" height="100" rx="14" fill="#dce9f6" stroke="none" stroke-width="2" />
+  <text x="800" y="181" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#1f2933">HandPerc = limitar(HandPerc_override, 100, 160), se override &gt; 0</text>
+  <rect x="40" y="245" width="850" height="595" rx="16" fill="white" stroke="#59636d" stroke-width="2" />
+  <rect x="930" y="245" width="630" height="595" rx="16" fill="white" stroke="#59636d" stroke-width="2" />
+  <text x="65" y="284" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#1f2933">Leitura visual da relação</text>
+  <g id="diagrama" transform="translate(65,310)" inkscape:groupmode="layer" inkscape:label="Diagrama">
+    <line x1="85" y1="309.0" x2="735" y2="309.0" stroke="#d8dde0" stroke-width="1" />
+    <text x="73" y="315.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#1f2933">100</text>
+    <line x1="85" y1="210.0" x2="735" y2="210.0" stroke="#d8dde0" stroke-width="1" />
+    <text x="73" y="216.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#1f2933">130</text>
+    <line x1="85" y1="111.0" x2="735" y2="111.0" stroke="#d8dde0" stroke-width="1" />
+    <text x="73" y="117.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#1f2933">160</text>
+    <line x1="85.0" y1="375" x2="85.0" y2="382" stroke="#59636d" stroke-width="2" />
+    <text x="85.0" y="406" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#1f2933">40</text>
+    <line x1="241.0" y1="375" x2="241.0" y2="382" stroke="#59636d" stroke-width="2" />
+    <text x="241.0" y="406" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#1f2933">76</text>
+    <line x1="345.0" y1="375" x2="345.0" y2="382" stroke="#59636d" stroke-width="2" />
+    <text x="345.0" y="406" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#1f2933">100</text>
+    <line x1="475.0" y1="375" x2="475.0" y2="382" stroke="#59636d" stroke-width="2" />
+    <text x="475.0" y="406" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#1f2933">130</text>
+    <line x1="605.0" y1="375" x2="605.0" y2="382" stroke="#59636d" stroke-width="2" />
+    <text x="605.0" y="406" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#1f2933">160</text>
+    <line x1="735.0" y1="375" x2="735.0" y2="382" stroke="#59636d" stroke-width="2" />
+    <text x="735.0" y="406" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#1f2933">190</text>
+    <line x1="85" y1="375" x2="755" y2="375" stroke="#59636d" stroke-width="2" marker-end="url(#arrow)" />
+    <line x1="85" y1="375" x2="85" y2="30" stroke="#59636d" stroke-width="2" marker-end="url(#arrow)" />
+    <line x1="345.0" y1="45" x2="345.0" y2="375" stroke="#59636d" stroke-width="1.3" stroke-dasharray="6 5" />
+    <line x1="605.0" y1="45" x2="605.0" y2="375" stroke="#59636d" stroke-width="1.3" stroke-dasharray="6 5" />
+    <polyline points="85.000,309.000 87.708,309.000 90.417,309.000 93.125,309.000 95.833,309.000 98.542,309.000 101.250,309.000 103.958,309.000 106.667,309.000 109.375,309.000 112.083,309.000 114.792,309.000 117.500,309.000 120.208,309.000 122.917,309.000 125.625,309.000 128.333,309.000 131.042,309.000 133.750,309.000 136.458,309.000 139.167,309.000 141.875,309.000 144.583,309.000 147.292,309.000 150.000,309.000 152.708,309.000 155.417,309.000 158.125,309.000 160.833,309.000 163.542,309.000 166.250,309.000 168.958,309.000 171.667,309.000 174.375,309.000 177.083,309.000 179.792,309.000 182.500,309.000 185.208,309.000 187.917,309.000 190.625,309.000 193.333,309.000 196.042,309.000 198.750,309.000 201.458,309.000 204.167,309.000 206.875,309.000 209.583,309.000 212.292,309.000 215.000,309.000 217.708,309.000 220.417,309.000 223.125,309.000 225.833,309.000 228.542,309.000 231.250,309.000 233.958,309.000 236.667,309.000 239.375,309.000 242.083,309.000 244.792,309.000 247.500,309.000 250.208,309.000 252.917,309.000 255.625,309.000 258.333,309.000 261.042,309.000 263.750,309.000 266.458,309.000 269.167,309.000 271.875,309.000 274.583,309.000 277.292,309.000 280.000,309.000 282.708,309.000 285.417,309.000 288.125,309.000 290.833,309.000 293.542,309.000 296.250,309.000 298.958,309.000 301.667,309.000 304.375,309.000 307.083,309.000 309.792,309.000 312.500,309.000 315.208,309.000 317.917,309.000 320.625,309.000 323.333,309.000 326.042,309.000 328.750,309.000 331.458,309.000 334.167,309.000 336.875,309.000 339.583,309.000 342.292,309.000 345.000,309.000 347.708,306.938 350.417,304.875 353.125,302.812 355.833,300.750 358.542,298.688 361.250,296.625 363.958,294.562 366.667,292.500 369.375,290.438 372.083,288.375 374.792,286.312 377.500,284.250 380.208,282.188 382.917,280.125 385.625,278.062 388.333,276.000 391.042,273.938 393.750,271.875 396.458,269.812 399.167,267.750 401.875,265.688 404.583,263.625 407.292,261.562 410.000,259.500 412.708,257.438 415.417,255.375 418.125,253.312 420.833,251.250 423.542,249.188 426.250,247.125 428.958,245.062 431.667,243.000 434.375,240.938 437.083,238.875 439.792,236.812 442.500,234.750 445.208,232.688 447.917,230.625 450.625,228.562 453.333,226.500 456.042,224.438 458.750,222.375 461.458,220.312 464.167,218.250 466.875,216.188 469.583,214.125 472.292,212.062 475.000,210.000 477.708,207.938 480.417,205.875 483.125,203.812 485.833,201.750 488.542,199.688 491.250,197.625 493.958,195.563 496.667,193.500 499.375,191.438 502.083,189.375 504.792,187.312 507.500,185.250 510.208,183.187 512.917,181.125 515.625,179.062 518.333,177.000 521.042,174.938 523.750,172.875 526.458,170.812 529.167,168.750 531.875,166.688 534.583,164.625 537.292,162.562 540.000,160.500 542.708,158.438 545.417,156.375 548.125,154.313 550.833,152.250 553.542,150.188 556.250,148.125 558.958,146.062 561.667,144.000 564.375,141.937 567.083,139.875 569.792,137.812 572.500,135.750 575.208,133.688 577.917,131.625 580.625,129.562 583.333,127.500 586.042,125.438 588.750,123.375 591.458,121.312 594.167,119.250 596.875,117.188 599.583,115.125 602.292,113.062 605.000,111.000 607.708,111.000 610.417,111.000 613.125,111.000 615.833,111.000 618.542,111.000 621.250,111.000 623.958,111.000 626.667,111.000 629.375,111.000 632.083,111.000 634.792,111.000 637.500,111.000 640.208,111.000 642.917,111.000 645.625,111.000 648.333,111.000 651.042,111.000 653.750,111.000 656.458,111.000 659.167,111.000 661.875,111.000 664.583,111.000 667.292,111.000 670.000,111.000 672.708,111.000 675.417,111.000 678.125,111.000 680.833,111.000 683.542,111.000 686.250,111.000 688.958,111.000 691.667,111.000 694.375,111.000 697.083,111.000 699.792,111.000 702.500,111.000 705.208,111.000 707.917,111.000 710.625,111.000 713.333,111.000 716.042,111.000 718.750,111.000 721.458,111.000 724.167,111.000 726.875,111.000 729.583,111.000 732.292,111.000 735.000,111.000" fill="none" stroke="#59636d" stroke-width="3.5" />
+    <circle cx="241.0" cy="309.0" r="6" fill="#b5453c" />
+    <text x="255.0" y="294.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#1f2933">76% → 100%</text>
+    <text x="400" y="438" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#1f2933">Percentagem manual → HandPerc (%)</text>
+    <text x="400" y="482" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#1f2933">Curva calculada pela fórmula; não representa novas medições.</text>
+  </g>
+  <text x="956" y="284" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#1f2933">Como interpretar</text>
+  <text x="956" y="327" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">Quando existe uma percentagem manual positiva, a função</text>
+  <text x="956" y="358" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">restringe-a ao intervalo de 100% a 160%. Valores inferiores</text>
+  <text x="956" y="389" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">são elevados a 100%; valores superiores são reduzidos a</text>
+  <text x="956" y="420" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#1f2933">160%. Zero ativa o percurso automático.</text>
+  <rect x="951" y="507" width="588" height="228" rx="12" fill="#e8e1f2" stroke="none" stroke-width="2" />
+  <text x="974" y="545" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#1f2933">Exemplo de cálculo</text>
+  <text x="974" y="583" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1f2933">Override = 76% → HandPerc = 100%</text>
+  <text x="974" y="619" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1f2933">Override = 125% → HandPerc = 125%</text>
+  <text x="974" y="655" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#1f2933">Override = 180% → HandPerc = 160%</text>
+  <text x="956" y="776" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#1f2933">Os exemplos ilustram a função; 180 excede o controlo declarado.</text>
+  <rect x="40" y="864" width="1520" height="65" rx="12" fill="#f7f4fa" stroke="none" stroke-width="2" />
+  <text x="62" y="891" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#1f2933">HandPerc_override = 0 não significa escala zero: seleciona o cálculo automático a partir da largura da palma.</text>
+  <text x="800" y="959" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#1f2933">Esquema vetorial · Relações conferidas no manuscrito e no código local</text>
+</svg>

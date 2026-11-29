@@ -1,14 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="647" viewBox="0 0 1800 647" role="img" aria-labelledby="title desc">
-  <title id="title">Processo interdisciplinar de desenvolvimento de uma prótese</title>
-  <desc id="desc">Seis fases ligam exploração a entrega, alimentadas por referências técnicas e pelo perfil do utilizador, com ciclos de correção, ajuste e novo teste.</desc>
-  <defs>
-    <marker id="arrow" markerWidth="14" markerHeight="14" refX="12.5" refY="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
-      <path d="M0,0 L14,7.0 L0,14 z" fill="#59636d"/>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1800"
+   height="647"
+   viewBox="0 0 1800 647"
+   role="img"
+   aria-labelledby="title desc"
+   version="1.1"
+   id="svg27"
+   sodipodi:docname="figura_3_1_processo_interdisciplinar_estilizada.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview27"
+     pagecolor="#ffffff"
+     bordercolor="#999999"
+     borderopacity="1"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.215438"
+     inkscape:cx="1510.5666"
+     inkscape:cy="264.5137"
+     inkscape:window-width="1648"
+     inkscape:window-height="915"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg27" />
+  <title
+     id="title">Processo interdisciplinar de desenvolvimento de uma prótese</title>
+  <desc
+     id="desc">Seis fases ligam exploração a entrega, alimentadas por referências técnicas e pelo perfil do utilizador, com ciclos de correção, ajuste e novo teste.</desc>
+  <defs
+     id="defs2">
+    <marker
+       id="arrow"
+       markerWidth="14"
+       markerHeight="14"
+       refX="12.5"
+       refY="7.0"
+       orient="auto-start-reverse"
+       markerUnits="userSpaceOnUse">
+      <path
+         d="M0,0 L14,7.0 L0,14 z"
+         fill="#59636d"
+         id="path1" />
     </marker>
-    <marker id="arrow-red" markerWidth="14" markerHeight="14" refX="12.5" refY="7.0" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
-      <path d="M0,0 L14,7.0 L0,14 z" fill="#b5453c"/>
+    <marker
+       id="arrow-red"
+       markerWidth="14"
+       markerHeight="14"
+       refX="12.5"
+       refY="7.0"
+       orient="auto-start-reverse"
+       markerUnits="userSpaceOnUse">
+      <path
+         d="M0,0 L14,7.0 L0,14 z"
+         fill="#b5453c"
+         id="path2" />
     </marker>
-    <style>
+    <style
+       id="style2">
       text { font-family: Arial, Helvetica, sans-serif; fill: #1f2933; }
       .outline { stroke: #59636d; stroke-width: 3; }
       .arrow { fill: none; stroke: #59636d; stroke-width: 3; marker-end: url(#arrow); }
@@ -17,41 +73,305 @@
       .red-dashed { fill: none; stroke: #b5453c; stroke-width: 2.5; stroke-dasharray: 12 9; marker-end: url(#arrow-red); }
     </style>
   </defs>
-  <rect width="100%" height="100%" fill="#ffffff"/>
-
-<rect x="20" y="50" width="250" height="210" rx="16" fill="#ddefea" stroke="#59636d" stroke-width="3" />
-<text text-anchor="middle" font-size="21" font-weight="700" fill="#1f2933"><tspan x="145" y="97.14">Referências técnicas</tspan></text>
-<text text-anchor="middle" font-size="17" font-weight="400" fill="#1f2933"><tspan x="145" y="134.78">Designs semelhantes</tspan><tspan x="145" y="158.78">Tecnologias disponíveis</tspan><tspan x="145" y="182.78">Dados do</tspan><tspan x="145" y="206.78">membro residual</tspan></text>
-<rect x="20" y="385" width="250" height="210" rx="16" fill="#f8e7dd" stroke="#59636d" stroke-width="3" />
-<text text-anchor="middle" font-size="21" font-weight="700" fill="#1f2933"><tspan x="145" y="432.14">Perfil do utilizador</tspan></text>
-<text text-anchor="middle" font-size="17" font-weight="400" fill="#1f2933"><tspan x="145" y="480.78">Capacidades</tspan><tspan x="145" y="505.78">Necessidades funcionais</tspan><tspan x="145" y="530.78">Preferências</tspan></text>
-<rect x="280" y="255" width="220" height="110" rx="14" fill="#ddefea" stroke="#59636d" stroke-width="3" />
-<text text-anchor="middle" font-size="24" font-weight="600" fill="#1f2933"><tspan x="390.0" y="318.16">Exploração</tspan></text>
-<rect x="530" y="255" width="220" height="110" rx="14" fill="#dce9f6" stroke="#59636d" stroke-width="3" />
-<text text-anchor="middle" font-size="24" font-weight="600" fill="#1f2933"><tspan x="640.0" y="318.16">Enquadramento</tspan></text>
-<rect x="780" y="255" width="220" height="110" rx="14" fill="#e8e1f2" stroke="#59636d" stroke-width="3" />
-<text text-anchor="middle" font-size="24" font-weight="600" fill="#1f2933"><tspan x="890.0" y="318.16">Conceito</tspan></text>
-<rect x="1030" y="255" width="220" height="110" rx="14" fill="#f8e7dd" stroke="#59636d" stroke-width="3" />
-<text text-anchor="middle" font-size="24" font-weight="600" fill="#1f2933"><tspan x="1140.0" y="318.16">Prototipagem</tspan></text>
-<rect x="1280" y="255" width="220" height="110" rx="14" fill="#f3ebdd" stroke="#59636d" stroke-width="3" />
-<text text-anchor="middle" font-size="24" font-weight="600" fill="#1f2933"><tspan x="1390.0" y="318.16">Teste</tspan></text>
-<rect x="1530" y="255" width="220" height="110" rx="14" fill="#edf1df" stroke="#59636d" stroke-width="3" />
-<text text-anchor="middle" font-size="24" font-weight="600" fill="#1f2933"><tspan x="1640.0" y="318.16">Entrega</tspan></text>
-<path d="M500 310 H530" class="arrow"/>
-<path d="M750 310 H780" class="arrow"/>
-<path d="M1000 310 H1030" class="arrow"/>
-<path d="M1250 310 H1280" class="arrow"/>
-<path d="M1500 310 H1530" class="arrow"/>
-<path d="M270 155 H275 V290 H280" class="arrow"/>
-<path d="M270 490 H275 V330 H280" class="arrow"/>
-<path d="M1640 255 V55 H890 V255" class="dashed"/>
-<rect x="780" y="445" width="220" height="100" rx="14" fill="#e8e1f2" stroke="#59636d" stroke-width="3" />
-<text text-anchor="middle" font-size="21" font-weight="600" fill="#1f2933"><tspan x="890.0" y="490.14">Correções</tspan><tspan x="890.0" y="514.14">de design</tspan></text>
-<path d="M890 445 V365" class="dashed"/>
-<rect x="1030" y="445" width="220" height="100" rx="14" fill="#f8e7dd" stroke="#59636d" stroke-width="3" />
-<text text-anchor="middle" font-size="21" font-weight="600" fill="#1f2933"><tspan x="1140.0" y="502.14">Ajustes</tspan></text>
-<path d="M1140 445 V365" class="dashed"/>
-<rect x="1280" y="445" width="220" height="100" rx="14" fill="#f3ebdd" stroke="#59636d" stroke-width="3" />
-<text text-anchor="middle" font-size="21" font-weight="600" fill="#1f2933"><tspan x="1390.0" y="502.14">Novo teste</tspan></text>
-<path d="M1390 445 V365" class="dashed"/>
+  <rect
+     x="20"
+     y="50"
+     width="250"
+     height="210"
+     rx="16"
+     fill="#ddefea"
+     stroke="#59636d"
+     stroke-width="3"
+     id="rect3" />
+  <text
+     text-anchor="middle"
+     font-size="21"
+     font-weight="700"
+     fill="#1f2933"
+     id="text3"><tspan
+       x="145"
+       y="97.14"
+       id="tspan3">Referências técnicas</tspan></text>
+  <text
+     text-anchor="middle"
+     font-size="17"
+     font-weight="400"
+     fill="#1f2933"
+     id="text7"><tspan
+       x="145"
+       y="134.78"
+       id="tspan4">Designs semelhantes</tspan><tspan
+       x="145"
+       y="158.78"
+       id="tspan5">Tecnologias disponíveis</tspan><tspan
+       x="145"
+       y="182.78"
+       id="tspan6">Dados do</tspan><tspan
+       x="145"
+       y="206.78"
+       id="tspan7">membro residual</tspan></text>
+  <rect
+     x="20"
+     y="385"
+     width="250"
+     height="210"
+     rx="16"
+     fill="#f8e7dd"
+     stroke="#59636d"
+     stroke-width="3"
+     id="rect7" />
+  <text
+     text-anchor="middle"
+     font-size="21"
+     font-weight="700"
+     fill="#1f2933"
+     id="text8"><tspan
+       x="145"
+       y="432.14"
+       id="tspan8">Perfil do utilizador</tspan></text>
+  <text
+     text-anchor="middle"
+     font-size="17"
+     font-weight="400"
+     fill="#1f2933"
+     id="text11"><tspan
+       x="145"
+       y="480.78"
+       id="tspan9">Capacidades</tspan><tspan
+       x="145"
+       y="505.78"
+       id="tspan10">Necessidades funcionais</tspan><tspan
+       x="145"
+       y="530.78"
+       id="tspan11">Preferências</tspan></text>
+  <rect
+     x="302.35449"
+     y="255"
+     width="220"
+     height="110"
+     rx="14"
+     fill="#ddefea"
+     stroke="#59636d"
+     stroke-width="3"
+     id="rect11" />
+  <text
+     text-anchor="middle"
+     font-size="24px"
+     font-weight="600"
+     fill="#1f2933"
+     id="text12"
+     x="18.354504"><tspan
+       x="408.35449"
+       y="318.16"
+       id="tspan12">Exploração</tspan></text>
+  <rect
+     x="550"
+     y="255"
+     width="220"
+     height="110"
+     rx="14"
+     fill="#dce9f6"
+     stroke="#59636d"
+     stroke-width="3"
+     id="rect12" />
+  <text
+     text-anchor="middle"
+     font-size="24px"
+     font-weight="600"
+     fill="#1f2933"
+     id="text13"
+     x="20"><tspan
+       x="660"
+       y="318.16"
+       id="tspan13">Enquadramento</tspan></text>
+  <rect
+     x="800"
+     y="255"
+     width="220"
+     height="110"
+     rx="14"
+     fill="#e8e1f2"
+     stroke="#59636d"
+     stroke-width="3"
+     id="rect13" />
+  <text
+     text-anchor="middle"
+     font-size="24px"
+     font-weight="600"
+     fill="#1f2933"
+     id="text14"
+     x="20"><tspan
+       x="910"
+       y="318.16"
+       id="tspan14">Conceito</tspan></text>
+  <rect
+     x="1050"
+     y="255"
+     width="220"
+     height="110"
+     rx="14"
+     fill="#f8e7dd"
+     stroke="#59636d"
+     stroke-width="3"
+     id="rect14" />
+  <text
+     text-anchor="middle"
+     font-size="24px"
+     font-weight="600"
+     fill="#1f2933"
+     id="text15"
+     x="20"><tspan
+       x="1160"
+       y="318.16"
+       id="tspan15">Prototipagem</tspan></text>
+  <rect
+     x="1300"
+     y="255"
+     width="220"
+     height="110"
+     rx="14"
+     fill="#f3ebdd"
+     stroke="#59636d"
+     stroke-width="3"
+     id="rect15" />
+  <text
+     text-anchor="middle"
+     font-size="24px"
+     font-weight="600"
+     fill="#1f2933"
+     id="text16"
+     x="20"><tspan
+       x="1410"
+       y="318.16"
+       id="tspan16">Teste</tspan></text>
+  <rect
+     x="1550"
+     y="255"
+     width="220"
+     height="110"
+     rx="14"
+     fill="#edf1df"
+     stroke="#59636d"
+     stroke-width="3"
+     id="rect16" />
+  <text
+     text-anchor="middle"
+     font-size="24px"
+     font-weight="600"
+     fill="#1f2933"
+     id="text17"
+     x="20"><tspan
+       x="1660"
+       y="318.16"
+       id="tspan17">Entrega</tspan></text>
+  <path
+     d="m 524,310 h 26"
+     class="arrow"
+     id="path17"
+     sodipodi:nodetypes="cc" />
+  <path
+     d="m 770,310 h 30"
+     class="arrow"
+     id="path18" />
+  <path
+     d="m 1020,310 h 30"
+     class="arrow"
+     id="path19" />
+  <path
+     d="m 1270,310 h 30"
+     class="arrow"
+     id="path20" />
+  <path
+     d="m 1520,310 h 30"
+     class="arrow"
+     id="path21" />
+  <path
+     d="m 270,155 h 5 v 135 h 25"
+     class="arrow"
+     id="path22"
+     sodipodi:nodetypes="cccc" />
+  <path
+     d="m 270,490 h 5 V 330 h 25"
+     class="arrow"
+     id="path23"
+     sodipodi:nodetypes="cccc" />
+  <path
+     d="M 1660,255 V 55 H 910 v 200"
+     class="dashed"
+     id="path24" />
+  <rect
+     x="800"
+     y="445"
+     width="220"
+     height="100"
+     rx="14"
+     fill="#e8e1f2"
+     stroke="#59636d"
+     stroke-width="3"
+     id="rect24" />
+  <text
+     text-anchor="middle"
+     font-size="21px"
+     font-weight="600"
+     fill="#1f2933"
+     id="text25"
+     x="20"><tspan
+       x="910"
+       y="490.14001"
+       id="tspan24">Correções</tspan><tspan
+       x="910"
+       y="514.14001"
+       id="tspan25">de design</tspan></text>
+  <path
+     d="M 910,445 V 365"
+     class="dashed"
+     id="path25" />
+  <rect
+     x="1050"
+     y="445"
+     width="220"
+     height="100"
+     rx="14"
+     fill="#f8e7dd"
+     stroke="#59636d"
+     stroke-width="3"
+     id="rect25" />
+  <text
+     text-anchor="middle"
+     font-size="21px"
+     font-weight="600"
+     fill="#1f2933"
+     id="text26"
+     x="20"><tspan
+       x="1160"
+       y="502.14001"
+       id="tspan26">Ajustes</tspan></text>
+  <path
+     d="M 1160,445 V 365"
+     class="dashed"
+     id="path26" />
+  <rect
+     x="1300"
+     y="445"
+     width="220"
+     height="100"
+     rx="14"
+     fill="#f3ebdd"
+     stroke="#59636d"
+     stroke-width="3"
+     id="rect26" />
+  <text
+     text-anchor="middle"
+     font-size="21px"
+     font-weight="600"
+     fill="#1f2933"
+     id="text27"
+     x="20"><tspan
+       x="1410"
+       y="502.14001"
+       id="tspan27">Novo teste</tspan></text>
+  <path
+     d="M 1410,445 V 365"
+     class="dashed"
+     id="path27" />
 </svg>

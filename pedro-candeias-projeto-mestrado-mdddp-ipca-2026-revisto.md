@@ -1,4 +1,4 @@
-Versão do documento: 0.4.114
+Versão do documento: 0.4.116
 
 <!-- Fonte: pedro-candeias-projeto-mestrado-mdddp-ipca-2026-revisto_v1_06102026-0210.odt; sincronização textual por tools/conversao/sincronizar_manuscrito_odt.py. -->
 
@@ -913,6 +913,8 @@ A Figura 2 representa esta diversidade tipológica através de exemplos de prót
 <img src="componentes/figuras/manuscrito_odt_2026_10_10/imagem_02.png" style="width:6.102in;height:5.8374in" />
 
 Figura 2 - Exemplos de próteses de membro superior impressas em 3D, ilustrando diversidade tipológica e construtiva.
+
+Nota. (a) Mão de Andrianesis: prótese de antebraço com acionamento elétrico; (b) mão de Gosselin: prótese de antebraço acionada pelo corpo; (c) Cyborg Beast: prótese de mão acionada pela flexão do punho; (d) Handiii COYOTE: prótese de antebraço com acionamento elétrico; (e) IVIANA 2.0: prótese de antebraço passiva estática; (f) Scand: prótese de antebraço passiva ajustável.
 
 Reproduzido de (ten Kate et al., 2017). 3D-printed upper limb prostheses: A review. Disability and Rehabilitation: Assistive Technology, 12(3), 300-314. https://doi.org/10.1080/17483107.2016.1253117
 
