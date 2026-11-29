@@ -2,6 +2,8 @@
 
 ## 2026-11-29
 
+- Cartão do PEC HAND: indicada a autoria («criado por Pedro Candeias»), retirada a nota sobre o estado experimental e simplificada a legenda da imagem.
+
 - Acrescentado à homepage (PT/EN) um cartão dedicado ao PEC HAND, protótipo paramétrico de prótese de membro superior, com render da variante acionada pelo pulso, ligação ao repositório no GitHub e ao HandFab, onde está disponível como modelo. Texto dos botões do HandFab passa a branco. A descrição do HandFab refere «exportação para impressão 3D», sem nomear formatos.
 
 ## 2026-10-26
