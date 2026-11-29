@@ -2,6 +2,8 @@
 
 ## 2026-11-29
 
+- Cartão do PEC HAND: o botão «PEC HAND no GitHub» aponta para a página do projeto (pedrocandeias.github.io/pechand) em vez do repositório.
+
 - Retirados do site os oito documentos da defesa (`defesa/`): apresentação, guião falado, preparação da defesa e perguntas do júri deixam de estar disponíveis por endereço direto.
 
 - Cartão do PEC HAND: indicada a autoria («criado por Pedro Candeias»), retirada a nota sobre o estado experimental e simplificada a legenda da imagem.
