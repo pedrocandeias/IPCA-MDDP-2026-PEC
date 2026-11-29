@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-29
+
+- Acrescentado à homepage (PT/EN) um cartão dedicado ao PEC HAND, protótipo paramétrico de prótese de membro superior, com render da variante acionada pelo pulso, ligação ao repositório no GitHub e ao HandFab, onde está disponível como modelo. Texto dos botões do HandFab passa a branco. A descrição do HandFab refere «exportação para impressão 3D», sem nomear formatos.
+
 ## 2026-10-26
 
 - Atualizada a interface da dissertação com botões de cabeçalho maiores e coloridos, navegação ampliada e gradiente HandFab partilhado. Atualizada a apresentação dos materiais públicos após a separação da investigação e dos geradores num submódulo privado; bibliografia consolidada mantida pública. Fonte: main, commit bc77aab.
