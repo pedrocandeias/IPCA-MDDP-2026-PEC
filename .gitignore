@@ -10,15 +10,8 @@ __pycache__/
 tools/.local/
 
 # Investigação e arquivo privados: ligações locais para o submódulo.
-/docs/versoes
-/docs/revisoes
-/docs/desenvolvimento
-/docs/elicit
-/docs/notas
+/docs
 /archive
-/docs/capitulos/text
-/docs/capitulos/html/cap_4_1.html
-/docs/capitulos/html/capitulo_4_3_1.html
 /pedro-candeias-projeto-mestrado-mdddp-ipca-2026-revisto_v1_06102026-0210.odt
 /a30759_pedro-candeias-projeto-mestrado-mdddp-ipca-v10060211.pdf
 /.obsidian
@@ -51,26 +44,6 @@ tools/.local/
 /tools/manutencao/synchronise_docx_pagination.py
 /tools/manutencao/update_changelog.py
 /tools/manutencao/commit_from_changelog.py
-/docs/defesa/fontes.json
-/docs/defesa/exportar_odt.py
-/docs/defesa/exportar_perguntas_juri.py
-/docs/defesa/apresentacao/aplicar_fundo_wireframes.py
-/docs/defesa/apresentacao/verificacao.json
-/docs/defesa/apresentacao/diapositivos.json
-/docs/defesa/apresentacao/manifesto.json
-/docs/defesa/apresentacao/fundo_wireframes_aplicacao.json
-/docs/defesa/apresentacao/revisao_pedida_2026_10_25.json
-/docs/defesa/apresentacao/fundo_wireframes_validacao.json
-/docs/defesa/apresentacao/exportar_guiao_falado.py
-/docs/defesa/apresentacao/atualizar_notas.py
-/docs/defesa/apresentacao/assets_manifesto.json
-/docs/defesa/apresentacao/resumo_dimensional.json
-/docs/defesa/apresentacao/tempos_fala.json
-/docs/defesa/apresentacao/preparar_logo_upca.py
-/docs/defesa/apresentacao/gerar_apresentacao.py
-/docs/defesa/apresentacao/verificacao_recuperacao.json
-/docs/defesa/apresentacao/imagens_diapositivos.json
-/docs/defesa/apresentacao/assets
 /deploy.sh
 /package.json
 /package-lock.json
@@ -82,7 +55,6 @@ tools/.local/
 # Configuração de migração e caminhos internos conservados no privado.
 /tools/manutencao/investigacao_privada.json
 
-# Capturas, validações e preparação da publicação: mantidas no privado.
-/docs/capitulos/html/manuscrito_citacoes
-/docs/capitulos/README.md
-/docs/separacao_investigacao_2026_10_26.json
+# Instruções locais para agentes e guia de estilo: não versionados.
+/AGENTS.md
+/STYLE_AND_TONE_CODEX.md

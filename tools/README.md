@@ -20,4 +20,4 @@ As ferramentas externas mantêm os seus repositórios e associações próprias:
 - [Mendeley Downloader](https://github.com/pedrocandeias/mendeley-downloader)
 - [Mendeley Cite for LibreOffice](https://github.com/pedrocandeias/mendeley-libreoffice)
 
-Ver o [guia de acesso à investigação privada](../docs/investigacao_privada.md).
+Ver o guia de acesso à investigação privada (`docs/investigacao_privada.md`, no repositório privado).

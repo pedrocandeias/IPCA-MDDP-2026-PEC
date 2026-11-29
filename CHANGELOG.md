@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-29
+
+- Passada para o submódulo privado toda a pasta `docs/` (documentos da defesa, cópia Word da dissertação, guias e notas de ferramentas); no repositório público `docs` fica apenas como ligação local ignorada pelo Git. `AGENTS.md` e `STYLE_AND_TONE_CODEX.md` deixam de ser versionados. Retiradas do README as ligações para esses ficheiros. Atualizados os suplementos públicos (descrições, relatórios de dimensionamento por IA, protocolos e guia em ODT/PDF, pacotes de distribuição); os dois pacotes ZIP do suplemento 4 excedem 100 MB e não foram incluídos.
+
+- Homepage do projeto: acrescentado um cartão dedicado ao PEC HAND, texto branco nos botões do HandFab e descrição «exportação para impressão 3D». Atualizado o apontador do submódulo privado.
+
 ## 2026-10-27
 
 - Renomeada a pasta e o submódulo privado de `investigacao_privada/` para `desenvolvimento/`, mantendo o repositório remoto. Atualizados os guias, o preparador, 119 scripts e 98 ligações locais de compatibilidade.
@@ -28,13 +34,39 @@
 
 - Adicionado ao manuscrito HTML o botão «Descarregar PDF», com a versão da tese exportada em 25/10/2026 e origem/hash registados no pacote público. Convertidas a lista de siglas e os índices em cartões contínuos, sem paginação ou títulos de continuação. Separada a dedicatória da declaração de utilização de IA, preservando os três parágrafos. Tornada explícita a ação «Voltar ao texto» nas 15 notas de rodapé. Atualizados geradores e documentação; mantidos os documentos fonte e os restantes recursos públicos.
 
+- Criado e aplicado um padrão de fundo com wireframes dos quatro modelos do HandFab, derivados das malhas montadas exportadas em OpenSCAD. Preparados SVG autónomos e PNG de alta resolução, com versões clara e escura na paleta anterior; linhas atenuadas na zona de leitura. Atualizados PPTX/PDF, geradores e proveniência; preservados o conteúdo e as notas dos slides. Apresentação visual 1.9.
+
 ## 2026-10-25
+
+- Reposto o esquema de cores anterior da apresentação e recuperados os ficheiros originais do gráfico. Retirado o cabeçalho «Fala» das notas e simplificados os tempos para mostrar apenas a duração prevista de cada slide. Atualizados PPTX, PDF, guião, geradores e registos; criada cópia de segurança.
+
+- Retiradas do primeiro slide as frases «Da medida à peça física» e «HandFab: da configuração à peça». Atualizados o PPTX, o PDF e o gerador; preservadas as notas e os restantes slides.
+
+- Aplicadas as alterações pedidas à apresentação da defesa 1.8: explicados Double Diamond, ISO 7250-1 e o total de 100 perfis; simplificados os títulos e a terminologia geométrica; corrigida a referência à imagem única e desenvolvida a conclusão. Mantido «Obrigado» no slide 24. Aproximada a paleta ao HandFab, incluindo o gráfico, com 31 slides e metas de 20/30 minutos. Atualizados PPTX, notas, guiões, exportações e registos de proveniência; criada cópia de segurança.
+
+- Recuperada a apresentação anterior à revisão editorial, a partir da cópia de segurança do autor: repostos o texto e a formatação das 30 notas, mantendo apenas o slide «Obrigado» após a conclusão e os ajustes de numeração e remissões. Adotada a designação «slide» nos textos de apoio, no guia editorial e em `AGENTS.md`. Guiões e exportações alinhados com a versão recuperada; preservado o estado substituído numa nova cópia de segurança.
+
+- Adicionado `STYLE_AND_TONE_CODEX.md` à raiz e referenciado em `AGENTS.md`. Revista a fala e as notas da defesa segundo o guia, com transições naturais e ressalvas concentradas nos pontos relevantes; preservados os dados e os apontamentos técnicos. Apresentação 1.7 com «Obrigado» após a conclusão (diapositivo 24), 31 diapositivos no total e metas de 20/30 minutos mantidas. Sincronizados os guiões, notas e exportações; composição anterior preservada, com numeração e remissões ajustadas.
 
 - Publicados e verificados por SHA-256 os 16 ficheiros do GitHub Pages, incluindo o manuscrito atualizado e a defesa 1.6. Fonte: commit c66509c; publicação: c0db557. Atualizado o registo do deploy com os endereços públicos, o resultado da construção e as versões efetivamente servidas.
 
 - Atualizada a edição HTML a partir do manuscrito ODT gravado em 25/10/2026 às 20:30, com 268 citações, 415 explicações reconciliadas, 425 ligações nos índices, 53 tabelas e 34 imagens. Corrigida na edição de leitura a legenda da Tabela 22 fundida com um parágrafo; preservado o ODT. Atualizados geradores, proveniência e verificações; preparado o pacote público com a apresentação da defesa 1.6.
 
 - Revista a apresentação da defesa para a versão **1.6**: abertura com a motivação do desenvolvimento e as barreiras de acesso em contextos de baixos e médios rendimentos; metodologia com Research Through Design, Double Diamond, integração de IA e percurso bibliográfico com Elicit. Atualizados PPTX, PDF, notas de fala e guiões, com 23 diapositivos principais e sete de apoio, mantendo as metas de 20/30 minutos. Criada cópia de segurança e preservados os resultados do projeto e as notas pessoais da abertura.
+
+- Reorganizada componentes/figuras/ para conter exclusivamente imagens: movidos 61 ficheiros de apoio para docs/desenvolvimento/figuras/ e tools/figuras/, removidas duas caches Python geradas e atualizados os geradores, a galeria e os índices. A proveniência das imagens extraídas do ODT passa também a ser guardada fora da pasta de figuras. Regra registada em AGENTS.md.
+
+- Preparada a série de **33 esquemas SVG do Anexo C** (32 novos e reutilização da figura do polegar), com Arial, a paleta das figuras existentes, exemplos conferidos e projeções dos quatro modelos. Criados galeria, índice de fórmulas, pacote ZIP, pré-visualizações e registos de origem em componentes/figuras/formulas_anexo_c/. As projeções Phoenix mostraram que as faixas de deformação intersectam aberturas; a discrepância com a descrição de preservação dos furos ficou documentada e assinalada nas figuras 30–31. Manuscrito e modelos originais preservados.
+
+- Criado o SVG vetorial `componentes/figuras/calibracao_polegar_cyborg_beast.svg`, com Arial e a paleta das restantes figuras. Os componentes e as vinte variantes da grelha usam projeções dos módulos OpenSCAD originais do Cyborg Beast. Guardados fontes, gerador, manifesto e pré-visualização em `componentes/figuras/fontes/calibracao_polegar_cyborg_beast/`; identificada a grelha como ilustrativa e preservado o PNG anterior.
+
+- Criada uma imagem explicativa da calibração geométrica do polegar Cyborg Beast, com os parâmetros `lp`/`ld`, a grelha ilustrativa de 5 × 4 combinações e a equação de alcance. Guardados o PNG e o registo das fontes, método, limitações e prompt em `componentes/figuras/calibracao_polegar_cyborg_beast.*`; sem alteração do manuscrito.
+
+## 2026-10-23
+
+- Atualizado o manuscrito para a versão **0.4.116**: aplicados à gravação mais recente do ODT os recuos progressivos de Heading 1–4 (0/0,5/1/1,5 cm), nos estilos de parágrafo e nos níveis correspondentes da numeração. Criadas cópias de segurança imediatamente antes da aplicação; preservados os conteúdos e a nota da Figura 2. Registo e verificações em `docs/revisoes/manuscrito/recuos_progressivos_2026_10_23/`.
+
+- Atualizado o manuscrito para a versão **0.4.115**: acrescentada, no ODT de 23/10/2026 e no Markdown, uma nota à Figura 2 que identifica os exemplos (a)–(f) e os respetivos tipos de acionamento, conferidos na Figura 2 e na Tabela 1 de ten Kate et al. (2017). Corrigidos os recuos de Heading 1 e das listas associadas no ODT, alinhando os títulos de capítulo com Heading 2. Criadas cópias de segurança anteriores à intervenção.
 
 ## 2026-10-17
 

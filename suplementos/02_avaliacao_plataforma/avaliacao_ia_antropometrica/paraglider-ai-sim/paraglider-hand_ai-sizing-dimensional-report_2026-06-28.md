@@ -21,7 +21,7 @@ e `Unlimbited_v3_palm_left_f360.stl`).
 Dados de apoio: [`run-metadata.json`](run-metadata.json) e
 [`measurements.json`](measurements.json).
 
-> ⚠️ **Principal achado (CORRIGIDO em v14.17.0):** o **palm não escalava** com os
+> **Principal achado (CORRIGIDO em v14.17.0):** o **palm não escalava** com os
 > dados antropométricos — ficava congelado no tamanho médio (breadth 83) para
 > qualquer paciente (os dedos escalavam bem). Era um bug do modelo, não do pipeline.
 > Foi corrigido e re-testado: o palm passa a escalar (criança 84.9 / homem 131.5 mm).
@@ -127,7 +127,7 @@ em §7 e em `measurements.json`).
 
 ---
 
-## 6. 🐛→✅ Bug do palm: encontrado e corrigido (v14.17.0)
+## 6. Bug do palm: encontrado e corrigido (v14.17.0)
 
 **Sintoma (antes):** o palm exportado media **113.70 × 100.80 × 38.19 mm em todas as
 configurações** (criança breadth 62, mulher 78, homem 96 — todos iguais; STL
@@ -269,7 +269,7 @@ linhas seriam 113.70 / +25.0 %.)
 3. **Sugestão de parâmetros da IA correta** nos 8 campos antropométricos.
 4. **Dedos escalam fielmente** com os parâmetros (secção transversal = razão do
    parâmetro, ao milésimo).
-5. **🐛→✅ Bug encontrado e corrigido (v14.17.0):** o **palm Reborn não escalava** com
+5. **Bug encontrado e corrigido (v14.17.0):** o **palm Reborn não escalava** com
    `palm_breadth_mm` — congelado em scale 1.25 — por `use <paraglider_palm_left.scad>`
    + `overall_scale=1.25` hardcoded no módulo (§6). Crítico clinicamente (criança
    recebia palm de adulto). Corrigido com uma linha (`scale(overall_scale/1.25)`) e

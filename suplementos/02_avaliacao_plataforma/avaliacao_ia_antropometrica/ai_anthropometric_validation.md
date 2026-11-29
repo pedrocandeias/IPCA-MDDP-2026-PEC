@@ -185,15 +185,15 @@ coordenadas exatas.
 
 | # | Etiqueta | Entrada em texto livre |
 |---|---|---|
-| 1 | Homem 28 🇧🇷 | `man, 28 years old, 82kg, 180cm height, Brazil, arm length 70cm` |
-| 2 | Menina 10 🇯🇵 | `girl, 10 years old, 32kg, 138cm height, Japan, small frame` |
-| 3 | Mulher 65 🇳🇬 | `woman, 65 years old, 68kg, 160cm height, Nigeria, arm length 62cm` |
-| 4 | Homem 50 🇩🇪 | `man, 50 years old, 95kg, 175cm height, Germany, broad hands, arm length 66cm` |
-| 5 | Adolescente 15 🇮🇳 | `teenage boy, 15 years old, 60kg, 168cm height, India, slim build, arm length 67cm` |
+| 1 | Homem 28 (Brasil) | `man, 28 years old, 82kg, 180cm height, Brazil, arm length 70cm` |
+| 2 | Menina 10 (Japão) | `girl, 10 years old, 32kg, 138cm height, Japan, small frame` |
+| 3 | Mulher 65 (Nigéria) | `woman, 65 years old, 68kg, 160cm height, Nigeria, arm length 62cm` |
+| 4 | Homem 50 (Alemanha) | `man, 50 years old, 95kg, 175cm height, Germany, broad hands, arm length 66cm` |
+| 5 | Adolescente 15 (Índia) | `teenage boy, 15 years old, 60kg, 168cm height, India, slim build, arm length 67cm` |
 
 ### 4.2 Resultados (execução representativa, mm)
 
-| Parâmetro | Homem 28 🇧🇷 | Menina 10 🇯🇵 | Mulher 65 🇳🇬 | Homem 50 🇩🇪 | Adolescente 15 🇮🇳 |
+| Parâmetro | Homem 28 (Brasil) | Menina 10 (Japão) | Mulher 65 (Nigéria) | Homem 50 (Alemanha) | Adolescente 15 (Índia) |
 |---|---|---|---|---|---|
 | `palm_breadth_mm` | 90 | 62 | 74 | 95 | 72 |
 | `index_finger_length_mm` | 76 | 52 | 64 | 78 | 64 |
@@ -213,15 +213,15 @@ criança. "default" = parâmetro omitido, deixando o valor atual do modelo (segu
 **Resumo: 14 verificações passadas, 1 aviso, 0 falhas.**
 
 - **Conformidade com o schema:** os 5 foram parseados; cada chave válida; todos os valores
-  dentro do intervalo. ✓ *(Esta é também a verificação de regressão para a correção do prompt —
+  dentro do intervalo. *(Esta é também a verificação de regressão para a correção do prompt —
   o prompt anterior estava codificado para o modelo "Fingerator" removido e direcionava o LLM
   para parâmetros inexistentes que eram depois silenciosamente descartados na aplicação.)*
 - **Proporcionalidade:** os 5 satisfazem médio-mais-longo / mindinho-mais-curto / polegar <
-  médio. ✓
+  médio.
 - **Plausibilidade no adulto:** os três adultos caem todos dentro dos intervalos canónicos do
-  adulto. ✓
+  adulto.
 - **Escalonamento por idade:** a Menina 10 escalou para `palm_breadth` 62 mm e reduziu o
-  hardware para 5 mm / 2 mm sem instrução. ✓
+  hardware para 5 mm / 2 mm sem instrução.
 - **Aviso (não é erro do modelo):** o adolescente de 15 anos recebeu `palm_breadth` 72 mm; a
   heurística genérica do nosso teste "`menor ⇒ < 70 mm`" assinalou-o, mas 72 mm está correto
   para um adolescente alto e magro de meia-adolescência cuja mão tem essencialmente tamanho
@@ -230,7 +230,7 @@ criança. "default" = parâmetro omitido, deixando o valor atual do modelo (segu
 ### 4.4 Variação entre execuções (ilustrando a §3.4)
 
 Comparando esta execução com uma execução independente anterior sobre o mesmo perfil Homem 28
-🇧🇷:
+(Brasil):
 
 | Campo | Execução anterior | Esta execução | Δ |
 |---|---|---|---|
@@ -240,7 +240,7 @@ Comparando esta execução com uma execução independente anterior sobre o mesm
 | `thumb_length_mm` | 68 | 70 | +2 |
 
 A variação é pequena (±2–3 mm, ~2–3%) e **preserva todos os invariantes** (ordenação,
-intervalos, proporções). O perfil Mulher 65 🇳🇬 ilustra adicionalmente o não determinismo
+intervalos, proporções). O perfil Mulher 65 (Nigéria) ilustra adicionalmente o não determinismo
 *estrutural*: numa execução o modelo emitiu explicitamente `joint_dia`/`joint_thick`, noutra
 omitiu-os (deixando os valores por omissão) — ambos válidos sob o contrato do prompt. Isto
 limita o jitter esperado para os consumidores a jusante e reforça que a saída da IA é um **ponto
@@ -271,9 +271,9 @@ como a atribuição correta do lado.
 
 | Cenário | `palm_breadth` | ind / méd / anel / mind / polegar | `mirrored` da IA | Lado correto |
 |---|---|---|---|---|
-| Contralateral direto | 84 *(literal)* | 72 / 78 / 75 / 58 / 64 *(literal)* | `true` | ✓ |
-| Parcial + demográficos | 90 *(literal)* | 76 / 80 / 76 / 62 / 72 *(estimado)* | `false` | ✓ |
-| Apenas demográficos | 72 *(estimado)* | 61 / 65 / 62 / 48 / 57 *(estimado)* | `true` | ✓ |
+| Contralateral direto | 84 *(literal)* | 72 / 78 / 75 / 58 / 64 *(literal)* | `true` | Sim |
+| Parcial + demográficos | 90 *(literal)* | 76 / 80 / 76 / 62 / 72 *(estimado)* | `false` | Sim |
+| Apenas demográficos | 72 *(estimado)* | 61 / 65 / 62 / 48 / 57 *(estimado)* | `true` | Sim |
 
 ### 5.4 Conclusões
 
@@ -286,7 +286,7 @@ como a atribuição correta do lado.
   produz um conjunto completo e plausível.
 - **A lateralidade esteve correta nos três** — o modelo produziu o espelho do lado intacto.
 
-> ⚠ **Ameaça à validade — a lateralidade é *inferida*, não *instruída*.** O prompt não menciona
+> **Ameaça à validade — a lateralidade é *inferida*, não *instruída*.** O prompt não menciona
 > lateralidade nem espelhamento; o modelo deduziu-a a partir do fraseado em linguagem natural
 > ("missing the RIGHT hand"). Com `claude-sonnet-4-6` e entrada em frase completa isto foi
 > fiável ao longo das execuções, mas para abreviaturas clínicas concisas (por ex. *"L hand
@@ -446,7 +446,7 @@ schema injetado, e não apenas os seus nomes.
 
 ## 9. Trabalho Futuro
 
-- ✅ **Lateralidade determinística (feito, v14.19.0).** A mão/lado (esquerda/direita) deixou de
+- **Lateralidade determinística (feito, v14.19.0).** A mão/lado (esquerda/direita) deixou de
   ser inferida pela IA — passou a ser exclusivamente a escolha da UI: os parâmetros ganham
   `role: "laterality"` no config, são excluídos da lista que a IA sugere, o lado escolhido é
   injetado no prompt como facto fixo, e qualquer chave de lateralidade vinda da IA é descartada.
@@ -463,7 +463,7 @@ schema injetado, e não apenas os seus nomes.
   e comparar com o baseline sem grounding — será que a ancoragem no grupo populacional
   correspondente reduz a variância entre execuções (§4.4) e aperta as estimativas de entradas
   qualitativas sem sobrepor as medições fornecidas? _(Ainda em aberto como estudo estatístico.)_
-  - ✅ **`findBestProfileMatch` validado (2026-06-28).** As simulações de browser end-to-end
+  - **`findBestProfileMatch` validado (2026-06-28).** As simulações de browser end-to-end
     (login → sugestão por IA → exportação STL) no Flexy Beast e no Paraglider mostraram que o
     matcher ancorava uma criança, uma mulher e um homem **todos** em *ANSUR I Male 50th
     Percentile*, expondo o bug de unidades-como-masculino / apenas-inglês. Corrigido na v14.16.0
@@ -481,10 +481,10 @@ IA pode servir outros membros (braço, pé, perna). O princípio de desenho é *
 código os pressupostos específicos da mão** e declará-los no *config do modelo*, em três
 camadas:
 
-**Camada 1 — estrutural, de baixo custo (✅ feita, v14.19.0–v14.20.0).**
-- ✅ **Lateralidade genérica** (`role: "laterality"`, v14.19.0) — já se aplica a qualquer
+**Camada 1 — estrutural, de baixo custo (feita, v14.19.0–v14.20.0).**
+- **Lateralidade genérica** (`role: "laterality"`, v14.19.0) — já se aplica a qualquer
   membro par, não só à mão.
-- ✅ **Prompt model-driven** (v14.20.0): cada modelo declara no config um campo `limb`
+- **Prompt model-driven** (v14.20.0): cada modelo declara no config um campo `limb`
   (ex.: `"hand"`) e um `aiGuidance` (a orientação de domínio antes *hardcoded* — campos
   canónicos, proporções dos dedos). O intro do prompt passa a ler "prosthetic &lt;limb&gt;
   model" do config e a linha de domínio vem do `aiGuidance` do modelo. Um modelo de pé traz a

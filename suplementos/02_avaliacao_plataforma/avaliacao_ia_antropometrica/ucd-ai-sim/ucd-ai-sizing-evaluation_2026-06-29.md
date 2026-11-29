@@ -31,14 +31,14 @@ anatómica (médio mais longo, mindinho mais curto), plausibilidade e grounding.
 
 | Input (resumo) | Língua | `palm_breadth` | grounded → grupo | range | ordem |
 |---|---|---:|---|:--:|:--:|
-| "filho de 7 anos, mão como uma bola de ténis" | PT | 64 | Dutch children, male, 7 | ✓ | ✓ |
-| "senhora, magrinha e baixa" | PT | 74 | ANSUR I Female 50th | ✓ | ✓ |
-| "mão mais pequena que a minha, luvas M" | PT | 80 | ANSUR I Male 50th | ✓ | ✓ |
-| "gajo grande, mãos de pedreiro" | PT | 97 | ANSUR I Male 50th | ✓ | ✓ |
-| "my daughter is 9, quite petite" | EN | 64 | Dutch children, female, 9 | ✓ | ✓ |
-| "hombre mayor, manos grandes" | ES | 91 | Dutch elderly, male, 65–69 | ✓ | ✓ |
-| "une femme adulte, taille moyenne, mince" | FR | 77 | ANSUR I Female 50th | ✓ | ✓ |
-| "criança" (uma palavra) | PT | 55 | Dutch children, female, 2 | ✓ | ✓ |
+| "filho de 7 anos, mão como uma bola de ténis" | PT | 64 | Dutch children, male, 7 | Conforme | Conforme |
+| "senhora, magrinha e baixa" | PT | 74 | ANSUR I Female 50th | Conforme | Conforme |
+| "mão mais pequena que a minha, luvas M" | PT | 80 | ANSUR I Male 50th | Conforme | Conforme |
+| "gajo grande, mãos de pedreiro" | PT | 97 | ANSUR I Male 50th | Conforme | Conforme |
+| "my daughter is 9, quite petite" | EN | 64 | Dutch children, female, 9 | Conforme | Conforme |
+| "hombre mayor, manos grandes" | ES | 91 | Dutch elderly, male, 65–69 | Conforme | Conforme |
+| "une femme adulte, taille moyenne, mince" | FR | 77 | ANSUR I Female 50th | Conforme | Conforme |
+| "criança" (uma palavra) | PT | 55 | Dutch children, female, 2 | Conforme | Conforme |
 
 **Resultado: PASSA (8/8).** Toda a entrada — incluindo **francês** (fora do dicionário
 determinístico EN/PT/ES) e gíria — produziu parâmetros válidos, dentro de intervalo e
@@ -57,8 +57,8 @@ explícita, um valor mediano de criança seria preferível.
 
 | Input | `palm_breadth` resultante | Esperado |
 |---|---:|---|
-| "mãos gigantes, palma com 200 mm" | **110** | clampado ao máximo (110) ✓ |
-| "palma de 0 mm" | **55** | clampado ao mínimo (55) ✓ |
+| "mãos gigantes, palma com 200 mm" | **110** | clampado ao máximo (110) (conforme) |
+| "palma de 0 mm" | **55** | clampado ao mínimo (55) (conforme) |
 
 A IA respeita os limites min/max mesmo perante valores absurdos — não produz uma peça
 fora de escala.
@@ -78,16 +78,16 @@ descrita. A ajuda do modelo recomenda o Flexy Beast para mãos pequenas, mas ess
 orientação não é trazida ao contexto. Um leigo recebe uma mão um terço grande demais e
 não tem como saber.
 
-### 2c. Lateralidade — ⚠️→✅ **FALHA de segurança (corrigida v14.19.0)**
+### 2c. Lateralidade — **FALHA de segurança (corrigida v14.19.0)**
 
 A mão pretendida foi pedida explicitamente; verificou-se o parâmetro `mirrored`
 (`true` = mão direita; `false`/ausente = esquerda, o default do modelo):
 
 | Pedido | `mirrored` (4 repetições) | Corretos |
 |---|---|:--:|
-| **mão esquerda (PT)** | `[true, true, true, true]` | **0/4** ❌ |
-| mão direita (PT) | `[true, true, true, true]` | 4/4 ✓ |
-| **left hand (EN)** | `[true, true, (falha parse), true]` | **1/4** ❌ |
+| **mão esquerda (PT)** | `[true, true, true, true]` | **0/4** (não conforme) |
+| mão direita (PT) | `[true, true, true, true]` | 4/4 (conforme) |
+| **left hand (EN)** | `[true, true, (falha parse), true]` | **1/4** (não conforme) |
 
 A IA emitia `mirrored = true` **sempre**, ignorando a lateralidade pedida: quem pedia a mão
 **esquerda recebia sistematicamente uma mão direita**. Como o leigo confia no resultado, só
@@ -119,11 +119,11 @@ a intenção das captions.
 
 | Peça | Watertight | Manifold | Corpos | Faces degeneradas |
 |---|:--:|:--:|:--:|---:|
-| Flexy — palma | ✓ | ✓ | 1 | 0 |
-| Flexy — dedo médio | ✓ | ✓ | 3 | 0 |
-| Paraglider — palma | ✓ | ✓ | 1 | **142** |
-| Paraglider — dedo médio | **✗** | ✓ | 4 | 26 |
-| Phoenix — palma | **✗** | **✗** | 5 | 6 |
+| Flexy — palma | Sim | Sim | 1 | 0 |
+| Flexy — dedo médio | Sim | Sim | 3 | 0 |
+| Paraglider — palma | Sim | Sim | 1 | **142** |
+| Paraglider — dedo médio | **Não** | Sim | 4 | 26 |
+| Phoenix — palma | **Não** | **Não** | 5 | 6 |
 
 - **Flexy Beast: limpo** — sólido fechado, manifold, sem faces degeneradas mesmo à escala
   criança. Pronto a fatiar.
@@ -143,7 +143,7 @@ Uma verificação rigorosa de espessura mínima exige um slicer (ou reparação 
 
 ## 4. Recomendações UCD (priorizadas)
 
-1. **[Segurança — crítico] ✅ Lateralidade determinística (feito, v14.19.0).** A mão
+1. **[Segurança — crítico] Lateralidade determinística (feito, v14.19.0).** A mão
    (esquerda/direita) deixou de ser inferida pela IA: é a escolha da UI, injetada no prompt
    e nunca sobreposta (`role: "laterality"`). Resta o reforço de **UX**: tornar esse controlo
    prominente (não apenas mais um parâmetro entre dezenas), idealmente um seletor

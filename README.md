@@ -22,14 +22,9 @@ O ODT de referência foi gravado em **25/10/2026 às 20h30**, no ficheiro com id
 | --- | --- |
 | [Dissertação — PDF](pedro-candeias-projeto-mestrado-mdddp-ipca-2026-revisto_v1_23102026-1047.pdf) | Documento paginado para leitura e descarga. |
 | [Dissertação — ODT](pedro-candeias-projeto-mestrado-mdddp-ipca-2026-revisto_v1_23102026-1047.odt) | Fonte editável do PDF atual. |
-| [Dissertação — Word (DOCX)](docs/documentos/pedro-candeias-projeto-mestrado-mdddp-ipca-2026-revisto_v1_04102026-1955-pangram.docx) | Versão Word mais recente disponível, gravada em 05/10/2026; anterior ao ODT/PDF atual. |
 | [Bibliografia e PDFs de apoio](material/bibliografia/) | Biblioteca consolidada mantida no repositório público. |
 | [Dissertação — Markdown](pedro-candeias-projeto-mestrado-mdddp-ipca-2026-revisto.md) | Representação textual com fonte e revisão identificadas no próprio ficheiro. |
 | [Dissertação — leitura online](https://pedrocandeias.github.io/IPCA-MDDP-2026-PEC/manuscrito.html) | Leitura com 268 citações interativas, 425 ligações nos índices, listas contínuas e regresso das notas de rodapé. Os PDFs da biblioteca consolidada ficam em `material/bibliografia/`; outras fontes de trabalho podem requerer acesso à investigação privada. A edição online conserva referências, excertos e DOI/URL. |
-| [Apresentação — PowerPoint](docs/defesa/apresentacao/apresentacao_defesa.pptx) · [PDF](docs/defesa/apresentacao/apresentacao_defesa.pdf) | Apresentação da defesa, com notas de fala no PPTX. |
-| [Guião falado — ODT](docs/defesa/apresentacao/guiao_falado.odt) · [PDF](docs/defesa/apresentacao/guiao_falado.pdf) | Guião autónomo de apoio à apresentação. |
-| [Preparação da defesa — ODT](docs/defesa/preparacao_defesa_bernardo_providencia.odt) · [PDF](docs/defesa/preparacao_defesa_bernardo_providencia.pdf) | Caderno de preparação e fundamentação das respostas. |
-| [Perguntas do júri — ODT](docs/defesa/perguntas_juri.odt) · [PDF](docs/defesa/perguntas_juri.pdf) | Perguntas e respostas para preparação da defesa. |
 
 ## Anexos e suplementos
 
@@ -48,12 +43,12 @@ O [guia dos suplementos](suplementos/guia_dos_suplementos.md) descreve os quatro
 
 O [HandFab](https://handfab.pedrocandeias.net/) é o protótipo de investigação desenvolvido para a configuração paramétrica de próteses de membros superiores. O código e a documentação mantêm-se no [repositório da aplicação](https://github.com/pedrocandeias/ai-parametric-prosthetic-hand-generator).
 
-As ferramentas bibliográficas têm repositórios próprios: [Mendeley Cite for LibreOffice](https://github.com/pedrocandeias/mendeley-libreoffice), [Mendeley Library Tools](https://github.com/pedrocandeias/mendeley-tools) e [Mendeley Downloader](https://github.com/pedrocandeias/mendeley-downloader). Os geradores e scripts internos deste projeto ficam no submódulo privado; o [guia de acesso](docs/investigacao_privada.md) explica a configuração local.
+As ferramentas bibliográficas têm repositórios próprios: [Mendeley Cite for LibreOffice](https://github.com/pedrocandeias/mendeley-libreoffice), [Mendeley Library Tools](https://github.com/pedrocandeias/mendeley-tools) e [Mendeley Downloader](https://github.com/pedrocandeias/mendeley-downloader). Os geradores e scripts internos deste projeto ficam no submódulo privado; o guia de acesso (`docs/investigacao_privada.md`, no repositório privado) explica a configuração local.
 
 ## Organização pública e investigação privada
 
 - `componentes/` e `suplementos/`: figuras, anexos e dados de apoio à dissertação.
-- `docs/documentos/` e `docs/defesa/`: documentos disponibilizados para consulta.
+- `docs/`: documentação de trabalho, documentos da defesa e guias, mantidos no submódulo privado.
 - `material/bibliografia/`: bibliografia e PDFs de apoio mantidos públicos.
 - `tools/`: acesso às ferramentas externas e preparação opcional do ambiente privado.
 - `desenvolvimento/`: submódulo de [investigação e arquivo](https://github.com/pedrocandeias/IPCA-MDDP-2026-PEC-investigacao), com acesso restrito.
@@ -67,7 +62,7 @@ git submodule update --init --checkout desenvolvimento
 python3 tools/manutencao/preparar_investigacao_privada.py
 ```
 
-O submódulo privado tem atualização automática desativada para não impedir a clonagem pública. Alguns ficheiros grandes usam Git LFS. O [guia de acesso à investigação](docs/investigacao_privada.md) explica a configuração local e a atualização do apontador do submódulo.
+O submódulo privado tem atualização automática desativada para não impedir a clonagem pública. Alguns ficheiros grandes usam Git LFS. O guia de acesso à investigação (`docs/investigacao_privada.md`, no repositório privado) explica a configuração local e a atualização do apontador do submódulo.
 
 A separação altera a versão atual do repositório. O histórico público anterior foi preservado e pode continuar a conter ficheiros anteriormente publicados.
 
@@ -80,6 +75,6 @@ O GitHub Pages publica os ficheiros estáticos da branch `gh-pages`. As capturas
 python3 tools/conversao/preparar_html_publicacao.py --preserve-defense
 ```
 
-Os comandos de geração ficam disponíveis depois de inicializar o submódulo privado e preparar as ligações locais. Regenerar o HTML anotado a partir do ODT requer também os dados da investigação privada. As fontes, o procedimento completo, os manifestos e os registos de verificação estão no repositório privado. O [guia de acesso](docs/investigacao_privada.md) explica como obter o ambiente de autoria. Para leitura, usar o site ou os documentos públicos da tabela acima.
+Os comandos de geração ficam disponíveis depois de inicializar o submódulo privado e preparar as ligações locais. Regenerar o HTML anotado a partir do ODT requer também os dados da investigação privada. As fontes, o procedimento completo, os manifestos e os registos de verificação estão no repositório privado. O guia de acesso (`docs/investigacao_privada.md`, no repositório privado) explica como obter o ambiente de autoria. Para leitura, usar o site ou os documentos públicos da tabela acima.
 
-As regras de edição encontram-se em [`AGENTS.md`](AGENTS.md); as alterações são registadas em [`CHANGELOG.md`](CHANGELOG.md).
+As alterações são registadas em [`CHANGELOG.md`](CHANGELOG.md).

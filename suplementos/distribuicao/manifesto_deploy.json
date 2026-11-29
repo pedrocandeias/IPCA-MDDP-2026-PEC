@@ -1,0 +1,171 @@
+{
+  "source": "suplementos",
+  "excluded_extensions": [
+    ".md"
+  ],
+  "included_editable_formats": [
+    ".odt",
+    ".docx"
+  ],
+  "conversions": [
+    {
+      "source": "01_dados_antropometricos/descricao_do_suplemento_1.md",
+      "sha256_source": "7a7742bb6b95ad4cfc926c0ca7971bcc6480d0ca7347623d382edf6b44f1c585",
+      "odt": "01_dados_antropometricos/descricao_do_suplemento_1.odt",
+      "pdf": "01_dados_antropometricos/descricao_do_suplemento_1.pdf",
+      "sha256_odt": "123425fef0b8cffffa28d1ff7fab5081d2a774f47b4bbc297c81b6965d9bd1b6",
+      "sha256_pdf": "842fc4029486a971a5ae10d5e99f683a397b91318513d0909b50fb1a1fb2e6f8"
+    },
+    {
+      "source": "02_avaliacao_plataforma/avaliacao_ia_antropometrica/ai_anthropometric_validation.md",
+      "sha256_source": "202cc3ca2c439b6309c3d88ea4cdbfdf88cbbdbdecd1323be2f345959d103923",
+      "odt": "02_avaliacao_plataforma/avaliacao_ia_antropometrica/ai_anthropometric_validation.odt",
+      "pdf": "02_avaliacao_plataforma/avaliacao_ia_antropometrica/ai_anthropometric_validation.pdf",
+      "sha256_odt": "2c6c1e9808d18e4e9f3ede48a82090228e489d6cf57c8ec76ee1b99629f10574",
+      "sha256_pdf": "602bb46f7b875718fd6487c0e6a520f63ec5d164777946add07d5cfd90b3fd36"
+    },
+    {
+      "source": "02_avaliacao_plataforma/avaliacao_ia_antropometrica/flexy-beast-ai-sim/flexy-beast_ai-sizing-dimensional-report_2026-06-28.md",
+      "sha256_source": "9b20e64178312c20966cb00ccba7120e7efdbf11707627ee398a385998714778",
+      "odt": "02_avaliacao_plataforma/avaliacao_ia_antropometrica/flexy-beast-ai-sim/flexy-beast_ai-sizing-dimensional-report_2026-06-28.odt",
+      "pdf": "02_avaliacao_plataforma/avaliacao_ia_antropometrica/flexy-beast-ai-sim/flexy-beast_ai-sizing-dimensional-report_2026-06-28.pdf",
+      "sha256_odt": "92ceeac3d1755bd64a9275edf6b0fddf1dfbb9032bb16b54e8d6457498e80c84",
+      "sha256_pdf": "6e9bc5ff5673f1c78acedd2f53ab63aa59e98eda77efb7a8fe1076b392a1a645"
+    },
+    {
+      "source": "02_avaliacao_plataforma/avaliacao_ia_antropometrica/paraglider-ai-sim/paraglider-hand_ai-sizing-dimensional-report_2026-06-28.md",
+      "sha256_source": "50c135d1b07610eb58c05596d68e6324f6038e070a08c4425ebc4309bf2cc65a",
+      "odt": "02_avaliacao_plataforma/avaliacao_ia_antropometrica/paraglider-ai-sim/paraglider-hand_ai-sizing-dimensional-report_2026-06-28.odt",
+      "pdf": "02_avaliacao_plataforma/avaliacao_ia_antropometrica/paraglider-ai-sim/paraglider-hand_ai-sizing-dimensional-report_2026-06-28.pdf",
+      "sha256_odt": "1b6789694bcc75c1db458f9710381fa0bd8abb07144f0dc300461115b5bbfe9a",
+      "sha256_pdf": "e3dd221cb7bc4973370469bdf7662ad864ca1804cdac2650c8f140729d30f6ba"
+    },
+    {
+      "source": "02_avaliacao_plataforma/avaliacao_ia_antropometrica/phoenix-ai-sim/unlimbited-phoenix-hand_ai-sizing-dimensional-report_2026-06-28.md",
+      "sha256_source": "96f498adfaf4c852f3c3c55d2724140be3143623decee4b70b14eaf926dfb2dd",
+      "odt": "02_avaliacao_plataforma/avaliacao_ia_antropometrica/phoenix-ai-sim/unlimbited-phoenix-hand_ai-sizing-dimensional-report_2026-06-28.odt",
+      "pdf": "02_avaliacao_plataforma/avaliacao_ia_antropometrica/phoenix-ai-sim/unlimbited-phoenix-hand_ai-sizing-dimensional-report_2026-06-28.pdf",
+      "sha256_odt": "d126fe61f714a47a5014f24fad7b1471ad831ecd96d753ef45f5da3ffb941d13",
+      "sha256_pdf": "2f64e19156adf5ae0c215d72a38de4cc6bb8ec98d36d27b3c5cc404963eefad8"
+    },
+    {
+      "source": "02_avaliacao_plataforma/avaliacao_ia_antropometrica/ucd-ai-sim/ucd-ai-sizing-evaluation_2026-06-29.md",
+      "sha256_source": "d535058a72814b6985e2eb14e8600c17d3726b575e4eee8ebc643e41d4f8bb32",
+      "odt": "02_avaliacao_plataforma/avaliacao_ia_antropometrica/ucd-ai-sim/ucd-ai-sizing-evaluation_2026-06-29.odt",
+      "pdf": "02_avaliacao_plataforma/avaliacao_ia_antropometrica/ucd-ai-sim/ucd-ai-sizing-evaluation_2026-06-29.pdf",
+      "sha256_odt": "ad2bfc6b8ad40651b9cca86c772a0802260e983d147e1f4bfcedab3520cc1309",
+      "sha256_pdf": "26e6e8e96acbd8cf728884c4ee6291f0b92103b2e6d88c9f233cfc8b0aa92df2"
+    },
+    {
+      "source": "02_avaliacao_plataforma/descricao_do_suplemento_2.md",
+      "sha256_source": "5be3fd3679d10bd114afd0c45cc7298c56d930a60cd9b872c2143b5bcb31b058",
+      "odt": "02_avaliacao_plataforma/descricao_do_suplemento_2.odt",
+      "pdf": "02_avaliacao_plataforma/descricao_do_suplemento_2.pdf",
+      "sha256_odt": "82c008e2592a283ec4bbd741008a6d367635659c6b62e704def23092ff85ad9a",
+      "sha256_pdf": "a32c9d77e7b3f5b6e268846cec0babeada29bba4f28f6d178e9df1c4a3c14366"
+    },
+    {
+      "source": "02_avaliacao_plataforma/evidencias/acessibilidade/verificacao_manual_wcag_2_2.md",
+      "sha256_source": "086979d87e1e9585f8009abc0aa9b9cf8f103c55175454087953fed67357add1",
+      "odt": "02_avaliacao_plataforma/evidencias/acessibilidade/verificacao_manual_wcag_2_2.odt",
+      "pdf": "02_avaliacao_plataforma/evidencias/acessibilidade/verificacao_manual_wcag_2_2.pdf",
+      "sha256_odt": "fcc44a89baa69e92c1d42afc0d95d4595d9a0306187a34732a4190440389e065",
+      "sha256_pdf": "1ed53b57a9658d6d5059ede8a46a9a110628e8be700e7548217a7d37e9175e93",
+      "omitted_reader_sections": [
+        "Proveniência"
+      ],
+      "docx": "02_avaliacao_plataforma/evidencias/acessibilidade/verificacao_manual_wcag_2_2.docx",
+      "sha256_docx": "a41748d7655f78d8892f6ccd9a8b3eef359b685a52decfd719e224b95a3876d1"
+    },
+    {
+      "source": "02_avaliacao_plataforma/protocolo_geral.md",
+      "sha256_source": "c62b61efaf705728e07fdb1956ab7751030165f1fcaea1e735fc97abb1fa1038",
+      "odt": "02_avaliacao_plataforma/protocolo_geral.odt",
+      "pdf": "02_avaliacao_plataforma/protocolo_geral.pdf",
+      "sha256_odt": "73119012de28ab2f68760833fc83422eec8479ee88efeb2b0bf41c6a74b23bf8",
+      "sha256_pdf": "0181d54946870f4dc98f1867f6fd8d902374a9813b7d577147d468febb3c5cc7"
+    },
+    {
+      "source": "03_parametrizacao_percurso/descricao_do_suplemento_3.md",
+      "sha256_source": "beeebb961c5aa26ee267b48938082079feb6af4e1219965c659d18e244c066a8",
+      "odt": "03_parametrizacao_percurso/descricao_do_suplemento_3.odt",
+      "pdf": "03_parametrizacao_percurso/descricao_do_suplemento_3.pdf",
+      "sha256_odt": "60245b520dd768482598a744d1baab8c4e9c23d6538a184a1062b5ef0eecc739",
+      "sha256_pdf": "79fd09afa468de6e096d06be2e89eb7ab11e717bd097074be7be7e239c7be063"
+    },
+    {
+      "source": "04_preparacao_impressao_prototipos/descricao_do_suplemento_4.md",
+      "sha256_source": "f5c2d5dbc17e0c9c6838cbae4d87e971a3abd8b568f90fa1a6abaa9d2c7580d6",
+      "odt": "04_preparacao_impressao_prototipos/descricao_do_suplemento_4.odt",
+      "pdf": "04_preparacao_impressao_prototipos/descricao_do_suplemento_4.pdf",
+      "sha256_odt": "78483700a6331737408858b6e0046048a5edecaf1fcdbad5352c656ff617a14b",
+      "sha256_pdf": "f36ee8094e4e0d7cb85fa877f7ea805aa49dec60ed7c94ae35c25ddcef8f9bfd"
+    },
+    {
+      "source": "04_preparacao_impressao_prototipos/registos/compatibilidade_dimensionamento.md",
+      "sha256_source": "ae39d5ca495b9dc288b31978a1249998ebcc25c673d947e03cb238eaa17d956a",
+      "odt": "04_preparacao_impressao_prototipos/registos/compatibilidade_dimensionamento.odt",
+      "pdf": "04_preparacao_impressao_prototipos/registos/compatibilidade_dimensionamento.pdf",
+      "sha256_odt": "5cf7f3c3ae881eddad68f4a1da4b50d08356d70e20b4eaab74e6c331a08d73ea",
+      "sha256_pdf": "3cab7840a5f6011c6dbc6d81c14a9a097cbd9cdd933462370e0d682c2212fc70"
+    },
+    {
+      "source": "04_preparacao_impressao_prototipos/registos/protocolo_medicao_dimensional.md",
+      "sha256_source": "512bba3b66906b46c4887f3f1e6fc131e4c8b1bed5d33a584e6294f8f1055bb5",
+      "odt": "04_preparacao_impressao_prototipos/registos/protocolo_medicao_dimensional.odt",
+      "pdf": "04_preparacao_impressao_prototipos/registos/protocolo_medicao_dimensional.pdf",
+      "sha256_odt": "9063aabbfdefab220515663edf3e4eb51841fcfede2755609967b71698790220",
+      "sha256_pdf": "ef53a3c3761a9f509d274beef5a80ecbbce45eabec3c34a7e22f82b841365a24"
+    },
+    {
+      "source": "04_preparacao_impressao_prototipos/registos/protocolo_montagem_articulacao.md",
+      "sha256_source": "21293c59f3f114a794e9d6a020360ea40677a2bc40cf91fb40f75f05d6cf6116",
+      "odt": "04_preparacao_impressao_prototipos/registos/protocolo_montagem_articulacao.odt",
+      "pdf": "04_preparacao_impressao_prototipos/registos/protocolo_montagem_articulacao.pdf",
+      "sha256_odt": "1b1f7e21e698c687d46f8f3e0f8bc2ec94fbc65eeaa6605fa09bbfcf3a865058",
+      "sha256_pdf": "e05ce9b03a798c0871521500d78cb94edd3dae3ac7ee6b4ea465500679ce3366"
+    },
+    {
+      "source": "guia_dos_suplementos.md",
+      "sha256_source": "afc0742eefeeed5e8137a822ee5a07e6a7d7e9fb0c63f080e184314289ef544e",
+      "odt": "guia_dos_suplementos.odt",
+      "pdf": "guia_dos_suplementos.pdf",
+      "sha256_odt": "3e7145002c517f61168253bcb206a22e3a8e3259540fb4410b00afc627d9d777",
+      "sha256_pdf": "9392228589edd24f4740a05ea0726e774a94db3518819280da91293ee70e0f12"
+    }
+  ],
+  "packages": [
+    {
+      "file": "a30759_suplemento_01_dados_antropometricos.zip",
+      "files": 6,
+      "bytes": 195110,
+      "sha256": "319fd3780dfd9d4e0c729141d972504f1d5b9c646e430a9bd44668e6dc3682a2"
+    },
+    {
+      "file": "a30759_suplemento_02_avaliacao_plataforma.zip",
+      "files": 40,
+      "bytes": 1574927,
+      "sha256": "e0542696f7b524b4bdae71b78550b4fb11aaa1352212a56c6552e8a7008709b7"
+    },
+    {
+      "file": "a30759_suplemento_03_parametrizacao_percurso.zip",
+      "files": 9,
+      "bytes": 276474,
+      "sha256": "ac022f17945a947e41023872e71c13e5dafb1f5612a07315eb48217aa54a8868"
+    },
+    {
+      "file": "a30759_suplemento_04_preparacao_impressao_prototipos.zip",
+      "files": 56,
+      "bytes": 113556849,
+      "sha256": "131f2549bf505a555d065aa45ae3f8880342cc28027b75bbdadf30517bde0f19"
+    }
+  ],
+  "source_evidence_unchanged": true,
+  "style_reference": {
+    "file": "/home/pec/dev/mestrado/pedro-candeias-projeto-mestrado-mdddp-ipca-2026-revisto_v1_04102026-1955.odt",
+    "sha256": "2b63034cd061baf23827f9a689b73ed1d4b094bcc91156c41f667f2fa6d7c63b",
+    "master_page": "Converted13",
+    "page_layout": "Mpm4",
+    "body_style": "Texto_20_Normal_20_-_20_IPCA"
+  }
+}

@@ -16,7 +16,40 @@ dados e resultados mencionados no manuscrito.
 - `manifesto_ficheiros.csv` identifica o suplemento, o caminho entregue, a
   origem e a função de cada ficheiro.
 - Cada subpasta inclui um ficheiro `descricao_do_suplemento_*.md` que delimita o
-  respectivo conteúdo e a sua interpretação.
+  respetivo conteúdo, explica individualmente os ficheiros e a sua interpretação.
+  As versões ODT e PDF homónimas são geradas a partir desse texto.
+
+## Preparação dos pacotes de entrega
+
+Na raiz do repositório, executar:
+
+```bash
+python3 tools/pdfs/deploy_supplements.py
+```
+
+O comando requer Python 3, Pandoc e LibreOffice. Converte os Markdown das quatro
+pastas oficiais em ODT e PDF, incluindo os protocolos e relatórios das subpastas,
+e coloca quatro ZIP em `suplementos/distribuicao/`. Em cada ZIP, os PDF substituem
+os Markdown; os ODT, o DOCX já existente e os restantes dados e evidências são
+incluídos. Os `.md` mantêm-se na área de trabalho e são excluídos da entrega.
+As ligações entre documentos Markdown passam a apontar para os PDF correspondentes
+nas versões exportadas. As conversões são representações das fontes, sem revisão
+dos resultados históricos que estas contêm.
+
+Cada ZIP conserva a pasta e as subpastas do respetivo suplemento e inclui
+`SHA256SUMS` para conferir a integridade dos ficheiros extraídos. O
+`manifesto_deploy.json` regista os hashes das fontes, conversões e pacotes. O
+manifesto CSV da área de trabalho também é atualizado com os ficheiros derivados.
+
+Para gerar apenas ODT e PDF, usar `--render-only`. A opção `--output CAMINHO`
+permite escolher a pasta de entrega. O programa trabalha sobre as quatro pastas
+oficiais; a cópia `04_preparacao_impressao_prototipos (2)` e os ZIP antigos na raiz
+de `suplementos/` ficam preservados e não entram nos pacotes atuais. Os ZIP de
+`distribuicao/` são os resultados deste procedimento.
+
+O gerador antigo `tools/pdfs/build_supplements_package.py` destina-se à montagem
+inicial e recusa substituir uma pasta já existente, para preservar as descrições
+e evidências posteriormente revistas.
 
 ## Critério de selecção
 

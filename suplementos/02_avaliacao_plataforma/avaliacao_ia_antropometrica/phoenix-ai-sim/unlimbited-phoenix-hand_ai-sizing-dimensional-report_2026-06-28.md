@@ -25,7 +25,7 @@ embebidas no ficheiro.
 
 Dados de apoio: [`run-metadata.json`](run-metadata.json), [`measurements.json`](measurements.json).
 
-> 🔑 **Dois achados:** (1) a integração reproduz a malha Phoenix original **com exatidão**
+> **Dois achados:** (1) a integração reproduz a malha Phoenix original **com exatidão**
 > (≤ 0.06 mm); (2) o modelo tinha **dois caminhos de escala com floors inconsistentes** — a
 > IA contornou o limite de tamanho mínimo via `HandPerc_override`, e fê-lo **só para a
 > criança** (não para a mulher). **Corrigido em v14.18.0** (ambos os caminhos agora
@@ -99,7 +99,7 @@ Mas há um **segundo caminho de escala que não respeita esse floor** — ver §
 
 ---
 
-## 5. 🐛→✅ Achado: `HandPerc_override` contornava o floor (corrigido v14.18.0)
+## 5. Achado: `HandPerc_override` contornava o floor (corrigido v14.18.0)
 
 `HandPerc_override` é honrado como `HandPerc = override > 0 ? override : auto`. O seu
 **range declarado é `[0:160]`**, mas a caption/ajuda dizem que só **`0`** (automático) ou
@@ -156,7 +156,7 @@ Assim, mesmo que a IA volte a sugerir `HandPerc_override = 76` para a criança, 
 3. **Grounding correto** (matcher v14.16.0) nos três perfis.
 4. **Floor de tamanho confirmado pela via `palm_breadth_mm`** (mulher e qualquer valor < 82
    mm ficam a 100 %).
-5. **🐛→✅ Lacuna de validação (corrigida v14.18.0):** `HandPerc_override` (range `[0:160]`)
+5. **Lacuna de validação (corrigida v14.18.0):** `HandPerc_override` (range `[0:160]`)
    permitia valores 1–99 que **contornavam** esse floor; a IA usou `76` na criança → palm de
    62 mm, abaixo do mínimo suportado, e de forma **inconsistente** com a mulher. Corrigido:
    ambos os caminhos de escala ficam agora limitados a 100–160% (§5).
