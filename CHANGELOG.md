@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-02
+
+- Dissertação (edição de leitura): o asterisco das citações passa a estar centrado no fundo roxo, independentemente da fonte do sistema; no desktop, os botões Início, Descarregar PDF e Imprimir e o menu lateral ficam com letra mais pequena, proporcional ao texto.
+
 ## 2026-11-29
 
 - Cartão do PEC HAND: o botão «PEC HAND no GitHub» aponta para a página do projeto (pedrocandeias.github.io/pechand) em vez do repositório.
