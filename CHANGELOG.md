@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-06
+
+- Gerados no submódulo privado (`material/para_impressao/`, ligação local) os projectos de impressão Bambu Studio já fatiados para a Bambu Lab A1 dos três modelos (Flexy Beast, Paraglider Hand, UnLimbited Phoenix) nos quatro perfis de ensaio (`child_8`, `teen_15`, `adult_28`, `elderly_70`): 12 projectos em PLA com suportes em árvore e 4 projectos em TPU para as juntas do Flexy Beast, com cada peça em 3MF (não STL, que o Bambu Studio lia com arestas non-manifold), os parâmetros aplicados e as estimativas. Feitos com os modelos do HandFab v17.5.0 (`3bdf298`, publicado nesse dia), que corrige no layout de impressão os segmentos de dedo colados da Paraglider Hand e do UnLimbited Phoenix (verificado o Flexy Beast, sem o problema) e passa a exportar em 3MF por omissão, pelo novo `tools/fabrico/gerar_projectos_impressao.py` (privado, com ligação local ignorada pelo Git). Os `.3mf` dessa pasta ficam em Git LFS no submódulo (216 MB no total). Manuscrito inalterado.
+
 ## 2026-11-29
 
 - Atualizados o espelho Markdown da dissertação e as figuras 3.1 e C.1; acrescentadas as figuras das fórmulas do Anexo C, a calibração do polegar da Cyborg Beast e o conjunto de metadados antropométricos de 05/10/2026. Ativado o Git LFS para os dois pacotes ZIP do suplemento 4 (acima de 100 MB), com os respetivos *hooks* em `tools/hooks/`.

@@ -33,6 +33,7 @@ tools/.local/
 /tools/revisao
 /tools/revisoes
 /tools/pdfs
+/tools/fabrico
 /tools/editar_docx_libreoffice.sh
 /tools/docx_to_pdf.sh
 /tools/backup_docx.sh
