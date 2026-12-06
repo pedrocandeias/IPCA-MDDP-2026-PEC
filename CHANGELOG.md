@@ -2,6 +2,8 @@
 
 ## 2026-12-06
 
+- Cada variação de `material/para_impressao/` tem agora um `prompt.txt` com o prompt exacto enviado à IA, a resposta e os parâmetros aplicados. O UnLimbited Phoenix foi redimensionado pela IA com o esquema actual (comprimento por dedo; Claude Sonnet 5, grounding activo, `tools/fabrico/dimensionar_phoenix.js`) em vez de usar os comprimentos do Flexy Beast, e os seus 4 projectos foram regenerados.
+
 - Corrigidos os projectos de impressão após verificação no Bambu Studio: as malhas da palma e das pontas do UnLimbited Phoenix estavam do avesso (corrigido no HandFab v17.6.0, `b0f1750`, publicado), as cascas que se tocam ficam no mesmo objecto e os corpos com arestas non-manifold são reparados com `manifold3d` (42 de 280 corpos; ficam 6 pontas do Flexy Beast com 1 a 4 arestas). Nenhum corpo tem camadas vazias. A plataforma HandFab passa a exportar em 3MF um objecto por corpo físico.
 
 - Projectos de impressão de `material/para_impressao/` refeitos com um objecto por corpo físico (falange, ponta, pino, bloco tensor, anilha, junta), com nomes em português, para se poderem reposicionar individualmente no Bambu Studio: 22 objectos no Flexy Beast (12 PLA + 10 TPU), 17 na Paraglider Hand e 31 no UnLimbited Phoenix. Todos manifold segundo o Bambu Studio.
