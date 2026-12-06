@@ -2,6 +2,10 @@
 
 ## 2026-12-06
 
+- Corrigidos os projectos de impressão após verificação no Bambu Studio: as malhas da palma e das pontas do UnLimbited Phoenix estavam do avesso (corrigido no HandFab v17.6.0, `b0f1750`, publicado), as cascas que se tocam ficam no mesmo objecto e os corpos com arestas non-manifold são reparados com `manifold3d` (42 de 280 corpos; ficam 6 pontas do Flexy Beast com 1 a 4 arestas). Nenhum corpo tem camadas vazias. A plataforma HandFab passa a exportar em 3MF um objecto por corpo físico.
+
+- Projectos de impressão de `material/para_impressao/` refeitos com um objecto por corpo físico (falange, ponta, pino, bloco tensor, anilha, junta), com nomes em português, para se poderem reposicionar individualmente no Bambu Studio: 22 objectos no Flexy Beast (12 PLA + 10 TPU), 17 na Paraglider Hand e 31 no UnLimbited Phoenix. Todos manifold segundo o Bambu Studio.
+
 - Gerados no submódulo privado (`material/para_impressao/`, ligação local) os projectos de impressão Bambu Studio já fatiados para a Bambu Lab A1 dos três modelos (Flexy Beast, Paraglider Hand, UnLimbited Phoenix) nos quatro perfis de ensaio (`child_8`, `teen_15`, `adult_28`, `elderly_70`): 12 projectos em PLA com suportes em árvore e 4 projectos em TPU para as juntas do Flexy Beast, com cada peça em 3MF (não STL, que o Bambu Studio lia com arestas non-manifold), os parâmetros aplicados e as estimativas. Feitos com os modelos do HandFab v17.5.0 (`3bdf298`, publicado nesse dia), que corrige no layout de impressão os segmentos de dedo colados da Paraglider Hand e do UnLimbited Phoenix (verificado o Flexy Beast, sem o problema) e passa a exportar em 3MF por omissão, pelo novo `tools/fabrico/gerar_projectos_impressao.py` (privado, com ligação local ignorada pelo Git). Os `.3mf` dessa pasta ficam em Git LFS no submódulo (216 MB no total). Manuscrito inalterado.
 
 ## 2026-11-29
