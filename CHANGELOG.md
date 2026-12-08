@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-08
+
+- Projectos de impressão corrigidos para montarem e regenerados nos dois conjuntos (`material/para_impressao/` e o novo `material/para_impressao_com_dados/`) com o HandFab v17.8.1 (`0dacaef`, publicado e reiniciado): as juntas TPU do Flexy Beast passaram a ser maciças e do tamanho dos furos (antes eram anéis mais largos do que o furo e não montavam); o alongamento dos dedos do UnLimbited Phoenix deixou de esmagar os furos das falanges (no mindinho de 8 anos o pino não entrava); a Paraglider Hand fura a palma e as pontas à escala certa (pino de aço de 1/16″, M3 no pulso) e os pinos impressos saem dos projectos, com o hardware indicado no README. Testados no Bambu Studio e no PrusaSlicer: 256 corpos por conjunto, nenhum non-manifold, todos fatiados; o PrusaSlicer assinala 4 conflitos de trajecto por conjunto em ficheiros de dedos, documentados. Manuscrito inalterado.
+
+- Novo conjunto `material/para_impressao_com_dados/`: os mesmos 3 modelos × 4 perfis com nacionalidades que têm dados na base antropométrica do HandFab (Países Baixos aos 8 e 70 anos, México aos 15 e 28; o Brasil dos ensaios não está na base). Os três modelos foram dimensionados pela IA com o esquema actual e ancorados no grupo do país indicado, por `tools/fabrico/dimensionar.cjs` (generaliza o antigo `dimensionar_phoenix.js`). O gerador ganha `--conjunto com_dados`. Para o México ser escolhido, corrigiu-se o emparelhamento no HandFab v17.7.0 (`47e83b5`). O deploy do HandFab passa a usar SSH na porta 22022.
+
 ## 2026-12-06
 
 - Cada variação de `material/para_impressao/` tem agora um `prompt.txt` com o prompt exacto enviado à IA, a resposta e os parâmetros aplicados. O UnLimbited Phoenix foi redimensionado pela IA com o esquema actual (comprimento por dedo; Claude Sonnet 5, grounding activo, `tools/fabrico/dimensionar_phoenix.js`) em vez de usar os comprimentos do Flexy Beast, e os seus 4 projectos foram regenerados.
