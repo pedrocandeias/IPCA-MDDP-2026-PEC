@@ -6,6 +6,10 @@
 
 - Novo conjunto `material/para_impressao_com_dados/`: os mesmos 3 modelos × 4 perfis com nacionalidades que têm dados na base antropométrica do HandFab (Países Baixos aos 8 e 70 anos, México aos 15 e 28; o Brasil dos ensaios não está na base). Os três modelos foram dimensionados pela IA com o esquema actual e ancorados no grupo do país indicado, por `tools/fabrico/dimensionar.cjs` (generaliza o antigo `dimensionar_phoenix.js`). O gerador ganha `--conjunto com_dados`. Para o México ser escolhido, corrigiu-se o emparelhamento no HandFab v17.7.0 (`47e83b5`). O deploy do HandFab passa a usar SSH na porta 22022.
 
+## 2026-12-07
+
+- Revista a apresentação da defesa para a versão 2.0. O novo slide após a capa explica o dimensionamento dos quatro modelos. A fotografia de da Silva et al. (2018) ilustra os problemas de ajuste. Retirada a explicação do Elicit e desenvolvido o contributo do HandFab para o design de outras próteses e objetos de assistência. Atualizados o PowerPoint, o PDF e os guiões.
+
 ## 2026-12-06
 
 - Cada variação de `material/para_impressao/` tem agora um `prompt.txt` com o prompt exacto enviado à IA, a resposta e os parâmetros aplicados. O UnLimbited Phoenix foi redimensionado pela IA com o esquema actual (comprimento por dedo; Claude Sonnet 5, grounding activo, `tools/fabrico/dimensionar_phoenix.js`) em vez de usar os comprimentos do Flexy Beast, e os seus 4 projectos foram regenerados.
