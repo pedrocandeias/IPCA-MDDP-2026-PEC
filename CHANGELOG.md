@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-09
+
+- Criados 24 cartões de leitura da defesa com a fala dos slides 1 a 24, em A5 e numa edição para imprimir e cortar em 12 folhas A4.
+
+- Atualizada a edição Chroma da defesa. A capa passa a usar a assinatura branca da UPCA sobre transparência no canto superior esquerdo. Os destaques, as tabelas e o gráfico usam os azuis e o índigo do tema.
+
+- Criada uma cópia da apresentação da defesa em PowerPoint e PDF com o tema Chroma de `Presentation 5 - Copy.pptx`. Recompostos os 31 slides com as fotografias e capturas do projeto, tabelas editáveis e um gráfico das diferenças dimensionais. Conservadas as notas de orador.
+
+- Corrigido o bloqueio do LibreOffice Impress ao abrir a apresentação da defesa: o fundo de wireframes (PNG 3200 × 1800 RGBA opaco, reescalado em cada um dos 31 slides) e as fotografias de 12 Mpx faziam a renderização durar cerca de 230 s. O novo `docs/defesa/apresentacao/otimizar_imagens.py` (submódulo privado) reduz os fundos a 1920 × 1080 RGB e as restantes imagens a 2400 px, sem alterar slides nem relações; o gerador passa a invocá-lo. PPTX de 39 MB para 9,7 MB, renderização em cerca de 40 s. PDF da apresentação por regenerar. Manuscrito inalterado.
+
 ## 2026-12-08
 
 - Projectos de impressão corrigidos para montarem e regenerados nos dois conjuntos (`material/para_impressao/` e o novo `material/para_impressao_com_dados/`) com o HandFab v17.8.1 (`0dacaef`, publicado e reiniciado): as juntas TPU do Flexy Beast passaram a ser maciças e do tamanho dos furos (antes eram anéis mais largos do que o furo e não montavam); o alongamento dos dedos do UnLimbited Phoenix deixou de esmagar os furos das falanges (no mindinho de 8 anos o pino não entrava); a Paraglider Hand fura a palma e as pontas à escala certa (pino de aço de 1/16″, M3 no pulso) e os pinos impressos saem dos projectos, com o hardware indicado no README. Testados no Bambu Studio e no PrusaSlicer: 256 corpos por conjunto, nenhum non-manifold, todos fatiados; o PrusaSlicer assinala 4 conflitos de trajecto por conjunto em ficheiros de dedos, documentados. Manuscrito inalterado.
