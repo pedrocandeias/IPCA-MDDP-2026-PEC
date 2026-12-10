@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10
+
+- Alinhados o número e o título no cabeçalho dos cartões A5 e das folhas A4. Os cartões passam a ler a fala e a duração diretamente do guião em Markdown.
+
 ## 2026-12-09
 
 - Criados 24 cartões de leitura da defesa com a fala dos slides 1 a 24, em A5 e numa edição para imprimir e cortar em 12 folhas A4.
