@@ -2,6 +2,8 @@
 
 ## 2026-12-10
 
+- Atualizada a referência ao submódulo privado com a versão da defesa Chroma em formato OpenDocument e as notas de abertura revistas no PowerPoint.
+
 - Alinhados o número e o título no cabeçalho dos cartões A5 e das folhas A4. Os cartões passam a ler a fala e a duração diretamente do guião em Markdown.
 
 ## 2026-12-09
