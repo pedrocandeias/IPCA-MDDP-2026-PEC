@@ -16,7 +16,7 @@ Mestrado em Design e Desenvolvimento de Produto · IPCA · 2026
 
 ## Documentos principais
 
-O ODT de referência foi gravado em **25/10/2026 às 20h30**, no ficheiro com identificador `23102026-1047`. O PDF correspondente tem **224 páginas**. Os endereços públicos da dissertação e do PDF mantêm-se.
+O ODT de referência corresponde à versão **0.4.117**, revista em **11/12/2026**, e conserva o identificador `23102026-1047`. O PDF correspondente tem **223 páginas**. Os endereços públicos da dissertação e do PDF mantêm-se.
 
 | Documento | Conteúdo |
 | --- | --- |

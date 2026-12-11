@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-11
+
+- Sincronizada a Tabela D.5 nas duas edições HTML do manuscrito com os 60 valores em milímetros da versão 0.4.117.
+
+- Manuscrito 0.4.117 — arredondados às centésimas os valores em milímetros da Tabela D.5.
+
 ## 2026-12-10
 
 - Atualizada a referência ao submódulo privado com a versão da defesa Chroma em formato OpenDocument e as notas de abertura revistas no PowerPoint.

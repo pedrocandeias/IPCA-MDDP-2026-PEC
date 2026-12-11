@@ -1,4 +1,4 @@
-Versão do documento: 0.4.116
+Versão do documento: 0.4.117
 
 <!-- Fonte: pedro-candeias-projeto-mestrado-mdddp-ipca-2026-revisto_v1_06102026-0210.odt; sincronização textual por tools/conversao/sincronizar_manuscrito_odt.py. -->
 
@@ -4515,18 +4515,18 @@ A comparação dimensional abrangeu as doze combinações dos três modelos com 
 |                    |                   |             |            |                |            |                 |
 |--------------------|-------------------|-------------|------------|----------------|------------|-----------------|
 | **Modelo**         | **Perfil etário** | **Malha X** | **PLA X**  | **Desvio PLA** | **PETG X** | **Desvio PETG** |
-| Flexy Beast        | 8 anos            | 97,385 mm   | 97,101 mm  | −0,284 mm      | 97,024 mm  | −0,361 mm       |
-| Flexy Beast        | 15 anos           | 117,144 mm  | 116,798 mm | −0,346 mm      | 116,688 mm | −0,456 mm       |
-| Flexy Beast        | 28 anos           | 134,081 mm  | 133,690 mm | −0,391 mm      | 133,554 mm | −0,527 mm       |
-| Flexy Beast        | 70 anos           | 125,612 mm  | 125,214 mm | −0,398 mm      | 125,091 mm | −0,521 mm       |
-| Paraglider Hand    | 8 anos            | 76,513 mm   | 76,277 mm  | −0,236 mm      | 76,204 mm  | −0,309 mm       |
-| Paraglider Hand    | 15 anos           | 94,730 mm   | 94,431 mm  | −0,299 mm      | 94,377 mm  | −0,353 mm       |
-| Paraglider Hand    | 28 anos           | 109,304 mm  | 108,972 mm | −0,332 mm      | 108,841 mm | −0,463 mm       |
-| Paraglider Hand    | 70 anos           | 102,017 mm  | 101,690 mm | −0,327 mm      | 101,593 mm | −0,424 mm       |
-| UnLimbited Phoenix | 8 anos            | 82,165 mm   | 81,940 mm  | −0,225 mm      | 81,839 mm  | −0,326 mm       |
-| UnLimbited Phoenix | 15 anos           | 88,177 mm   | 87,908 mm  | −0,269 mm      | 87,807 mm  | −0,370 mm       |
-| UnLimbited Phoenix | 28 anos           | 90,181 mm   | 89,914 mm  | −0,267 mm      | 89,832 mm  | −0,349 mm       |
-| UnLimbited Phoenix | 70 anos           | 84,169 mm   | 83,929 mm  | −0,240 mm      | 83,831 mm  | −0,338 mm       |
+| Flexy Beast        | 8 anos            | 97,39 mm   | 97,10 mm  | −0,28 mm      | 97,02 mm  | −0,36 mm       |
+| Flexy Beast        | 15 anos           | 117,14 mm  | 116,80 mm | −0,35 mm      | 116,69 mm | −0,46 mm       |
+| Flexy Beast        | 28 anos           | 134,08 mm  | 133,69 mm | −0,39 mm      | 133,55 mm | −0,53 mm       |
+| Flexy Beast        | 70 anos           | 125,61 mm  | 125,21 mm | −0,40 mm      | 125,09 mm | −0,52 mm       |
+| Paraglider Hand    | 8 anos            | 76,51 mm   | 76,28 mm  | −0,24 mm      | 76,20 mm  | −0,31 mm       |
+| Paraglider Hand    | 15 anos           | 94,73 mm   | 94,43 mm  | −0,30 mm      | 94,38 mm  | −0,35 mm       |
+| Paraglider Hand    | 28 anos           | 109,30 mm  | 108,97 mm | −0,33 mm      | 108,84 mm | −0,46 mm       |
+| Paraglider Hand    | 70 anos           | 102,02 mm  | 101,69 mm | −0,33 mm      | 101,59 mm | −0,42 mm       |
+| UnLimbited Phoenix | 8 anos            | 82,17 mm   | 81,94 mm  | −0,23 mm      | 81,84 mm  | −0,33 mm       |
+| UnLimbited Phoenix | 15 anos           | 88,18 mm   | 87,91 mm  | −0,27 mm      | 87,81 mm  | −0,37 mm       |
+| UnLimbited Phoenix | 28 anos           | 90,18 mm   | 89,91 mm  | −0,27 mm      | 89,83 mm  | −0,35 mm       |
+| UnLimbited Phoenix | 70 anos           | 84,17 mm   | 83,93 mm  | −0,24 mm      | 83,83 mm  | −0,34 mm       |
 
 A Tabela D.5 resume os dados do eixo X; o ficheiro comparacao_dimensional_72_medicoes.csv do Suplemento 4 conserva as 72 linhas correspondentes aos três eixos. Em todas as medições, a dimensão física foi inferior à extensão da malha. Os desvios percentuais variaram entre −0,321% e −0,274% em PLA e entre −0,425% e −0,369% em PETG. Estes intervalos descrevem os exemplares medidos e não demonstram uma taxa geral de contração dos materiais.
 
