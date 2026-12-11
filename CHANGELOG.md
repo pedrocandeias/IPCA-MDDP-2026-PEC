@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-11
+
+- Atualizadas as edições HTML e PDF do manuscrito para a versão 0.4.117, com duas casas decimais nos valores em milímetros da Tabela D.5.
+
 ## 2026-12-02
 
 - Dissertação (edição de leitura): o asterisco das citações passa a estar centrado no fundo roxo, independentemente da fonte do sistema; no desktop, os botões Início, Descarregar PDF e Imprimir e o menu lateral ficam com letra mais pequena, proporcional ao texto.
