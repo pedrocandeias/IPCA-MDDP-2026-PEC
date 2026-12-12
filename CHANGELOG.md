@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-12
+
+- Aplicado às tabelas dos slides 8 e 27 o estilo Chroma usado no slide 22.
+
+- Acrescentadas à apresentação da defesa as 75 disposições em falta do modelo Chroma e aplicado à tabela do slide 22 o estilo verde-água da tabela de referência.
+
 ## 2026-12-11
 
 - Sincronizada a Tabela D.5 nas duas edições HTML do manuscrito com os 60 valores em milímetros da versão 0.4.117.
@@ -7,6 +13,8 @@
 - Manuscrito 0.4.117 — arredondados às centésimas os valores em milímetros da Tabela D.5.
 
 ## 2026-12-10
+
+- Revistos os objetivos 04 e 05 do slide 5 na apresentação Chroma em formato Impress. Confirmadas a redação do objetivo 02 e a disposição dos sete objetivos específicos.
 
 - Atualizada a referência ao submódulo privado com a versão da defesa Chroma em formato OpenDocument e as notas de abertura revistas no PowerPoint.
 
