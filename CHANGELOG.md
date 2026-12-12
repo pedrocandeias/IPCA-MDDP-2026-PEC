@@ -2,6 +2,8 @@
 
 ## 2026-12-12
 
+- Inseridos depois do agradecimento três slides de apoio sobre a ISO 7250-1, os conjuntos de ensaio e a média na sugestão da IA. Repostos na versão posteriormente guardada no Impress.
+
 - Aplicado às tabelas dos slides 8 e 27 o estilo Chroma usado no slide 22.
 
 - Acrescentadas à apresentação da defesa as 75 disposições em falta do modelo Chroma e aplicado à tabela do slide 22 o estilo verde-água da tabela de referência.
