@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-13
+
+- Regenerados os 24 cartões de leitura A5 e as 12 folhas A4 a partir das notas atuais da apresentação da defesa em Impress.
+
+- Inserido após o agradecimento o slide de apoio com as fontes dos perfis antropométricos. Atualizada a remissão para as perguntas de investigação no slide 29.
+
 ## 2026-12-12
 
 - Inseridos depois do agradecimento três slides de apoio sobre a ISO 7250-1, os conjuntos de ensaio e a média na sugestão da IA. Repostos na versão posteriormente guardada no Impress.
