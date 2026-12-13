@@ -2,6 +2,10 @@
 
 ## 2026-12-13
 
+- Inserido o slide de apoio 27 sobre a variação das sugestões da IA e as condições para reproduzir a geometria do modelo.
+
+- Acrescentado o slide de apoio 26 sobre a aplicação de um perfil antropométrico no HandFab, com as etapas de configuração e uma tabela editável de correspondências.
+
 - Regenerados os 24 cartões de leitura A5 e as 12 folhas A4 a partir das notas atuais da apresentação da defesa em Impress.
 
 - Inserido após o agradecimento o slide de apoio com as fontes dos perfis antropométricos. Atualizada a remissão para as perguntas de investigação no slide 29.
