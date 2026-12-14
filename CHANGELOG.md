@@ -2,6 +2,8 @@
 
 ## 2026-12-14
 
+- Atualizada a defesa em PowerPoint de 45 para 54 slides, com nove slides de apoio adicionais e novas notas no slide 26. O texto e as notas dos 25 slides da exposição mantêm-se.
+
 - Guardada no repositório privado a versão em PowerPoint da defesa com 45 slides, juntamente com o ODP que serviu de base aos cartões de leitura.
 
 - Regenerados os 25 cartões de leitura em A5 e as 13 folhas A4 para impressão a partir das notas da apresentação guardada às 16h32. Conferidos o texto e as linhas de corte.
