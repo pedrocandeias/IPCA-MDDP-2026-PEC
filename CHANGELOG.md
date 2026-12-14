@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026-12-14
+
+- Guardada no repositório privado a versão em PowerPoint da defesa com 45 slides, juntamente com o ODP que serviu de base aos cartões de leitura.
+
+- Regenerados os 25 cartões de leitura em A5 e as 13 folhas A4 para impressão a partir das notas da apresentação guardada às 16h32. Conferidos o texto e as linhas de corte.
+
+- Copiadas para `docs/defesa/` as versões simples e detalhada das explicações das citações e a dissertação interativa. Ajustadas e verificadas as 405 ligações locais aos PDFs na cópia HTML.
+
+- Adicionado o slide de apoio 34 sobre a origem das medidas antropométricas, a troca entre mão e palma e os limites aplicados antes do envio à IA. Atualizada a numeração dos slides de referências e de literatura.
+
+- Adicionados seis slides de apoio (38 a 43), um por obra citada no slide 8, com exemplos do HandFab e fontes nas notas do orador.
+
+- Inserida a conclusão «Projetar para a próxima adaptação» no slide 23, antes do trabalho futuro. Atualizados os 25 cartões de leitura e as 13 folhas A4 para impressão.
+
+- Inserido o slide de apoio 28 sobre o desenvolvimento de produto no HandFab, com o exemplo da UnLimbited Phoenix e as notas de orador.
+
 ## 2026-12-13
 
 - Inserido o slide de apoio 27 sobre a variação das sugestões da IA e as condições para reproduzir a geometria do modelo.
