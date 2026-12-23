@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-23
+
+- Homepage PT/EN: acrescentado no cabeçalho o botão «Todos os projetos», com ligação a pedrocandeias.github.io, na fonte (`tools/conversao/homepage/`) e em `gh-pages`.
+
 ## 2026-12-14
 
 - Atualizada a defesa em PowerPoint de 45 para 54 slides, com nove slides de apoio adicionais e novas notas no slide 26. O texto e as notas dos 25 slides da exposição mantêm-se.
