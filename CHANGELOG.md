@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-23
+
+- Homepage PT/EN: acrescentado no cabeçalho o botão «Todos os projetos», com ligação a pedrocandeias.github.io.
+
 ## 2026-12-11
 
 - Atualizadas as edições HTML e PDF do manuscrito para a versão 0.4.117, com duas casas decimais nos valores em milímetros da Tabela D.5.
