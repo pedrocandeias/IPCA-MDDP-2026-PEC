@@ -2,6 +2,8 @@
 
 ## 2026-12-27
 
+- Atualizado o PDF para a versão 0.4.119 sem assinatura digital, com a paginação revista. Mantido o HTML.
+
 - Atualizada a dissertação para a versão 0.4.118, com 270 citações interativas, 428 ligações nos índices e o PDF de 212 páginas.
 
 ## 2026-12-23
