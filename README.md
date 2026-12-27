@@ -2,7 +2,7 @@
 
 **[Página do projeto — Português](https://pedrocandeias.github.io/IPCA-MDDP-2026-PEC/)** · **[English](https://pedrocandeias.github.io/IPCA-MDDP-2026-PEC/en.html)**
 
-**[Ler a dissertação](https://pedrocandeias.github.io/IPCA-MDDP-2026-PEC/manuscrito.html)** · **[Descarregar PDF](https://pedrocandeias.github.io/IPCA-MDDP-2026-PEC/tese.pdf)** · **[Explora o HandFab](https://handfab.pedrocandeias.net/)**
+**[Ler a dissertação](https://pedrocandeias.github.io/IPCA-MDDP-2026-PEC/manuscrito.html)** · **[Descarregar PDF](https://pedrocandeias.github.io/IPCA-MDDP-2026-PEC/tese.pdf?v=9475252ad4ad)** · **[Explora o HandFab](https://handfab.pedrocandeias.net/)**
 
 Este repositório público reúne a dissertação, os anexos e suplementos, as figuras, a bibliografia, os dados de apoio e os recursos necessários à sua consulta:
 
@@ -16,15 +16,15 @@ Mestrado em Design e Desenvolvimento de Produto · IPCA · 2026
 
 ## Documentos principais
 
-O ODT de referência corresponde à versão **0.4.117**, revista em **11/12/2026**, e conserva o identificador `23102026-1047`. O PDF correspondente tem **223 páginas**. Os endereços públicos da dissertação e do PDF mantêm-se.
+A versão **0.4.118** corresponde ao ODT de **27/12/2026**. O PDF tem **212 páginas**.
 
 | Documento | Conteúdo |
 | --- | --- |
-| [Dissertação — PDF](pedro-candeias-projeto-mestrado-mdddp-ipca-2026-revisto_v1_23102026-1047.pdf) | Documento paginado para leitura e descarga. |
-| [Dissertação — ODT](pedro-candeias-projeto-mestrado-mdddp-ipca-2026-revisto_v1_23102026-1047.odt) | Fonte editável do PDF atual. |
+| [Dissertação — PDF](30759_dissertacao_pedro_Candeias_mddp_ipca_2026.pdf) | Documento paginado para leitura e descarga. |
+| [Dissertação — ODT](30759_dissertacao_pedro_Candeias_mddp_ipca_2026.odt) | Fonte editável do PDF atual. |
 | [Bibliografia e PDFs de apoio](material/bibliografia/) | Biblioteca consolidada mantida no repositório público. |
 | [Dissertação — Markdown](pedro-candeias-projeto-mestrado-mdddp-ipca-2026-revisto.md) | Representação textual com fonte e revisão identificadas no próprio ficheiro. |
-| [Dissertação — leitura online](https://pedrocandeias.github.io/IPCA-MDDP-2026-PEC/manuscrito.html) | Leitura com 268 citações interativas, 425 ligações nos índices, listas contínuas e regresso das notas de rodapé. Os PDFs da biblioteca consolidada ficam em `material/bibliografia/`; outras fontes de trabalho podem requerer acesso à investigação privada. A edição online conserva referências, excertos e DOI/URL. |
+| [Dissertação — leitura online](https://pedrocandeias.github.io/IPCA-MDDP-2026-PEC/manuscrito.html) | Leitura com 270 citações interativas, 428 ligações nos índices, listas contínuas e regresso das notas de rodapé. Os PDFs da biblioteca consolidada ficam em `material/bibliografia/`; outras fontes de trabalho podem requerer acesso à investigação privada. A edição online conserva referências, excertos e DOI/URL. |
 
 ## Anexos e suplementos
 

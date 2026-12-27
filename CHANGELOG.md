@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-27
+
+- Atualizada a dissertação para a versão **0.4.118** a partir do ODT de 27/12/2026. Sincronizados o Markdown, o DOCX, o PDF de 212 páginas e o HTML. Atualizadas as ligações de descarga e a lista de PDFs em falta. Arquivadas as versões anteriores no submódulo privado.
+
+- Corrigido o fecho de cinco hiperligações no XML do DOCX exportado pelo LibreOffice, sem alterações ao texto.
+
 ## 2026-12-23
 
 - Homepage PT/EN: acrescentado no cabeçalho o botão «Todos os projetos», com ligação a pedrocandeias.github.io, na fonte (`tools/conversao/homepage/`) e em `gh-pages`.
