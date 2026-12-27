@@ -2,6 +2,8 @@
 
 ## 2026-12-27
 
+- Atualizada a dissertação para a versão **0.4.119**, com revisão da paginação e da declaração. Sincronizado o Markdown e arquivada a versão 0.4.118. O PDF público não inclui a assinatura digital. Os ficheiros HTML mantêm-se inalterados.
+
 - Arquivados o DOCX e o PDF com o nome «revisto» em `desenvolvimento/archive/documentos_raiz/`. Retiradas da raiz as duas ligações para as versões de outubro e desativada a sua recriação.
 
 - Atualizada a dissertação para a versão **0.4.118** a partir do ODT de 27/12/2026. Sincronizados o Markdown, o DOCX, o PDF de 212 páginas e o HTML. Atualizadas as ligações de descarga e a lista de PDFs em falta. Arquivadas as versões anteriores no submódulo privado.

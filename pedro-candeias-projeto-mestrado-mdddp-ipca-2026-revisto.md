@@ -1,4 +1,4 @@
-Versão do documento: 0.4.118
+Versão do documento: 0.4.119
 
 <!-- Fonte: 30759_dissertacao_pedro_Candeias_mddp_ipca_2026.odt; sincronização textual por tools/conversao/sincronizar_manuscrito_odt.py. -->
 
@@ -30,8 +30,6 @@ ao Instituto Politécnico do Cávado e do Ave
 
 para obtenção do Grau de Mestre em Design e Desenvolvimento de Produto
 
-*Este trabalho não inclui as críticas e sugestões feitas pelo Júri.*
-
 Dezembro, 2026
 
 Declaração
@@ -56,7 +54,7 @@ Nos exemplares das Dissertações /Projetos/ Relatórios de Estágio de mestrado
 
 ☐ DE ACORDO COM A LEGISLAÇÃO EM VIGOR, NÃO É PERMITIDA A REPRODUÇÃO DE QUALQUER PARTE DESTA DISSERTAÇÃO/TRABALHO
 
-Instituto Politécnico do Cávado e do Ave,21/07/2026
+Instituto Politécnico do Cávado e do Ave, 27/12/2026
 
 Assinatura: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -218,19 +216,145 @@ WASM - *WebAssembly*; tecnologia para execução de código compilado no navegad
 
 XAI - *Explainable Artificial Intelligence*; inteligência artificial explicável.
 
+# ÍNDICE DE TABELAS
+
+Tabela 1 - Função dos profissionais de saúde no desenvolvimento de dispositivos médicos.11
+
+Tabela 2 - Elementos centrais na configuração da participação em sistemas configuráveis.32
+
+Tabela 3 - Correspondência entre lacunas do estado da arte, resposta da investigação e limites de avaliação.40
+
+Tabela 4 - Ciclos de *Research Through Design* documentados no desenvolvimento.42
+
+Tabela 5 - Correspondência entre perguntas, atividades, evidência e limites.45
+
+Tabela 6 - Métodos, unidades de análise, critérios e localização dos resultados.46
+
+Tabela 7 - Principais parâmetros antropométricos da mão e do membro superior relevantes para modelação paramétrica.53
+
+Tabela 8 - Conjuntos mínimos de parâmetros por nível de amputação.54
+
+Tabela 9 - Métodos de recolha de dados antropométricos e suas características.55
+
+Tabela 10 - Funções e limites da base antropométrica na configuração.56
+
+Tabela 11 - Estrutura hierárquica dos parâmetros no modelo paramétrico.57
+
+Tabela 12 - Mapeamento entre parâmetros antropométricos e elementos do modelo.59
+
+Tabela 13 - Estrutura técnica em camadas de um modelo paramétrico em OpenSCAD para próteses personalizadas.61
+
+Tabela 14 - Síntese das relações implementadas e respetivas limitações.64
+
+Tabela 15 - Dicionário operacional dos parâmetros numéricos dos modelos avaliados.65
+
+Tabela 16 - Exemplo da transformação das medidas antropométricas em geometria digital no Flexy Beast.69
+
+Tabela 17 - Cronologia das principais iterações paramétricas.70
+
+Tabela 18 - Fluxo de dados e responsabilidades da plataforma.75
+
+Tabela 19 - Componentes, estados e limites do protótipo examinado.77
+
+Tabela 20 - Modelos integrados na plataforma e respetiva avaliação.87
+
+Tabela 21 - Especificação técnica dos modelos de IA e da estrutura da sugestão paramétrica.93
+
+Tabela 22 – Distribuição de tarefas entre regras, IA e supervisão humana94
+
+Tabela 23 - Evidência do funcionamento da plataforma no processo de projeto.101
+
+Tabela 24 - Projetos de preparação digital para impressão 3D com configuração analisada.104
+
+Tabela 25 - Inspeção computacional das malhas geradas para um perfil antropométrico de 8 anos.106
+
+Tabela 26 - Descrições submetidas nos cenários de avaliação da IA.109
+
+Tabela 27 - Síntese da avaliação das sugestões de IA.111
+
+Tabela 28 - Modelos e mecanismos de escala avaliados.112
+
+Tabela 29 - Fator de escala da maior dimensão da palma exportada relativamente à configuração de referência.112
+
+Tabela 30 - Discussão dos resultados face às lacunas selecionadas do estado da arte.115
+
+Tabela 31 - Síntese dos resultados e das limitações face às perguntas de investigação.119
+
+# ÍNDICE DE FIGURAS
+
+Figura 1 - Exemplos de próteses e dispositivos associados ao fabrico aditivo em contexto protésico.1
+
+Figura 2 - Exemplos de próteses de membro superior impressas em 3D, ilustrando diversidade tipológica e construtiva.7
+
+Figura 3 - Utilização continuada, rejeição primária e rejeição secundária de próteses numa amostra de adultos com amputação adquirida do membro superior.9
+
+Figura 4 - Comparação entre os fluxos tradicional, CAD/CAM e de fabrico aditivo na produção de dispositivos protésicos.15
+
+Figura 5 - Exemplo de configurador digital para personalização de uma prótese impressa em 3D.17
+
+Figura 6 - Marcos anatómicos e medidas de referência da mão para fins de personalização.22
+
+Figura 7 - Enquadramento de um fluxo de CAD apoiado por IA para desenvolvimento de produto.26
+
+Figura 8 - Modelo de processo para configurar participação em ecossistemas de inovação e cocriação.31
+
+Figura 9 - Número de artigos por nível de prontidão tecnológica (TRL) e categoria de aplicação.36
+
+Figura 10 - Processo interdisciplinar de desenvolvimento de uma prótese de membro superior impressa em 3D.43
+
+Figura 11 - Exemplo de recolha dimensional para ajuste de prótese impressa em 3D.49
+
+Figura 12 - Parâmetros antropométricos utilizados na modelação paramétrica de dedos protésicos.52
+
+Figura 13 - Comparação entre o escalonamento uniforme e a modelação paramétrica de dedo protésico.55
+
+Figura 14 - Relação entre modelo paramétrico digital, prototipagem e verificação de um dedo protésico.61
+
+Figura 15 - Fluxo geral de produção personalizada de próteses a partir de plataforma *web* - HandFab.73
+
+Figura 16 - Painel de configuração dos perfis de utilizador na plataforma HandFab.74
+
+Figura 17 - Arquitetura da plataforma e fronteiras entre navegador, servidor, serviço externo de IA e preparação do fabrico.76
+
+Figura 18 - Sequência de dados e decisões, desde o perfil ou descrição, até à sugestão, confirmação, geração determinística e exportação.77
+
+Figura 19 - Fluxo geral de produção personalizada de próteses a partir de digitalização, CAD adaptativo e fabrico aditivo.79
+
+Figura 20 - Visualização do código OpenSCAD e da geometria correspondente na plataforma HandFab.81
+
+Figura 21 - Ferramenta paramétrica para configuração de ajudas técnicas com variação de dimensões, materiais e peso.83
+
+Figura 22 - Interface de seleção, configuração paramétrica e materiais da plataforma HandFab.84
+
+Figura 23 - Perfis antropométricos populacionais disponíveis na plataforma HandFab.86
+
+Figura 24 - Campos de identificação, contexto e medição para adição ou edição de perfis antropométricos na plataforma HandFab.86
+
+Figura 25 - Relação entre desafios de compreensão das decisões e princípios de IA responsável.96
+
+Figura 26 - Exemplo publicado de teste de uma prótese impressa em 3D com um utilizador.99
+
+Figura 27 - Componentes impressos e estados preliminares de montagem: segmentos digitais articulados, palma e elementos separados. O painel documenta a materialização das geometrias e a compatibilidade visual entre componentes.107
+
+Figura 28 - Séries físicas de segmentos identificados pelos perfis de ensaio de 8, 15, 28 e 70 anos. À esquerda apresenta-se a série Paraglider Hand; ao centro e à direita, duas vistas da série Flexy Beast. As diferenças visíveis documentam a variação dimensional.107
+
+Figura 29 - UnLimbited Phoenix configurada para o perfil de ensaio de 15 anos, apresentada em sete vistas da montagem física. As imagens documentam a reunião dos componentes e a mobilidade manual observável das articulações, sem equivaler a um protocolo de funcionamento, preensão ou utilização protésica.107
+
+Figura 30 - Tarefas funcionais usadas em avaliação de prótese personalizada de membro superior.108
+
 ÍNDICE
 
-RESUMOiv
+RESUMOi
 
-ABSTRACTv
+ABSTRACTii
 
-Declaração de utilização de ferramentas de inteligência artificialvi
+Declaração de utilização de ferramentas de inteligência artificialiii
 
-LISTA DE ABREVIATURAS E SIGLASviii
+LISTA DE ABREVIATURAS E SIGLASv
 
-ÍNDICE DE FIGURASxvi
+ÍNDICE DE TABELASvii
 
-ÍNDICE DE TABELASxviii
+ÍNDICE DE FIGURASviii
 
 Capítulo 1 - Introdução1
 
@@ -681,132 +805,6 @@ D.6 Limites de comparabilidade193
 D.7 DISPONIBILIDADE E LIMITAÇÕES DOS REGISTOS TÉCNICOS193
 
 D.8 SÍNTESE DOS RESULTADOS E ALCANCE DA AVALIAção194
-
-# ÍNDICE DE FIGURAS
-
-Figura 1 - Exemplos de próteses e dispositivos associados ao fabrico aditivo em contexto protésico.1
-
-Figura 2 - Exemplos de próteses de membro superior impressas em 3D, ilustrando diversidade tipológica e construtiva.7
-
-Figura 3 - Utilização continuada, rejeição primária e rejeição secundária de próteses numa amostra de adultos com amputação adquirida do membro superior.9
-
-Figura 4 - Comparação entre os fluxos tradicional, CAD/CAM e de fabrico aditivo na produção de dispositivos protésicos.15
-
-Figura 5 - Exemplo de configurador digital para personalização de uma prótese impressa em 3D.17
-
-Figura 6 - Marcos anatómicos e medidas de referência da mão para fins de personalização.22
-
-Figura 7 - Enquadramento de um fluxo de CAD apoiado por IA para desenvolvimento de produto.26
-
-Figura 8 - Modelo de processo para configurar participação em ecossistemas de inovação e cocriação.31
-
-Figura 9 - Número de artigos por nível de prontidão tecnológica (TRL) e categoria de aplicação.36
-
-Figura 10 - Processo interdisciplinar de desenvolvimento de uma prótese de membro superior impressa em 3D.43
-
-Figura 11 - Exemplo de recolha dimensional para ajuste de prótese impressa em 3D.49
-
-Figura 12 - Parâmetros antropométricos utilizados na modelação paramétrica de dedos protésicos.52
-
-Figura 13 - Comparação entre o escalonamento uniforme e a modelação paramétrica de dedo protésico.55
-
-Figura 14 - Relação entre modelo paramétrico digital, prototipagem e verificação de um dedo protésico.61
-
-Figura 15 - Fluxo geral de produção personalizada de próteses a partir de plataforma *web* - HandFab.73
-
-Figura 16 - Painel de configuração dos perfis de utilizador na plataforma HandFab.74
-
-Figura 17 - Arquitetura da plataforma e fronteiras entre navegador, servidor, serviço externo de IA e preparação do fabrico.76
-
-Figura 18 - Sequência de dados e decisões, desde o perfil ou descrição, até à sugestão, confirmação, geração determinística e exportação.77
-
-Figura 19 - Fluxo geral de produção personalizada de próteses a partir de digitalização, CAD adaptativo e fabrico aditivo.79
-
-Figura 20 - Visualização do código OpenSCAD e da geometria correspondente na plataforma HandFab.81
-
-Figura 21 - Ferramenta paramétrica para configuração de ajudas técnicas com variação de dimensões, materiais e peso.83
-
-Figura 22 - Interface de seleção, configuração paramétrica e materiais da plataforma HandFab.84
-
-Figura 23 - Perfis antropométricos populacionais disponíveis na plataforma HandFab.86
-
-Figura 24 - Campos de identificação, contexto e medição para adição ou edição de perfis antropométricos na plataforma HandFab.86
-
-Figura 25 - Relação entre desafios de compreensão das decisões e princípios de IA responsável.96
-
-Figura 26 - Exemplo publicado de teste de uma prótese impressa em 3D com um utilizador.99
-
-Figura 27 - Componentes impressos e estados preliminares de montagem: segmentos digitais articulados, palma e elementos separados. O painel documenta a materialização das geometrias e a compatibilidade visual entre componentes.107
-
-Figura 28 - Séries físicas de segmentos identificados pelos perfis de ensaio de 8, 15, 28 e 70 anos. À esquerda apresenta-se a série Paraglider Hand; ao centro e à direita, duas vistas da série Flexy Beast. As diferenças visíveis documentam a variação dimensional.107
-
-Figura 29 - UnLimbited Phoenix configurada para o perfil de ensaio de 15 anos, apresentada em sete vistas da montagem física. As imagens documentam a reunião dos componentes e a mobilidade manual observável das articulações, sem equivaler a um protocolo de funcionamento, preensão ou utilização protésica.107
-
-Figura 30 - Tarefas funcionais usadas em avaliação de prótese personalizada de membro superior.108
-
-# ÍNDICE DE TABELAS
-
-Tabela 1 - Função dos profissionais de saúde no desenvolvimento de dispositivos médicos.11
-
-Tabela 2 - Elementos centrais na configuração da participação em sistemas configuráveis.32
-
-Tabela 3 - Correspondência entre lacunas do estado da arte, resposta da investigação e limites de avaliação.40
-
-Tabela 4 - Ciclos de *Research Through Design* documentados no desenvolvimento.42
-
-Tabela 5 - Correspondência entre perguntas, atividades, evidência e limites.45
-
-Tabela 6 - Métodos, unidades de análise, critérios e localização dos resultados.46
-
-Tabela 7 - Principais parâmetros antropométricos da mão e do membro superior relevantes para modelação paramétrica.53
-
-Tabela 8 - Conjuntos mínimos de parâmetros por nível de amputação.54
-
-Tabela 9 - Métodos de recolha de dados antropométricos e suas características.55
-
-Tabela 10 - Funções e limites da base antropométrica na configuração.56
-
-Tabela 11 - Estrutura hierárquica dos parâmetros no modelo paramétrico.57
-
-Tabela 12 - Mapeamento entre parâmetros antropométricos e elementos do modelo.59
-
-Tabela 13 - Estrutura técnica em camadas de um modelo paramétrico em OpenSCAD para próteses personalizadas.61
-
-Tabela 14 - Síntese das relações implementadas e respetivas limitações.64
-
-Tabela 15 - Dicionário operacional dos parâmetros numéricos dos modelos avaliados.65
-
-Tabela 16 - Exemplo da transformação das medidas antropométricas em geometria digital no Flexy Beast.69
-
-Tabela 17 - Cronologia das principais iterações paramétricas.70
-
-Tabela 18 - Fluxo de dados e responsabilidades da plataforma.75
-
-Tabela 19 - Componentes, estados e limites do protótipo examinado.77
-
-Tabela 20 - Modelos integrados na plataforma e respetiva avaliação.87
-
-Tabela 21 - Especificação técnica dos modelos de IA e da estrutura da sugestão paramétrica.93
-
-Tabela 22 – Distribuição de tarefas entre regras, IA e supervisão humana94
-
-Tabela 23 - Evidência do funcionamento da plataforma no processo de projeto.101
-
-Tabela 24 - Projetos de preparação digital para impressão 3D com configuração analisada.104
-
-Tabela 25 - Inspeção computacional das malhas geradas para um perfil antropométrico de 8 anos.106
-
-Tabela 26 - Descrições submetidas nos cenários de avaliação da IA.109
-
-Tabela 27 - Síntese da avaliação das sugestões de IA.111
-
-Tabela 28 - Modelos e mecanismos de escala avaliados.112
-
-Tabela 29 - Fator de escala da maior dimensão da palma exportada relativamente à configuração de referência.112
-
-Tabela 30 - Discussão dos resultados face às lacunas selecionadas do estado da arte.115
-
-Tabela 31 - Síntese dos resultados e das limitações face às perguntas de investigação.119
 
 # Capítulo 1 - Introdução
 

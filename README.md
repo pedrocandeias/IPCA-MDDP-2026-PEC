@@ -2,7 +2,7 @@
 
 **[Página do projeto — Português](https://pedrocandeias.github.io/IPCA-MDDP-2026-PEC/)** · **[English](https://pedrocandeias.github.io/IPCA-MDDP-2026-PEC/en.html)**
 
-**[Ler a dissertação](https://pedrocandeias.github.io/IPCA-MDDP-2026-PEC/manuscrito.html)** · **[Descarregar PDF](https://pedrocandeias.github.io/IPCA-MDDP-2026-PEC/tese.pdf?v=9475252ad4ad)** · **[Explora o HandFab](https://handfab.pedrocandeias.net/)**
+**[Ler a dissertação](https://pedrocandeias.github.io/IPCA-MDDP-2026-PEC/manuscrito.html)** · **[Descarregar PDF](https://pedrocandeias.github.io/IPCA-MDDP-2026-PEC/tese.pdf?v=549a3a8097eb)** · **[Explora o HandFab](https://handfab.pedrocandeias.net/)**
 
 Este repositório público reúne a dissertação, os anexos e suplementos, as figuras, a bibliografia, os dados de apoio e os recursos necessários à sua consulta:
 
@@ -16,7 +16,7 @@ Mestrado em Design e Desenvolvimento de Produto · IPCA · 2026
 
 ## Documentos principais
 
-A versão **0.4.118** corresponde ao ODT de **27/12/2026**. O PDF tem **212 páginas**.
+A versão **0.4.119** corresponde ao ODT de **27/12/2026**. O PDF tem **212 páginas**.
 
 | Documento | Conteúdo |
 | --- | --- |
