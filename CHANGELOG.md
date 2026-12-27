@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-27
+
+- Atualizada a dissertação para a versão 0.4.118, com 270 citações interativas, 428 ligações nos índices e o PDF de 212 páginas.
+
 ## 2026-12-23
 
 - Homepage PT/EN: acrescentado no cabeçalho o botão «Todos os projetos», com ligação a pedrocandeias.github.io.
